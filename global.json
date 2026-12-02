@@ -1,6 +1,6 @@
 {
-  "week": "2026-11-22",
-  "generated_at": "2026-11-25T00:56:16.308341+00:00",
+  "week": "2026-11-29",
+  "generated_at": "2026-12-02T13:59:28.386235+00:00",
   "source": "Netflix Tudum Top 10",
   "source_url": "https://top10.netflix.com/data/all-weeks-global.tsv",
   "derived": true,
@@ -9,368 +9,368 @@
     "Films (English)": [
       {
         "source_rank": 1,
-        "title": "Guarding Stars",
+        "title": "Steps",
         "season": null,
-        "views": 27600000,
-        "hours_viewed": 50600000,
-        "runtime_hours": 1.8333,
-        "weeks_in_top_10": 1
+        "views": 20500000,
+        "hours_viewed": 36500000,
+        "runtime_hours": 1.7833,
+        "weeks_in_top_10": 2
       },
       {
         "source_rank": 2,
-        "title": "Heartland",
+        "title": "Guarding Stars",
         "season": null,
-        "views": 14800000,
-        "hours_viewed": 28100000,
-        "runtime_hours": 1.9,
+        "views": 17700000,
+        "hours_viewed": 32400000,
+        "runtime_hours": 1.8333,
         "weeks_in_top_10": 2
       },
       {
         "source_rank": 3,
-        "title": "Steps",
+        "title": "The Mosquito Bowl",
         "season": null,
-        "views": 11400000,
-        "hours_viewed": 20300000,
-        "runtime_hours": 1.7833,
+        "views": 13700000,
+        "hours_viewed": 29400000,
+        "runtime_hours": 2.15,
         "weeks_in_top_10": 1
       },
       {
         "source_rank": 4,
-        "title": "Dr. Seuss' The Grinch",
+        "title": "Spider-Man: Brand New Day",
         "season": null,
-        "views": 8400000,
-        "hours_viewed": 12100000,
-        "runtime_hours": 1.4333,
-        "weeks_in_top_10": 16
-      },
-      {
-        "source_rank": 5,
-        "title": "Russell Brand: Open Secret",
-        "season": null,
-        "views": 6100000,
-        "hours_viewed": 8500000,
-        "runtime_hours": 1.4,
+        "views": 9500000,
+        "hours_viewed": 23000000,
+        "runtime_hours": 2.4167,
         "weeks_in_top_10": 1
       },
       {
-        "source_rank": 6,
-        "title": "Despicable Me 4",
+        "source_rank": 5,
+        "title": "Dr. Seuss' The Grinch",
         "season": null,
-        "views": 5100000,
-        "hours_viewed": 8000000,
-        "runtime_hours": 1.5667,
-        "weeks_in_top_10": 12
+        "views": 7000000,
+        "hours_viewed": 10000000,
+        "runtime_hours": 1.4333,
+        "weeks_in_top_10": 17
+      },
+      {
+        "source_rank": 6,
+        "title": "All for Christmas",
+        "season": null,
+        "views": 4600000,
+        "hours_viewed": 6600000,
+        "runtime_hours": 1.45,
+        "weeks_in_top_10": 1
       },
       {
         "source_rank": 7,
-        "title": "Obsession",
+        "title": "Rob Lowe: The Outsider",
         "season": null,
-        "views": 4800000,
-        "hours_viewed": 8700000,
-        "runtime_hours": 1.8167,
+        "views": 4200000,
+        "hours_viewed": 6500000,
+        "runtime_hours": 1.55,
         "weeks_in_top_10": 1
       },
       {
         "source_rank": 8,
-        "title": "The Gospel of Christmas",
+        "title": "Heartland",
         "season": null,
-        "views": 4500000,
-        "hours_viewed": 7800000,
-        "runtime_hours": 1.75,
-        "weeks_in_top_10": 2
+        "views": 4100000,
+        "hours_viewed": 7700000,
+        "runtime_hours": 1.9,
+        "weeks_in_top_10": 3
       },
       {
         "source_rank": 9,
-        "title": "Allen",
+        "title": "Despicable Me 4",
         "season": null,
-        "views": 3600000,
-        "hours_viewed": 6500000,
-        "runtime_hours": 1.7833,
-        "weeks_in_top_10": 2
+        "views": 2700000,
+        "hours_viewed": 4300000,
+        "runtime_hours": 1.5667,
+        "weeks_in_top_10": 13
       },
       {
         "source_rank": 10,
-        "title": "How the Grinch Stole Christmas",
+        "title": "Insidious: Out of the Further",
         "season": null,
-        "views": 3100000,
-        "hours_viewed": 5300000,
-        "runtime_hours": 1.7333,
-        "weeks_in_top_10": 10
+        "views": 2700000,
+        "hours_viewed": 4800000,
+        "runtime_hours": 1.7667,
+        "weeks_in_top_10": 1
       }
     ],
     "Films (Non-English)": [
       {
         "source_rank": 1,
-        "title": "Never Surrender",
+        "title": "The Hunchback, Soul of Paris",
         "season": null,
-        "views": 11300000,
-        "hours_viewed": 26100000,
-        "runtime_hours": 2.3167,
-        "weeks_in_top_10": 2
+        "views": 9600000,
+        "hours_viewed": 16900000,
+        "runtime_hours": 1.7667,
+        "weeks_in_top_10": 1
       },
       {
         "source_rank": 2,
-        "title": "The Christmas Switch",
+        "title": "Drishyam: The Conclusion",
         "season": null,
-        "views": 7200000,
-        "hours_viewed": 12300000,
-        "runtime_hours": 1.7167,
-        "weeks_in_top_10": 2
+        "views": 4900000,
+        "hours_viewed": 12000000,
+        "runtime_hours": 2.45,
+        "weeks_in_top_10": 1
       },
       {
         "source_rank": 3,
-        "title": "The Unthinkable Daughter",
+        "title": "Never Surrender",
         "season": null,
-        "views": 4500000,
-        "hours_viewed": 7600000,
-        "runtime_hours": 1.6833,
-        "weeks_in_top_10": 2
+        "views": 3500000,
+        "hours_viewed": 8100000,
+        "runtime_hours": 2.3167,
+        "weeks_in_top_10": 3
       },
       {
         "source_rank": 4,
-        "title": "Daayra",
+        "title": "Pacífico",
         "season": null,
-        "views": 3700000,
-        "hours_viewed": 8700000,
-        "runtime_hours": 2.3333,
-        "weeks_in_top_10": 2
+        "views": 3400000,
+        "hours_viewed": 5500000,
+        "runtime_hours": 1.6,
+        "weeks_in_top_10": 1
       },
       {
         "source_rank": 5,
-        "title": "Ranabaali",
+        "title": "The Christmas Switch",
         "season": null,
-        "views": 2600000,
-        "hours_viewed": 7600000,
-        "runtime_hours": 2.9333,
-        "weeks_in_top_10": 2
+        "views": 3300000,
+        "hours_viewed": 5700000,
+        "runtime_hours": 1.7167,
+        "weeks_in_top_10": 3
       },
       {
         "source_rank": 6,
-        "title": "The Good Lawyer",
+        "title": "Chiara Ferragni: Front Facing",
         "season": null,
-        "views": 2100000,
-        "hours_viewed": 4300000,
-        "runtime_hours": 2.0167,
-        "weeks_in_top_10": 2
+        "views": 3200000,
+        "hours_viewed": 5700000,
+        "runtime_hours": 1.8,
+        "weeks_in_top_10": 1
       },
       {
         "source_rank": 7,
-        "title": "My Best Friend",
+        "title": "Ādarsha Kutumbam House No: 47 - AK47",
         "season": null,
-        "views": 1600000,
-        "hours_viewed": 3100000,
-        "runtime_hours": 1.9667,
-        "weeks_in_top_10": 3
+        "views": 2500000,
+        "hours_viewed": 6100000,
+        "runtime_hours": 2.4333,
+        "weeks_in_top_10": 1
       },
       {
         "source_rank": 8,
-        "title": "The One",
+        "title": "The Child",
         "season": null,
-        "views": 1500000,
-        "hours_viewed": 2400000,
-        "runtime_hours": 1.6,
-        "weeks_in_top_10": 3
+        "views": 2400000,
+        "hours_viewed": 4300000,
+        "runtime_hours": 1.7667,
+        "weeks_in_top_10": 1
       },
       {
         "source_rank": 9,
-        "title": "One Year to Live, Buy a Man",
+        "title": "418",
         "season": null,
-        "views": 1500000,
-        "hours_viewed": 2700000,
-        "runtime_hours": 1.8333,
-        "weeks_in_top_10": 3
+        "views": 2200000,
+        "hours_viewed": 5300000,
+        "runtime_hours": 2.4,
+        "weeks_in_top_10": 1
       },
       {
         "source_rank": 10,
         "title": "Collision Course",
         "season": null,
-        "views": 1400000,
-        "hours_viewed": 2400000,
+        "views": 1300000,
+        "hours_viewed": 2300000,
         "runtime_hours": 1.7667,
-        "weeks_in_top_10": 4
+        "weeks_in_top_10": 5
       }
     ],
     "TV (English)": [
       {
         "source_rank": 1,
-        "title": "The Body",
-        "season": "The Body: Season 1",
-        "views": 9500000,
-        "hours_viewed": 70300000,
-        "runtime_hours": 7.3833,
-        "weeks_in_top_10": 2
+        "title": "The Trials of Karen Read",
+        "season": "The Trials of Karen Read: Season 1",
+        "views": 13000000,
+        "hours_viewed": 31700000,
+        "runtime_hours": 2.4333,
+        "weeks_in_top_10": 1
       },
       {
         "source_rank": 2,
-        "title": "Black Doves",
-        "season": "Black Doves: Season 2",
-        "views": 3700000,
-        "hours_viewed": 19300000,
-        "runtime_hours": 5.2,
+        "title": "The Body",
+        "season": "The Body: Season 1",
+        "views": 5700000,
+        "hours_viewed": 42400000,
+        "runtime_hours": 7.3833,
         "weeks_in_top_10": 3
       },
       {
         "source_rank": 3,
-        "title": "Raw",
-        "season": "Raw: November 16, 2026",
-        "views": 2300000,
-        "hours_viewed": 4400000,
-        "runtime_hours": 1.7833,
-        "weeks_in_top_10": 1
-      },
-      {
-        "source_rank": 4,
-        "title": "Taken: Natalee Holloway",
-        "season": "Taken: Natalee Holloway: Season 1",
-        "views": 2200000,
-        "hours_viewed": 4300000,
-        "runtime_hours": 1.9667,
+        "title": "From",
+        "season": "From: Season 1",
+        "views": 4400000,
+        "hours_viewed": 36700000,
+        "runtime_hours": 8.3333,
         "weeks_in_top_10": 3
       },
       {
+        "source_rank": 4,
+        "title": "The Hunting Wives",
+        "season": "The Hunting Wives: Season 2",
+        "views": 4200000,
+        "hours_viewed": 32000000,
+        "runtime_hours": 7.5333,
+        "weeks_in_top_10": 1
+      },
+      {
         "source_rank": 5,
-        "title": "Doozie's Doghouse",
-        "season": "Doozie's Doghouse: Season 1",
-        "views": 2200000,
-        "hours_viewed": 6500000,
-        "runtime_hours": 2.9833,
-        "weeks_in_top_10": 2
+        "title": "Nate Bargatze: Good For Nathan",
+        "season": null,
+        "views": 3900000,
+        "hours_viewed": 4400000,
+        "runtime_hours": 1.1167,
+        "weeks_in_top_10": 1
       },
       {
         "source_rank": 6,
-        "title": "Black Doves",
-        "season": "Black Doves: Season 1",
-        "views": 2100000,
-        "hours_viewed": 11300000,
-        "runtime_hours": 5.5,
-        "weeks_in_top_10": 8
+        "title": "Salish's 12 Games of Christmas",
+        "season": "Salish's 12 Games of Christmas: Season 1",
+        "views": 3600000,
+        "hours_viewed": 8200000,
+        "runtime_hours": 2.3,
+        "weeks_in_top_10": 1
       },
       {
         "source_rank": 7,
         "title": "Danny Go!",
-        "season": "Danny Go!: Season 2",
-        "views": 1800000,
-        "hours_viewed": 2700000,
-        "runtime_hours": 1.5333,
-        "weeks_in_top_10": 6
+        "season": "Danny Go!: Season 3",
+        "views": 2800000,
+        "hours_viewed": 2000000,
+        "runtime_hours": 0.7167,
+        "weeks_in_top_10": 1
       },
       {
         "source_rank": 8,
-        "title": "Power",
-        "season": "Power: Season 1",
-        "views": 1500000,
-        "hours_viewed": 11700000,
-        "runtime_hours": 7.7,
-        "weeks_in_top_10": 2
+        "title": "Mark Rober's CrunchLabs",
+        "season": "Mark Rober's CrunchLabs: Season 6",
+        "views": 2400000,
+        "hours_viewed": 8000000,
+        "runtime_hours": 3.2667,
+        "weeks_in_top_10": 1
       },
       {
         "source_rank": 9,
-        "title": "Nobody Wants This",
-        "season": "Nobody Wants This: Season 3",
-        "views": 1500000,
-        "hours_viewed": 7200000,
-        "runtime_hours": 4.75,
-        "weeks_in_top_10": 5
+        "title": "Black Doves",
+        "season": "Black Doves: Season 2",
+        "views": 2400000,
+        "hours_viewed": 12600000,
+        "runtime_hours": 5.2,
+        "weeks_in_top_10": 4
       },
       {
         "source_rank": 10,
-        "title": "Danny Go!",
-        "season": "Danny Go!: Season 1",
-        "views": 1400000,
-        "hours_viewed": 2800000,
-        "runtime_hours": 2.0333,
-        "weeks_in_top_10": 10
+        "title": "Raw",
+        "season": "Raw: November 23, 2026",
+        "views": 2200000,
+        "hours_viewed": 4100000,
+        "runtime_hours": 1.7667,
+        "weeks_in_top_10": 1
       }
     ],
     "TV (Non-English)": [
       {
         "source_rank": 1,
-        "title": "The Law of Beasts",
-        "season": "The Law of Beasts: Season 1",
-        "views": 5800000,
-        "hours_viewed": 19600000,
-        "runtime_hours": 3.3667,
-        "weeks_in_top_10": 1
+        "title": "The Blue Road",
+        "season": "The Blue Road: Limited Series",
+        "views": 3600000,
+        "hours_viewed": 22100000,
+        "runtime_hours": 6.1167,
+        "weeks_in_top_10": 2
       },
       {
         "source_rank": 2,
-        "title": "Murder in Galicia",
-        "season": "Murder in Galicia: Limited Series",
-        "views": 4400000,
-        "hours_viewed": 9700000,
-        "runtime_hours": 2.2,
+        "title": "The Law of Beasts",
+        "season": "The Law of Beasts: Season 1",
+        "views": 2500000,
+        "hours_viewed": 8500000,
+        "runtime_hours": 3.3667,
         "weeks_in_top_10": 2
       },
       {
         "source_rank": 3,
         "title": "The Empress",
         "season": "The Empress: Season 3",
-        "views": 4300000,
-        "hours_viewed": 25900000,
+        "views": 2200000,
+        "hours_viewed": 13300000,
         "runtime_hours": 5.9833,
-        "weeks_in_top_10": 2
+        "weeks_in_top_10": 3
       },
       {
         "source_rank": 4,
-        "title": "Alicia's Law",
-        "season": "Alicia's Law: Season 1",
-        "views": 3600000,
-        "hours_viewed": 27300000,
-        "runtime_hours": 7.6167,
-        "weeks_in_top_10": 2
+        "title": "Always on Call",
+        "season": "Always on Call: Season 1",
+        "views": 1900000,
+        "hours_viewed": 8500000,
+        "runtime_hours": 4.5167,
+        "weeks_in_top_10": 1
       },
       {
         "source_rank": 5,
-        "title": "Lupin",
-        "season": "Lupin: Part 4",
-        "views": 2500000,
-        "hours_viewed": 15000000,
-        "runtime_hours": 6.0,
-        "weeks_in_top_10": 5
+        "title": "Toos: The Van der Valk Kidnapping",
+        "season": "Toos: The Van der Valk Kidnapping: Limited Series",
+        "views": 1800000,
+        "hours_viewed": 7800000,
+        "runtime_hours": 4.4333,
+        "weeks_in_top_10": 1
       },
       {
         "source_rank": 6,
-        "title": "ChiaroScuro",
-        "season": "ChiaroScuro: Season 1",
-        "views": 2400000,
-        "hours_viewed": 15500000,
-        "runtime_hours": 6.3833,
-        "weeks_in_top_10": 1
+        "title": "Alicia's Law",
+        "season": "Alicia's Law: Season 1",
+        "views": 1700000,
+        "hours_viewed": 13300000,
+        "runtime_hours": 7.6167,
+        "weeks_in_top_10": 3
       },
       {
         "source_rank": 7,
-        "title": "The Blue Road",
-        "season": "The Blue Road: Limited Series",
-        "views": 2300000,
-        "hours_viewed": 14100000,
-        "runtime_hours": 6.1167,
-        "weeks_in_top_10": 1
+        "title": "Lupin",
+        "season": "Lupin: Part 4",
+        "views": 1600000,
+        "hours_viewed": 9600000,
+        "runtime_hours": 6.0,
+        "weeks_in_top_10": 6
       },
       {
         "source_rank": 8,
-        "title": "Dead-End Job",
-        "season": "Dead-End Job: Limited Series",
-        "views": 2200000,
-        "hours_viewed": 11200000,
-        "runtime_hours": 5.1167,
-        "weeks_in_top_10": 4
+        "title": "100 Days of Deception",
+        "season": "100 Days of Deception: Limited Series",
+        "views": 1500000,
+        "hours_viewed": 29300000,
+        "runtime_hours": 19.0667,
+        "weeks_in_top_10": 3
       },
       {
         "source_rank": 9,
-        "title": "Doctor X: Mafia in White",
-        "season": "Doctor X: Mafia in White: Limited Series",
-        "views": 2100000,
-        "hours_viewed": 27500000,
-        "runtime_hours": 12.8167,
-        "weeks_in_top_10": 7
+        "title": "Stranded with my Mother-in-Law",
+        "season": "Stranded with my Mother-in-Law: Season 4",
+        "views": 1500000,
+        "hours_viewed": 5400000,
+        "runtime_hours": 3.55,
+        "weeks_in_top_10": 1
       },
       {
         "source_rank": 10,
-        "title": "Anaesthesia",
-        "season": "Anaesthesia: Season 1",
-        "views": 1900000,
-        "hours_viewed": 12700000,
-        "runtime_hours": 6.5667,
+        "title": "Murder in Galicia",
+        "season": "Murder in Galicia: Limited Series",
+        "views": 1500000,
+        "hours_viewed": 3300000,
+        "runtime_hours": 2.2,
         "weeks_in_top_10": 3
       }
     ]
@@ -379,72 +379,12 @@
     {
       "rank": 1,
       "source_rank": 1,
-      "title": "Guarding Stars",
-      "season": null,
-      "views": 27600000,
-      "hours_viewed": 50600000,
-      "runtime_hours": 1.8333,
-      "weeks_in_top_10": 1,
-      "source_category": "Films (English)",
-      "cn_title": "守护星",
-      "year": "2026",
-      "poster_candidates": [
-        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937626548.jpg",
-        "https://images.justwatch.com/poster/357367247/s332/seutayi-bodigadeu.jpg",
-        "https://m.media-amazon.com/images/M/MV5BODcwOTdjZTItZDA5Zi00YzgwLTkwMmQtNTk2Zjc2ZDc1ZjlkXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "37862971",
-      "douban_url": "https://movie.douban.com/subject/37862971/?suggest=Guarding+Stars",
-      "imdb_id": "tt6611324",
-      "tmdb_id": "1551025",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "douban_strict_title",
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 2,
-      "source_rank": 2,
-      "title": "Heartland",
-      "season": null,
-      "views": 14800000,
-      "hours_viewed": 28100000,
-      "runtime_hours": 1.9,
-      "weeks_in_top_10": 2,
-      "source_category": "Films (English)",
-      "cn_title": "心乡迷踪",
-      "year": "2026",
-      "poster_candidates": [
-        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936441107.jpg",
-        "https://images.justwatch.com/poster/357150126/s332/hateuraendeu.jpg",
-        "https://m.media-amazon.com/images/M/MV5BYWEzOTg5ZWQtODE1Mi00NzFiLTllYWQtYzk4ZTQ0NjI4YzVjXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "37515883",
-      "douban_url": "https://movie.douban.com/subject/37515883/?suggest=Heartland",
-      "imdb_id": "tt38213251",
-      "tmdb_id": "1543469",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "douban_strict_title",
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 3,
-      "source_rank": 3,
       "title": "Steps",
       "season": null,
-      "views": 11400000,
-      "hours_viewed": 20300000,
+      "views": 20500000,
+      "hours_viewed": 36500000,
       "runtime_hours": 1.7833,
-      "weeks_in_top_10": 1,
+      "weeks_in_top_10": 2,
       "source_category": "Films (English)",
       "cn_title": "童话继姐妹",
       "year": "2026",
@@ -467,42 +407,129 @@
       ]
     },
     {
-      "rank": 4,
-      "source_rank": 1,
-      "title": "Never Surrender",
+      "rank": 2,
+      "source_rank": 2,
+      "title": "Guarding Stars",
       "season": null,
-      "views": 11300000,
-      "hours_viewed": 26100000,
-      "runtime_hours": 2.3167,
+      "views": 17700000,
+      "hours_viewed": 32400000,
+      "runtime_hours": 1.8333,
       "weeks_in_top_10": 2,
-      "source_category": "Films (Non-English)",
-      "cn_title": "",
-      "year": "2012",
+      "source_category": "Films (English)",
+      "cn_title": "守护星",
+      "year": "2026",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/139098175/s332/.jpg",
-        "https://m.media-amazon.com/images/M/MV5BNTYwOTEzMDIwOF5BMl5BanBnXkFtZTcwMTkyNDE4Nw@@._V1_.jpg"
+        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937626548.jpg",
+        "https://images.justwatch.com/poster/357367247/s332/seutayi-bodigadeu.jpg",
+        "https://m.media-amazon.com/images/M/MV5BODcwOTdjZTItZDA5Zi00YzgwLTkwMmQtNTk2Zjc2ZDc1ZjlkXkEyXkFqcGc@._V1_.jpg"
       ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt2108576",
-      "tmdb_id": "330199",
+      "douban_id": "37862971",
+      "douban_url": "https://movie.douban.com/subject/37862971/?suggest=Guarding+Stars",
+      "imdb_id": "tt6611324",
+      "tmdb_id": "1551025",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
+        "douban_strict_title",
         "justwatch_strict_title",
         "imdb_strict_title",
         "year_consensus"
       ]
     },
     {
+      "rank": 3,
+      "source_rank": 3,
+      "title": "The Mosquito Bowl",
+      "season": null,
+      "views": 13700000,
+      "hours_viewed": 29400000,
+      "runtime_hours": 2.15,
+      "weeks_in_top_10": 1,
+      "source_category": "Films (English)",
+      "cn_title": "蚊子杯：最后一役",
+      "year": "2026",
+      "poster_candidates": [
+        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935699033.jpg",
+        "https://images.justwatch.com/poster/358171703/s332/moseukito-bol-jeonjangyi-majimag-teocidaun.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNzYzOWQ4ZjYtMmQyMS00Y2YwLWIxNDctZDlhNjcxZDE5MjVhXkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "37305697",
+      "douban_url": "https://movie.douban.com/subject/37305697/?suggest=The+Mosquito+Bowl",
+      "imdb_id": "tt36413910",
+      "tmdb_id": "1458300",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "douban_strict_title",
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 4,
+      "source_rank": 1,
+      "title": "The Hunchback, Soul of Paris",
+      "season": null,
+      "views": 9600000,
+      "hours_viewed": 16900000,
+      "runtime_hours": 1.7667,
+      "weeks_in_top_10": 1,
+      "source_category": "Films (Non-English)",
+      "cn_title": "",
+      "year": "2026",
+      "poster_candidates": [
+        "https://m.media-amazon.com/images/M/MV5BMWNhN2I2NWUtODkyMi00MmNmLWI3MzUtZTMyZDgxZWFiMDg1XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt37267166",
+      "tmdb_id": "",
+      "metadata_match_version": 2,
+      "metadata_confidence": "medium",
+      "metadata_evidence": [
+        "imdb_strict_title"
+      ]
+    },
+    {
       "rank": 5,
       "source_rank": 4,
+      "title": "Spider-Man: Brand New Day",
+      "season": null,
+      "views": 9500000,
+      "hours_viewed": 23000000,
+      "runtime_hours": 2.4167,
+      "weeks_in_top_10": 1,
+      "source_category": "Films (English)",
+      "cn_title": "蜘蛛侠：崭新之日",
+      "year": "2026",
+      "poster_candidates": [
+        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2934276912.jpg",
+        "https://images.justwatch.com/poster/355393083/s332/untitled-spider-man-sequel.jpg",
+        "https://m.media-amazon.com/images/M/MV5BOWNjYWM3NWItOGE0ZS00MWRjLThiZWEtYjc4ZmNmMmU5ZTVmXkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "36246195",
+      "douban_url": "https://movie.douban.com/subject/36246195/?suggest=Spider-Man%3A+Brand+New+Day",
+      "imdb_id": "tt22084616",
+      "tmdb_id": "969681",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "douban_strict_title",
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 6,
+      "source_rank": 5,
       "title": "Dr. Seuss' The Grinch",
       "season": null,
-      "views": 8400000,
-      "hours_viewed": 12100000,
+      "views": 7000000,
+      "hours_viewed": 10000000,
       "runtime_hours": 1.4333,
-      "weeks_in_top_10": 16,
+      "weeks_in_top_10": 17,
       "source_category": "Films (English)",
       "cn_title": "",
       "year": "",
@@ -516,85 +543,50 @@
       "metadata_evidence": []
     },
     {
-      "rank": 6,
-      "source_rank": 2,
-      "title": "The Christmas Switch",
-      "season": null,
-      "views": 7200000,
-      "hours_viewed": 12300000,
-      "runtime_hours": 1.7167,
-      "weeks_in_top_10": 2,
-      "source_category": "Films (Non-English)",
-      "cn_title": "圣诞变身",
-      "year": "2014",
-      "poster_candidates": [
-        "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2603515935.jpg",
-        "https://images.justwatch.com/poster/11621522/s332/.jpg",
-        "https://m.media-amazon.com/images/M/MV5BOThiZmE1ODgtMzkzOC00MTYxLTk2ZGYtMGZlNzBhOTU3N2Y5XkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "34677447",
-      "douban_url": "https://movie.douban.com/subject/34677447/?suggest=%E5%9C%A3%E8%AF%9E%E5%8F%98%E8%BA%AB",
-      "imdb_id": "tt3786326",
-      "tmdb_id": "313093",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "douban_strict_title",
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
       "rank": 7,
-      "source_rank": 5,
-      "title": "Russell Brand: Open Secret",
+      "source_rank": 2,
+      "title": "Drishyam: The Conclusion",
       "season": null,
-      "views": 6100000,
-      "hours_viewed": 8500000,
-      "runtime_hours": 1.4,
+      "views": 4900000,
+      "hours_viewed": 12000000,
+      "runtime_hours": 2.45,
       "weeks_in_top_10": 1,
-      "source_category": "Films (English)",
+      "source_category": "Films (Non-English)",
       "cn_title": "",
       "year": "2026",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/357154878/s332/russell-brand-open-secret.jpg",
-        "https://m.media-amazon.com/images/M/MV5BMTk2ZGIwZDctNTNlMS00M2MyLWFhNzAtNGEyMTExYTJmNGQzXkEyXkFqcGc@._V1_.jpg",
-        "https://images.justwatch.com/poster/357154878/s332/.jpg"
+        "https://m.media-amazon.com/images/M/MV5BMzJlNzY1MTQtM2VmMy00OWQ4LTk0ZDQtODZiODUwMWZkZWYyXkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt50969289",
-      "tmdb_id": "1823907",
+      "imdb_id": "tt27050858",
+      "tmdb_id": "",
       "metadata_match_version": 2,
-      "metadata_confidence": "high",
+      "metadata_confidence": "medium",
       "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
+        "imdb_strict_title"
       ]
     },
     {
       "rank": 8,
       "source_rank": 6,
-      "title": "Despicable Me 4",
+      "title": "All for Christmas",
       "season": null,
-      "views": 5100000,
-      "hours_viewed": 8000000,
-      "runtime_hours": 1.5667,
-      "weeks_in_top_10": 12,
+      "views": 4600000,
+      "hours_viewed": 6600000,
+      "runtime_hours": 1.45,
+      "weeks_in_top_10": 1,
       "source_category": "Films (English)",
       "cn_title": "",
-      "year": "2024",
+      "year": "2026",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/317926245/s332/despicable-me-4-2024.jpg",
-        "https://m.media-amazon.com/images/M/MV5BNzY0ZTlhYzgtOTgzZC00ZTg2LTk4NTEtZDllM2E2NGE5Njg2XkEyXkFqcGc@._V1_.jpg",
-        "https://images.justwatch.com/poster/317926245/s332/despicable-me-4.jpg"
+        "https://images.justwatch.com/poster/358271064/s332/all-for-christmas.jpg",
+        "https://m.media-amazon.com/images/M/MV5BYjRlMzM5ZmEtZWU5Yy00NzhkLWJjM2MtMTU0NGY4YjE0ZjIyXkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt7510222",
-      "tmdb_id": "519182",
+      "imdb_id": "tt39201392",
+      "tmdb_id": "1599329",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
@@ -606,23 +598,23 @@
     {
       "rank": 9,
       "source_rank": 7,
-      "title": "Obsession",
+      "title": "Rob Lowe: The Outsider",
       "season": null,
-      "views": 4800000,
-      "hours_viewed": 8700000,
-      "runtime_hours": 1.8167,
+      "views": 4200000,
+      "hours_viewed": 6500000,
+      "runtime_hours": 1.55,
       "weeks_in_top_10": 1,
       "source_category": "Films (English)",
       "cn_title": "",
       "year": "2026",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/347228209/s332/obsession-2026.jpg",
-        "https://m.media-amazon.com/images/M/MV5BYzc1NWUwMDgtNGZlMS00ZmYzLWIzMzktNmMxMmY1MTUzNWExXkEyXkFqcGc@._V1_.jpg"
+        "https://images.justwatch.com/poster/357931794/s332/rob-lowe-the-outsider.jpg",
+        "https://m.media-amazon.com/images/M/MV5BZjI4ZWVkZWQtNjIxNC00ZjAxLThjY2EtM2UxZDhlZDIxOWZkXkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt37287335",
-      "tmdb_id": "1339713",
+      "imdb_id": "tt47597255",
+      "tmdb_id": "1802703",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
@@ -634,26 +626,28 @@
     {
       "rank": 10,
       "source_rank": 8,
-      "title": "The Gospel of Christmas",
+      "title": "Heartland",
       "season": null,
-      "views": 4500000,
-      "hours_viewed": 7800000,
-      "runtime_hours": 1.75,
-      "weeks_in_top_10": 2,
+      "views": 4100000,
+      "hours_viewed": 7700000,
+      "runtime_hours": 1.9,
+      "weeks_in_top_10": 3,
       "source_category": "Films (English)",
-      "cn_title": "",
+      "cn_title": "心乡迷踪",
       "year": "2026",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/357177763/s332/tyler-perrys-the-gospel-of-christmas.jpg",
-        "https://m.media-amazon.com/images/M/MV5BODEzYWUyMTItZWUzYi00YWE1LTg2NjItYTk2Y2RmMGJjYzdlXkEyXkFqcGc@._V1_.jpg"
+        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936441107.jpg",
+        "https://images.justwatch.com/poster/357150126/s332/hateuraendeu.jpg",
+        "https://m.media-amazon.com/images/M/MV5BYWEzOTg5ZWQtODE1Mi00NzFiLTllYWQtYzk4ZTQ0NjI4YzVjXkEyXkFqcGc@._V1_.jpg"
       ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt38420997",
-      "tmdb_id": "1559980",
+      "douban_id": "37515883",
+      "douban_url": "https://movie.douban.com/subject/37515883/?suggest=Heartland",
+      "imdb_id": "tt38213251",
+      "tmdb_id": "1543469",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
+        "douban_strict_title",
         "justwatch_strict_title",
         "imdb_strict_title",
         "year_consensus"
@@ -664,18 +658,47 @@
     {
       "rank": 1,
       "source_rank": 1,
-      "title": "The Body",
-      "season": "The Body: Season 1",
-      "views": 9500000,
-      "hours_viewed": 70300000,
-      "runtime_hours": 7.3833,
-      "weeks_in_top_10": 2,
+      "title": "The Trials of Karen Read",
+      "season": "The Trials of Karen Read: Season 1",
+      "views": 13000000,
+      "hours_viewed": 31700000,
+      "runtime_hours": 2.4333,
+      "weeks_in_top_10": 1,
       "source_category": "TV (English)",
       "cn_title": "",
       "year": "2026",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/356944726/s332/the-body.jpg",
+        "https://images.justwatch.com/poster/358276238/s332/the-trials-of-karen-read.jpg",
+        "https://m.media-amazon.com/images/M/MV5BMDIzNTc1OWItNTFmZS00ZWY2LWE5MDgtMjBlMzY2NWQxZTgwXkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt33004920",
+      "tmdb_id": "340615",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 2,
+      "source_rank": 2,
+      "title": "The Body",
+      "season": "The Body: Season 1",
+      "views": 5700000,
+      "hours_viewed": 42400000,
+      "runtime_hours": 7.3833,
+      "weeks_in_top_10": 3,
+      "source_category": "TV (English)",
+      "cn_title": "",
+      "year": "2026",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/358375838/s332/the-body.jpg",
         "https://m.media-amazon.com/images/M/MV5BZWYwZTZiZGEtNjBlOS00MGEzLWI3MmUtMTRhMWM4NzAwYTQ1XkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/356944726/s332/the-body.jpg",
         "https://m.media-amazon.com/images/M/MV5BY2QzYzRkYzctNDI3Zi00MWFmLWJhOTYtMDA4MzQ3YzZmNjg3XkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
@@ -691,14 +714,179 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
+      "source_rank": 3,
+      "title": "From",
+      "season": "From: Season 1",
+      "views": 4400000,
+      "hours_viewed": 36700000,
+      "runtime_hours": 8.3333,
+      "weeks_in_top_10": 3,
+      "source_category": "TV (English)",
+      "cn_title": "",
+      "year": "2022",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/355221682/s332/From.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNDAwNDljNWEtNWE1Zi00YjFlLWEzM2UtY2E3ZTM1MTcxMTcyXkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/355221682/s332/from.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt9813792",
+      "tmdb_id": "124364",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 4,
+      "source_rank": 4,
+      "title": "The Hunting Wives",
+      "season": "The Hunting Wives: Season 2",
+      "views": 4200000,
+      "hours_viewed": 32000000,
+      "runtime_hours": 7.5333,
+      "weeks_in_top_10": 1,
+      "source_category": "TV (English)",
+      "cn_title": "",
+      "year": "2025",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/358081581/s332/the-hunting-wives.jpg",
+        "https://m.media-amazon.com/images/M/MV5BMGNhMjZiYjgtYjVhYy00NGNjLTgyYTItNDA3NzVhYTBjYjRmXkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/333611736/s332/the-hunting-wives.jpg",
+        "https://m.media-amazon.com/images/M/MV5BZGYyODY2ODQtM2U2ZS00MWEzLTk5YTgtMjIyZmQ1OTdjOTI5XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt31038430",
+      "tmdb_id": "244447",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 5,
+      "source_rank": 5,
+      "title": "Nate Bargatze: Good For Nathan",
+      "season": null,
+      "views": 3900000,
+      "hours_viewed": 4400000,
+      "runtime_hours": 1.1167,
+      "weeks_in_top_10": 1,
+      "source_category": "TV (English)",
+      "cn_title": "",
+      "year": "2026",
+      "poster_candidates": [
+        "https://m.media-amazon.com/images/M/MV5BNGQ0MzM4NTMtOTNkOC00NDkwLTkyMTUtZmI5ZTlkYmVmYmFjXkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt50828463",
+      "tmdb_id": "",
+      "metadata_match_version": 2,
+      "metadata_confidence": "medium",
+      "metadata_evidence": [
+        "imdb_strict_title"
+      ]
+    },
+    {
+      "rank": 6,
       "source_rank": 1,
+      "title": "The Blue Road",
+      "season": "The Blue Road: Limited Series",
+      "views": 3600000,
+      "hours_viewed": 22100000,
+      "runtime_hours": 6.1167,
+      "weeks_in_top_10": 2,
+      "source_category": "TV (Non-English)",
+      "cn_title": "",
+      "year": "2026",
+      "poster_candidates": [
+        "https://m.media-amazon.com/images/M/MV5BYTE2YjI4MDctMTY3YS00ODYyLTgwOTMtZmVkZDljZGQ3OWI1XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt38336631",
+      "tmdb_id": "",
+      "metadata_match_version": 2,
+      "metadata_confidence": "medium",
+      "metadata_evidence": [
+        "imdb_strict_title"
+      ]
+    },
+    {
+      "rank": 7,
+      "source_rank": 6,
+      "title": "Salish's 12 Games of Christmas",
+      "season": "Salish's 12 Games of Christmas: Season 1",
+      "views": 3600000,
+      "hours_viewed": 8200000,
+      "runtime_hours": 2.3,
+      "weeks_in_top_10": 1,
+      "source_category": "TV (English)",
+      "cn_title": "",
+      "year": "2026",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/358306569/s332/salishs-12-games-of-christmas.jpg",
+        "https://m.media-amazon.com/images/M/MV5BYWU3NzcyN2YtYmIyYi00MjlhLWI4ZGEtNGUyODM4YWE4ZWFhXkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt50366235",
+      "tmdb_id": "341600",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 8,
+      "source_rank": 7,
+      "title": "Danny Go!",
+      "season": "Danny Go!: Season 3",
+      "views": 2800000,
+      "hours_viewed": 2000000,
+      "runtime_hours": 0.7167,
+      "weeks_in_top_10": 1,
+      "source_category": "TV (English)",
+      "cn_title": "",
+      "year": "2020",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/344211336/s332/danny-go.jpg",
+        "https://m.media-amazon.com/images/M/MV5BOTY3OTZlZTEtMzRjOC00OWQxLTkwOTEtMmRkNTFmMzE1MTA2XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt13158394",
+      "tmdb_id": "258124",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 9,
+      "source_rank": 2,
       "title": "The Law of Beasts",
       "season": "The Law of Beasts: Season 1",
-      "views": 5800000,
-      "hours_viewed": 19600000,
+      "views": 2500000,
+      "hours_viewed": 8500000,
       "runtime_hours": 3.3667,
-      "weeks_in_top_10": 1,
+      "weeks_in_top_10": 2,
       "source_category": "TV (Non-English)",
       "cn_title": "",
       "year": "",
@@ -712,67 +900,14 @@
       "metadata_evidence": []
     },
     {
-      "rank": 3,
-      "source_rank": 2,
-      "title": "Murder in Galicia",
-      "season": "Murder in Galicia: Limited Series",
-      "views": 4400000,
-      "hours_viewed": 9700000,
-      "runtime_hours": 2.2,
-      "weeks_in_top_10": 2,
-      "source_category": "TV (Non-English)",
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BYjRmMWJmYTctMmFhOS00YjFlLWExMmItMDNlMDIxZjBkMDJlXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt38707741",
-      "tmdb_id": "",
-      "metadata_match_version": 2,
-      "metadata_confidence": "medium",
-      "metadata_evidence": [
-        "imdb_strict_title"
-      ]
-    },
-    {
-      "rank": 4,
-      "source_rank": 3,
-      "title": "The Empress",
-      "season": "The Empress: Season 3",
-      "views": 4300000,
-      "hours_viewed": 25900000,
-      "runtime_hours": 5.9833,
-      "weeks_in_top_10": 2,
-      "source_category": "TV (Non-English)",
-      "cn_title": "",
-      "year": "2011",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/304100872/s332/.jpg",
-        "https://m.media-amazon.com/images/M/MV5BNTRhODZiOTktYmE4MC00NzgyLWE3NzctOGRhOTVjNzMwNzQ2XkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt6357238",
-      "tmdb_id": "94815",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 5,
-      "source_rank": 2,
+      "rank": 10,
+      "source_rank": 9,
       "title": "Black Doves",
       "season": "Black Doves: Season 2",
-      "views": 3700000,
-      "hours_viewed": 19300000,
+      "views": 2400000,
+      "hours_viewed": 12600000,
       "runtime_hours": 5.2,
-      "weeks_in_top_10": 3,
+      "weeks_in_top_10": 4,
       "source_category": "TV (English)",
       "cn_title": "",
       "year": "2024",
@@ -793,142 +928,8 @@
         "imdb_strict_title",
         "year_consensus"
       ]
-    },
-    {
-      "rank": 6,
-      "source_rank": 4,
-      "title": "Alicia's Law",
-      "season": "Alicia's Law: Season 1",
-      "views": 3600000,
-      "hours_viewed": 27300000,
-      "runtime_hours": 7.6167,
-      "weeks_in_top_10": 2,
-      "source_category": "TV (Non-English)",
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BMTJhMGNmYjEtZjI3ZS00ZjkyLWFiNDQtYTZjZTk5ZDc0MTQ2XkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt39390491",
-      "tmdb_id": "",
-      "metadata_match_version": 2,
-      "metadata_confidence": "medium",
-      "metadata_evidence": [
-        "imdb_strict_title"
-      ]
-    },
-    {
-      "rank": 7,
-      "source_rank": 5,
-      "title": "Lupin",
-      "season": "Lupin: Part 4",
-      "views": 2500000,
-      "hours_viewed": 15000000,
-      "runtime_hours": 6.0,
-      "weeks_in_top_10": 5,
-      "source_category": "TV (Non-English)",
-      "cn_title": "",
-      "year": "2021",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/356434719/s332/Lupin.jpg",
-        "https://m.media-amazon.com/images/M/MV5BMzk4MTc0NWUtZjk3Mi00ODkzLTlkYjItOWRhMTc5MmRiNjI0XkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt2531336",
-      "tmdb_id": "96677",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 8,
-      "source_rank": 6,
-      "title": "ChiaroScuro",
-      "season": "ChiaroScuro: Season 1",
-      "views": 2400000,
-      "hours_viewed": 15500000,
-      "runtime_hours": 6.3833,
-      "weeks_in_top_10": 1,
-      "source_category": "TV (Non-English)",
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/355066770/s332/chiaroscuro.jpg",
-        "https://m.media-amazon.com/images/M/MV5BYjYxMGNhMWUtNzc4ZC00OTBmLWFhZGEtNTA4NjY3M2NiOTQ0XkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt37214564",
-      "tmdb_id": "336243",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 9,
-      "source_rank": 7,
-      "title": "The Blue Road",
-      "season": "The Blue Road: Limited Series",
-      "views": 2300000,
-      "hours_viewed": 14100000,
-      "runtime_hours": 6.1167,
-      "weeks_in_top_10": 1,
-      "source_category": "TV (Non-English)",
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BYTE2YjI4MDctMTY3YS00ODYyLTgwOTMtZmVkZDljZGQ3OWI1XkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt38336631",
-      "tmdb_id": "",
-      "metadata_match_version": 2,
-      "metadata_confidence": "medium",
-      "metadata_evidence": [
-        "imdb_strict_title"
-      ]
-    },
-    {
-      "rank": 10,
-      "source_rank": 3,
-      "title": "Raw",
-      "season": "Raw: November 16, 2026",
-      "views": 2300000,
-      "hours_viewed": 4400000,
-      "runtime_hours": 1.7833,
-      "weeks_in_top_10": 1,
-      "source_category": "TV (English)",
-      "cn_title": "",
-      "year": "2008",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/321050063/s332/raw.jpg",
-        "https://m.media-amazon.com/images/M/MV5BMWMzY2RmM2UtNzZlOS00NDI2LWFmYzctZWI2NDFmNjAxOTliXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt1233560",
-      "tmdb_id": "7449",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
     }
   ],
   "metadata_version": 2,
-  "metadata_enriched_at": "2026-12-01T08:57:40.869907+00:00"
+  "metadata_enriched_at": "2026-12-02T14:03:02.128386+00:00"
 }

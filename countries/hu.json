@@ -1,12 +1,12 @@
 {
-  "week": "2026-11-22",
+  "week": "2026-11-29",
   "country_iso2": "HU",
   "country_name": "Hungary",
   "films": [
     {
       "rank": 1,
       "title": "Guarding Stars",
-      "weeks_in_top_10": 1,
+      "weeks_in_top_10": 2,
       "cn_title": "守护星",
       "year": "2026",
       "poster_candidates": [
@@ -30,7 +30,7 @@
     {
       "rank": 2,
       "title": "Hungarian Wedding",
-      "weeks_in_top_10": 1,
+      "weeks_in_top_10": 2,
       "cn_title": "",
       "year": "2025",
       "poster_candidates": [
@@ -49,7 +49,7 @@
     {
       "rank": 3,
       "title": "Dr. Seuss' The Grinch",
-      "weeks_in_top_10": 28,
+      "weeks_in_top_10": 29,
       "cn_title": "",
       "year": "",
       "poster_candidates": [],
@@ -63,56 +63,8 @@
     },
     {
       "rank": 4,
-      "title": "The Christmas Switch",
-      "weeks_in_top_10": 2,
-      "cn_title": "圣诞变身",
-      "year": "2014",
-      "poster_candidates": [
-        "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2603515935.jpg",
-        "https://images.justwatch.com/poster/11621522/s332/.jpg",
-        "https://m.media-amazon.com/images/M/MV5BOThiZmE1ODgtMzkzOC00MTYxLTk2ZGYtMGZlNzBhOTU3N2Y5XkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "34677447",
-      "douban_url": "https://movie.douban.com/subject/34677447/?suggest=%E5%9C%A3%E8%AF%9E%E5%8F%98%E8%BA%AB",
-      "imdb_id": "tt3786326",
-      "tmdb_id": "313093",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "douban_strict_title",
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Heartland",
-      "weeks_in_top_10": 2,
-      "cn_title": "心乡迷踪",
-      "year": "2026",
-      "poster_candidates": [
-        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936441107.jpg",
-        "https://images.justwatch.com/poster/357150126/s332/hateuraendeu.jpg",
-        "https://m.media-amazon.com/images/M/MV5BYWEzOTg5ZWQtODE1Mi00NzFiLTllYWQtYzk4ZTQ0NjI4YzVjXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "37515883",
-      "douban_url": "https://movie.douban.com/subject/37515883/?suggest=Heartland",
-      "imdb_id": "tt38213251",
-      "tmdb_id": "1543469",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "douban_strict_title",
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 6,
       "title": "Steps",
-      "weeks_in_top_10": 1,
+      "weeks_in_top_10": 2,
       "cn_title": "童话继姐妹",
       "year": "2026",
       "poster_candidates": [
@@ -134,9 +86,76 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "Drop",
+      "rank": 5,
+      "title": "The Mosquito Bowl",
       "weeks_in_top_10": 1,
+      "cn_title": "蚊子杯：最后一役",
+      "year": "2026",
+      "poster_candidates": [
+        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935699033.jpg",
+        "https://images.justwatch.com/poster/358171703/s332/moseukito-bol-jeonjangyi-majimag-teocidaun.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNzYzOWQ4ZjYtMmQyMS00Y2YwLWIxNDctZDlhNjcxZDE5MjVhXkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "37305697",
+      "douban_url": "https://movie.douban.com/subject/37305697/?suggest=The+Mosquito+Bowl",
+      "imdb_id": "tt36413910",
+      "tmdb_id": "1458300",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "douban_strict_title",
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "The Hunchback, Soul of Paris",
+      "weeks_in_top_10": 1,
+      "cn_title": "",
+      "year": "2026",
+      "poster_candidates": [
+        "https://m.media-amazon.com/images/M/MV5BMWNhN2I2NWUtODkyMi00MmNmLWI3MzUtZTMyZDgxZWFiMDg1XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt37267166",
+      "tmdb_id": "",
+      "metadata_match_version": 2,
+      "metadata_confidence": "medium",
+      "metadata_evidence": [
+        "imdb_strict_title"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "The Christmas Switch",
+      "weeks_in_top_10": 3,
+      "cn_title": "圣诞变身",
+      "year": "2014",
+      "poster_candidates": [
+        "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2603515935.jpg",
+        "https://images.justwatch.com/poster/11621522/s332/.jpg",
+        "https://m.media-amazon.com/images/M/MV5BOThiZmE1ODgtMzkzOC00MTYxLTk2ZGYtMGZlNzBhOTU3N2Y5XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "34677447",
+      "douban_url": "https://movie.douban.com/subject/34677447/?suggest=%E5%9C%A3%E8%AF%9E%E5%8F%98%E8%BA%AB",
+      "imdb_id": "tt3786326",
+      "tmdb_id": "313093",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "douban_strict_title",
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Drop",
+      "weeks_in_top_10": 2,
       "cn_title": "",
       "year": "2025",
       "poster_candidates": [
@@ -156,31 +175,33 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "Never Surrender",
-      "weeks_in_top_10": 2,
-      "cn_title": "",
-      "year": "2012",
+      "rank": 9,
+      "title": "Heartland",
+      "weeks_in_top_10": 3,
+      "cn_title": "心乡迷踪",
+      "year": "2026",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/139098175/s332/.jpg",
-        "https://m.media-amazon.com/images/M/MV5BNTYwOTEzMDIwOF5BMl5BanBnXkFtZTcwMTkyNDE4Nw@@._V1_.jpg"
+        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936441107.jpg",
+        "https://images.justwatch.com/poster/357150126/s332/hateuraendeu.jpg",
+        "https://m.media-amazon.com/images/M/MV5BYWEzOTg5ZWQtODE1Mi00NzFiLTllYWQtYzk4ZTQ0NjI4YzVjXkEyXkFqcGc@._V1_.jpg"
       ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt2108576",
-      "tmdb_id": "330199",
+      "douban_id": "37515883",
+      "douban_url": "https://movie.douban.com/subject/37515883/?suggest=Heartland",
+      "imdb_id": "tt38213251",
+      "tmdb_id": "1543469",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
+        "douban_strict_title",
         "justwatch_strict_title",
         "imdb_strict_title",
         "year_consensus"
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "How the Grinch Stole Christmas",
-      "weeks_in_top_10": 8,
+      "weeks_in_top_10": 9,
       "cn_title": "",
       "year": "2000",
       "poster_candidates": [
@@ -199,18 +220,44 @@
         "imdb_strict_title",
         "year_consensus"
       ]
-    },
+    }
+  ],
+  "tv": [
     {
-      "rank": 10,
-      "title": "Brawlers",
+      "rank": 1,
+      "title": "Always on Call",
       "weeks_in_top_10": 1,
+      "season": "Always on Call: Season 1",
       "cn_title": "",
       "year": "2026",
-      "poster_candidates": [],
+      "poster_candidates": [
+        "https://m.media-amazon.com/images/M/MV5BNjdhOTcyMWYtNzQxMC00MGUyLWFiNTAtZTdlM2EwMzdhNTJiXkEyXkFqcGc@._V1_.jpg"
+      ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt39402339",
+      "imdb_id": "tt36951910",
       "tmdb_id": "",
+      "metadata_match_version": 2,
+      "metadata_confidence": "medium",
+      "metadata_evidence": [
+        "imdb_strict_title"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "The Trials of Karen Read",
+      "weeks_in_top_10": 1,
+      "season": "The Trials of Karen Read: Season 1",
+      "cn_title": "",
+      "year": "2026",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/358276238/s332/the-trials-of-karen-read.jpg",
+        "https://m.media-amazon.com/images/M/MV5BMDIzNTc1OWItNTFmZS00ZWY2LWE5MDgtMjBlMzY2NWQxZTgwXkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt33004920",
+      "tmdb_id": "340615",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
@@ -218,13 +265,11 @@
         "imdb_strict_title",
         "year_consensus"
       ]
-    }
-  ],
-  "tv": [
+    },
     {
-      "rank": 1,
+      "rank": 3,
       "title": "The Law of Beasts",
-      "weeks_in_top_10": 1,
+      "weeks_in_top_10": 2,
       "season": "The Law of Beasts: Season 1",
       "cn_title": "",
       "year": "",
@@ -238,35 +283,16 @@
       "metadata_evidence": []
     },
     {
-      "rank": 2,
-      "title": "Murder in Galicia",
-      "weeks_in_top_10": 2,
-      "season": "Murder in Galicia: Limited Series",
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BYjRmMWJmYTctMmFhOS00YjFlLWExMmItMDNlMDIxZjBkMDJlXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt38707741",
-      "tmdb_id": "",
-      "metadata_match_version": 2,
-      "metadata_confidence": "medium",
-      "metadata_evidence": [
-        "imdb_strict_title"
-      ]
-    },
-    {
-      "rank": 3,
+      "rank": 4,
       "title": "The Body",
-      "weeks_in_top_10": 2,
+      "weeks_in_top_10": 3,
       "season": "The Body: Season 1",
       "cn_title": "",
       "year": "2026",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/356944726/s332/the-body.jpg",
+        "https://images.justwatch.com/poster/358375838/s332/the-body.jpg",
         "https://m.media-amazon.com/images/M/MV5BZWYwZTZiZGEtNjBlOS00MGEzLWI3MmUtMTRhMWM4NzAwYTQ1XkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/356944726/s332/the-body.jpg",
         "https://m.media-amazon.com/images/M/MV5BY2QzYzRkYzctNDI3Zi00MWFmLWJhOTYtMDA4MzQ3YzZmNjg3XkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
@@ -282,9 +308,32 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
+      "title": "Salish's 12 Games of Christmas",
+      "weeks_in_top_10": 1,
+      "season": "Salish's 12 Games of Christmas: Season 1",
+      "cn_title": "",
+      "year": "2026",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/358306569/s332/salishs-12-games-of-christmas.jpg",
+        "https://m.media-amazon.com/images/M/MV5BYWU3NzcyN2YtYmIyYi00MjlhLWI4ZGEtNGUyODM4YWE4ZWFhXkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt50366235",
+      "tmdb_id": "341600",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 6,
       "title": "ChiaroScuro",
-      "weeks_in_top_10": 2,
+      "weeks_in_top_10": 3,
       "season": "ChiaroScuro: Season 1",
       "cn_title": "",
       "year": "2026",
@@ -305,9 +354,9 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 7,
       "title": "The Empress",
-      "weeks_in_top_10": 2,
+      "weeks_in_top_10": 3,
       "season": "The Empress: Season 3",
       "cn_title": "",
       "year": "2011",
@@ -328,54 +377,44 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "Alicia's Law",
-      "weeks_in_top_10": 2,
-      "season": "Alicia's Law: Season 1",
+      "rank": 8,
+      "title": "Toos: The Van der Valk Kidnapping",
+      "weeks_in_top_10": 1,
+      "season": "Toos: The Van der Valk Kidnapping: Limited Series",
       "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BMTJhMGNmYjEtZjI3ZS00ZjkyLWFiNDQtYTZjZTk5ZDc0MTQ2XkEyXkFqcGc@._V1_.jpg"
-      ],
+      "year": "",
+      "poster_candidates": [],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt39390491",
+      "imdb_id": "",
       "tmdb_id": "",
       "metadata_match_version": 2,
-      "metadata_confidence": "medium",
-      "metadata_evidence": [
-        "imdb_strict_title"
-      ]
+      "metadata_confidence": "none",
+      "metadata_evidence": []
     },
     {
-      "rank": 7,
-      "title": "Black Doves",
-      "weeks_in_top_10": 3,
-      "season": "Black Doves: Season 2",
+      "rank": 9,
+      "title": "Papa Bear",
+      "weeks_in_top_10": 1,
+      "season": "Papa Bear: Season 1",
       "cn_title": "",
-      "year": "2024",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/357114526/s332/black-doves.jpg",
-        "https://m.media-amazon.com/images/M/MV5BMDQyNzE2NmYtMzExMy00NTBjLWE4ODItNjI1OTNkZWVjNDUyXkEyXkFqcGc@._V1_.jpg",
-        "https://images.justwatch.com/poster/323408786/s332/black-doves.jpg",
-        "https://m.media-amazon.com/images/M/MV5BZTEwYTVlNmItOGUyYi00MTRjLTliNmItZmZjOTBlMTc2NGMyXkEyXkFqcGc@._V1_.jpg"
-      ],
+      "year": "",
+      "poster_candidates": [],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt27995113",
-      "tmdb_id": "225385",
+      "imdb_id": "tt21842730",
+      "tmdb_id": "",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
         "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
+        "imdb_strict_title"
       ]
     },
     {
-      "rank": 8,
+      "rank": 10,
       "title": "Anaesthesia",
-      "weeks_in_top_10": 3,
+      "weeks_in_top_10": 4,
       "season": "Anaesthesia: Season 1",
       "cn_title": "",
       "year": "2026",
@@ -391,54 +430,8 @@
       "metadata_evidence": [
         "imdb_strict_title"
       ]
-    },
-    {
-      "rank": 9,
-      "title": "Lupin",
-      "weeks_in_top_10": 5,
-      "season": "Lupin: Part 4",
-      "cn_title": "",
-      "year": "2021",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/356434719/s332/Lupin.jpg",
-        "https://m.media-amazon.com/images/M/MV5BMzk4MTc0NWUtZjk3Mi00ODkzLTlkYjItOWRhMTc5MmRiNjI0XkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt2531336",
-      "tmdb_id": "96677",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "Doozie's Doghouse",
-      "weeks_in_top_10": 2,
-      "season": "Doozie's Doghouse: Season 1",
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/355067100/s332/doozies-doghouse.jpg",
-        "https://m.media-amazon.com/images/M/MV5BMzUyNzBjYjMtOWRhZS00OWVjLWJkMDgtODRlYzk3YjAzZmZmXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt47596905",
-      "tmdb_id": "336478",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
     }
   ],
   "metadata_version": 2,
-  "metadata_enriched_at": "2026-12-01T08:57:40.869907+00:00"
+  "metadata_enriched_at": "2026-12-02T14:03:02.128386+00:00"
 }

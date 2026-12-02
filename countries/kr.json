@@ -1,31 +1,36 @@
 {
-  "week": "2026-11-22",
+  "week": "2026-11-29",
   "country_iso2": "KR",
   "country_name": "South Korea",
   "films": [
     {
       "rank": 1,
-      "title": "Possible Love",
-      "weeks_in_top_10": 3,
-      "cn_title": "",
+      "title": "Spider-Man: Brand New Day",
+      "weeks_in_top_10": 1,
+      "cn_title": "蜘蛛侠：崭新之日",
       "year": "2026",
       "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BMTk4NjU5NjQtZjQxOS00OGIwLThhM2MtYWU1OTc4Y2M4NGVmXkEyXkFqcGc@._V1_.jpg"
+        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2934276912.jpg",
+        "https://images.justwatch.com/poster/355393083/s332/untitled-spider-man-sequel.jpg",
+        "https://m.media-amazon.com/images/M/MV5BOWNjYWM3NWItOGE0ZS00MWRjLThiZWEtYjc4ZmNmMmU5ZTVmXkEyXkFqcGc@._V1_.jpg"
       ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt37803364",
-      "tmdb_id": "",
+      "douban_id": "36246195",
+      "douban_url": "https://movie.douban.com/subject/36246195/?suggest=Spider-Man%3A+Brand+New+Day",
+      "imdb_id": "tt22084616",
+      "tmdb_id": "969681",
       "metadata_match_version": 2,
-      "metadata_confidence": "medium",
+      "metadata_confidence": "high",
       "metadata_evidence": [
-        "imdb_strict_title"
+        "douban_strict_title",
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
       ]
     },
     {
       "rank": 2,
       "title": "In the Grey",
-      "weeks_in_top_10": 1,
+      "weeks_in_top_10": 2,
       "cn_title": "",
       "year": "2026",
       "poster_candidates": [
@@ -46,41 +51,19 @@
     },
     {
       "rank": 3,
-      "title": "Never Surrender",
-      "weeks_in_top_10": 2,
-      "cn_title": "",
-      "year": "2012",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/139098175/s332/.jpg",
-        "https://m.media-amazon.com/images/M/MV5BNTYwOTEzMDIwOF5BMl5BanBnXkFtZTcwMTkyNDE4Nw@@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt2108576",
-      "tmdb_id": "330199",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "Heartland",
-      "weeks_in_top_10": 2,
-      "cn_title": "心乡迷踪",
+      "title": "The Mosquito Bowl",
+      "weeks_in_top_10": 1,
+      "cn_title": "蚊子杯：最后一役",
       "year": "2026",
       "poster_candidates": [
-        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936441107.jpg",
-        "https://images.justwatch.com/poster/357150126/s332/hateuraendeu.jpg",
-        "https://m.media-amazon.com/images/M/MV5BYWEzOTg5ZWQtODE1Mi00NzFiLTllYWQtYzk4ZTQ0NjI4YzVjXkEyXkFqcGc@._V1_.jpg"
+        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935699033.jpg",
+        "https://images.justwatch.com/poster/358171703/s332/moseukito-bol-jeonjangyi-majimag-teocidaun.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNzYzOWQ4ZjYtMmQyMS00Y2YwLWIxNDctZDlhNjcxZDE5MjVhXkEyXkFqcGc@._V1_.jpg"
       ],
-      "douban_id": "37515883",
-      "douban_url": "https://movie.douban.com/subject/37515883/?suggest=Heartland",
-      "imdb_id": "tt38213251",
-      "tmdb_id": "1543469",
+      "douban_id": "37305697",
+      "douban_url": "https://movie.douban.com/subject/37305697/?suggest=The+Mosquito+Bowl",
+      "imdb_id": "tt36413910",
+      "tmdb_id": "1458300",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
@@ -91,23 +74,43 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "Backrooms",
-      "weeks_in_top_10": 2,
+      "rank": 4,
+      "title": "Possible Love",
+      "weeks_in_top_10": 4,
       "cn_title": "",
       "year": "2026",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/354202600/s332/baegrum.jpg",
-        "https://m.media-amazon.com/images/M/MV5BYzQyYjZmMjctMzIyZi00MDI0LWJhNGQtMzQ3MTFlNDgwNGM5XkEyXkFqcGc@._V1_.jpg",
-        "https://images.justwatch.com/poster/348714579/s332/.jpg"
+        "https://m.media-amazon.com/images/M/MV5BMTk4NjU5NjQtZjQxOS00OGIwLThhM2MtYWU1OTc4Y2M4NGVmXkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt26657236",
-      "tmdb_id": "1083381",
+      "imdb_id": "tt37803364",
+      "tmdb_id": "",
+      "metadata_match_version": 2,
+      "metadata_confidence": "medium",
+      "metadata_evidence": [
+        "imdb_strict_title"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Steps",
+      "weeks_in_top_10": 2,
+      "cn_title": "童话继姐妹",
+      "year": "2026",
+      "poster_candidates": [
+        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936552187.jpg",
+        "https://images.justwatch.com/poster/357720487/s332/seutebseu.jpg",
+        "https://m.media-amazon.com/images/M/MV5BZTQyNjk2NmUtZWZlYi00ZDY4LWExYzgtNDY1ZGY3YTA2NDhlXkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "37383586",
+      "douban_url": "https://movie.douban.com/subject/37383586/?suggest=Steps",
+      "imdb_id": "tt14413964",
+      "tmdb_id": "1595124",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
+        "douban_strict_title",
         "justwatch_strict_title",
         "imdb_strict_title",
         "year_consensus"
@@ -116,7 +119,7 @@
     {
       "rank": 6,
       "title": "Guarding Stars",
-      "weeks_in_top_10": 1,
+      "weeks_in_top_10": 2,
       "cn_title": "守护星",
       "year": "2026",
       "poster_candidates": [
@@ -139,8 +142,53 @@
     },
     {
       "rank": 7,
+      "title": "Lake Placid 3",
+      "weeks_in_top_10": 1,
+      "cn_title": "",
+      "year": "2010",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/336029408/s332/peulraesideu-3.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNmFlM2I5YzgtZjQ3YS00M2Y3LWFlOTMtM2U3NjBjMjhiN2Q1XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt1499249",
+      "tmdb_id": "44037",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Backrooms",
+      "weeks_in_top_10": 3,
+      "cn_title": "",
+      "year": "2026",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/354202600/s332/baegrum.jpg",
+        "https://m.media-amazon.com/images/M/MV5BYzQyYjZmMjctMzIyZi00MDI0LWJhNGQtMzQ3MTFlNDgwNGM5XkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/348714579/s332/.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt26657236",
+      "tmdb_id": "1083381",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 9,
       "title": "Dirty Money",
-      "weeks_in_top_10": 7,
+      "weeks_in_top_10": 8,
       "cn_title": "",
       "year": "2018",
       "poster_candidates": [
@@ -160,76 +208,26 @@
       ]
     },
     {
-      "rank": 8,
-      "title": "One Year to Live, Buy a Man",
-      "weeks_in_top_10": 3,
+      "rank": 10,
+      "title": "Mantis",
+      "weeks_in_top_10": 9,
       "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BNTg3ZjZmODAtNTZjYS00NDMzLTg3NjYtZWYyMzkyY2VlZjRhXkEyXkFqcGc@._V1_.jpg"
-      ],
+      "year": "",
+      "poster_candidates": [],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt39400541",
+      "imdb_id": "",
       "tmdb_id": "",
       "metadata_match_version": 2,
-      "metadata_confidence": "medium",
-      "metadata_evidence": [
-        "imdb_strict_title"
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Steps",
-      "weeks_in_top_10": 1,
-      "cn_title": "童话继姐妹",
-      "year": "2026",
-      "poster_candidates": [
-        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936552187.jpg",
-        "https://images.justwatch.com/poster/357720487/s332/seutebseu.jpg",
-        "https://m.media-amazon.com/images/M/MV5BZTQyNjk2NmUtZWZlYi00ZDY4LWExYzgtNDY1ZGY3YTA2NDhlXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "37383586",
-      "douban_url": "https://movie.douban.com/subject/37383586/?suggest=Steps",
-      "imdb_id": "tt14413964",
-      "tmdb_id": "1595124",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "douban_strict_title",
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "David",
-      "weeks_in_top_10": 1,
-      "cn_title": "",
-      "year": "2025",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/339833091/s332/david-2025.jpg",
-        "https://m.media-amazon.com/images/M/MV5BODczZDkzMDgtYzRjMi00YWNkLWJhNzMtNGNiMzQxNzE1ZDc3XkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt15678738",
-      "tmdb_id": "1167307",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
+      "metadata_confidence": "none",
+      "metadata_evidence": []
     }
   ],
   "tv": [
     {
       "rank": 1,
       "title": "The Blue Road",
-      "weeks_in_top_10": 1,
+      "weeks_in_top_10": 2,
       "season": "The Blue Road: Limited Series",
       "cn_title": "",
       "year": "2026",
@@ -248,28 +246,8 @@
     },
     {
       "rank": 2,
-      "title": "The Devil's Plan",
-      "weeks_in_top_10": 2,
-      "season": "The Devil's Plan: Season 3",
-      "cn_title": "",
-      "year": "2023",
-      "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BZDI1OTcxMWYtOTUwMy00MmE3LWFjNGEtNWY5OTU4YTczMGU2XkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt27995115",
-      "tmdb_id": "",
-      "metadata_match_version": 2,
-      "metadata_confidence": "medium",
-      "metadata_evidence": [
-        "imdb_strict_title"
-      ]
-    },
-    {
-      "rank": 3,
       "title": "Good Partner",
-      "weeks_in_top_10": 1,
+      "weeks_in_top_10": 2,
       "season": "Good Partner: Season 2",
       "cn_title": "",
       "year": "2024",
@@ -287,18 +265,18 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "Sword & Silence",
-      "weeks_in_top_10": 2,
-      "season": "Sword & Silence: Season 1",
+      "rank": 3,
+      "title": "The Devil's Plan",
+      "weeks_in_top_10": 3,
+      "season": "The Devil's Plan: Season 3",
       "cn_title": "",
-      "year": "2026",
+      "year": "2023",
       "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BMThjYWEyZmMtZGY1Ny00NmU1LTgxZGUtNmZiMzdkZjJkOTZlXkEyXkFqcGc@._V1_.jpg"
+        "https://m.media-amazon.com/images/M/MV5BZDI1OTcxMWYtOTUwMy00MmE3LWFjNGEtNWY5OTU4YTczMGU2XkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt42152429",
+      "imdb_id": "tt27995115",
       "tmdb_id": "",
       "metadata_match_version": 2,
       "metadata_confidence": "medium",
@@ -307,9 +285,9 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "100 Days of Deception",
-      "weeks_in_top_10": 7,
+      "weeks_in_top_10": 8,
       "season": "100 Days of Deception: Limited Series",
       "cn_title": "",
       "year": "2026",
@@ -327,10 +305,10 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "Doctor X: Mafia in White",
-      "weeks_in_top_10": 7,
-      "season": "Doctor X: Mafia in White: Limited Series",
+      "rank": 5,
+      "title": "Nine to Six",
+      "weeks_in_top_10": 1,
+      "season": "Nine to Six: Season1",
       "cn_title": "",
       "year": "",
       "poster_candidates": [],
@@ -343,9 +321,29 @@
       "metadata_evidence": []
     },
     {
+      "rank": 6,
+      "title": "Sword & Silence",
+      "weeks_in_top_10": 3,
+      "season": "Sword & Silence: Season 1",
+      "cn_title": "",
+      "year": "2026",
+      "poster_candidates": [
+        "https://m.media-amazon.com/images/M/MV5BMThjYWEyZmMtZGY1Ny00NmU1LTgxZGUtNmZiMzdkZjJkOTZlXkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt42152429",
+      "tmdb_id": "",
+      "metadata_match_version": 2,
+      "metadata_confidence": "medium",
+      "metadata_evidence": [
+        "imdb_strict_title"
+      ]
+    },
+    {
       "rank": 7,
       "title": "The Devil's Plan B",
-      "weeks_in_top_10": 1,
+      "weeks_in_top_10": 2,
       "season": "The Devil's Plan B: Season 1",
       "cn_title": "",
       "year": "2026",
@@ -367,28 +365,8 @@
     },
     {
       "rank": 8,
-      "title": "Dead-End Job",
-      "weeks_in_top_10": 4,
-      "season": "Dead-End Job: Limited Series",
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BMzRiOWExZWItOTlmOS00N2FjLWFiOWQtYTdkNGY4NjBjMGJiXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt36458668",
-      "tmdb_id": "",
-      "metadata_match_version": 2,
-      "metadata_confidence": "medium",
-      "metadata_evidence": [
-        "imdb_strict_title"
-      ]
-    },
-    {
-      "rank": 9,
       "title": "I am Solo",
-      "weeks_in_top_10": 7,
+      "weeks_in_top_10": 8,
       "season": "I am Solo: Part 34",
       "cn_title": "",
       "year": "2021",
@@ -406,9 +384,25 @@
       ]
     },
     {
+      "rank": 9,
+      "title": "Doctor X: Mafia in White",
+      "weeks_in_top_10": 8,
+      "season": "Doctor X: Mafia in White: Limited Series",
+      "cn_title": "",
+      "year": "",
+      "poster_candidates": [],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "",
+      "tmdb_id": "",
+      "metadata_match_version": 2,
+      "metadata_confidence": "none",
+      "metadata_evidence": []
+    },
+    {
       "rank": 10,
       "title": "Romance School : First & Again",
-      "weeks_in_top_10": 3,
+      "weeks_in_top_10": 4,
       "season": "Romance School : First & Again: Season 2",
       "cn_title": "",
       "year": "2026",
@@ -427,5 +421,5 @@
     }
   ],
   "metadata_version": 2,
-  "metadata_enriched_at": "2026-12-01T08:57:40.869907+00:00"
+  "metadata_enriched_at": "2026-12-02T14:03:02.128386+00:00"
 }
