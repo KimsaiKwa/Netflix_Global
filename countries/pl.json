@@ -343,15 +343,19 @@
       "weeks_in_top_10": 1,
       "season": "Toos: The Van der Valk Kidnapping: Limited Series",
       "cn_title": "",
-      "year": "",
-      "poster_candidates": [],
+      "year": "2026",
+      "poster_candidates": [
+        "https://m.media-amazon.com/images/M/MV5BZjhlMTBmMzUtYWM5Ni00NWFjLWEwYTktZTUzNjc5MjA4NWI0XkEyXkFqcGc@._V1_.jpg"
+      ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "",
+      "imdb_id": "tt38681811",
       "tmdb_id": "",
       "metadata_match_version": 2,
-      "metadata_confidence": "none",
-      "metadata_evidence": []
+      "metadata_confidence": "medium",
+      "metadata_evidence": [
+        "imdb_strict_title"
+      ]
     },
     {
       "rank": 8,
@@ -424,5 +428,5 @@
     }
   ],
   "metadata_version": 2,
-  "metadata_enriched_at": "2026-12-06T00:58:13.972613+00:00"
+  "metadata_enriched_at": "2026-12-07T01:12:33.595871+00:00"
 }

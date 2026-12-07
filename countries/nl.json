@@ -226,15 +226,19 @@
       "weeks_in_top_10": 1,
       "season": "Toos: The Van der Valk Kidnapping: Limited Series",
       "cn_title": "",
-      "year": "",
-      "poster_candidates": [],
+      "year": "2026",
+      "poster_candidates": [
+        "https://m.media-amazon.com/images/M/MV5BZjhlMTBmMzUtYWM5Ni00NWFjLWEwYTktZTUzNjc5MjA4NWI0XkEyXkFqcGc@._V1_.jpg"
+      ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "",
+      "imdb_id": "tt38681811",
       "tmdb_id": "",
       "metadata_match_version": 2,
-      "metadata_confidence": "none",
-      "metadata_evidence": []
+      "metadata_confidence": "medium",
+      "metadata_evidence": [
+        "imdb_strict_title"
+      ]
     },
     {
       "rank": 2,
@@ -434,17 +438,24 @@
       "weeks_in_top_10": 4,
       "season": "The Golden Hour: Season 2",
       "cn_title": "",
-      "year": "",
-      "poster_candidates": [],
+      "year": "2005",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/320254561/s332/.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNWRkZjgyNGUtYzU0OS00MDUzLTg1YTQtYjhmOTQ1Mzk2ZGJjXkEyXkFqcGc@._V1_.jpg"
+      ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "",
-      "tmdb_id": "",
+      "imdb_id": "tt0465332",
+      "tmdb_id": "11359",
       "metadata_match_version": 2,
-      "metadata_confidence": "none",
-      "metadata_evidence": []
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
     }
   ],
   "metadata_version": 2,
-  "metadata_enriched_at": "2026-12-06T00:58:13.972613+00:00"
+  "metadata_enriched_at": "2026-12-07T01:12:33.595871+00:00"
 }
