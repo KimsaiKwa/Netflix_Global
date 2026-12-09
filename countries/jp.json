@@ -1,39 +1,39 @@
 {
-  "week": "2026-11-29",
+  "week": "2026-12-06",
   "country_iso2": "JP",
   "country_name": "Japan",
   "films": [
     {
       "rank": 1,
-      "title": "One Year to Live, Buy a Man",
-      "weeks_in_top_10": 4,
+      "title": "I Don't Know You,",
+      "weeks_in_top_10": 2,
       "cn_title": "",
       "year": "2026",
       "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BNTg3ZjZmODAtNTZjYS00NDMzLTg3NjYtZWYyMzkyY2VlZjRhXkEyXkFqcGc@._V1_.jpg"
+        "https://images.justwatch.com/poster/346228726/s332/si-haanatawozhi-ranai.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt39400541",
-      "tmdb_id": "",
+      "imdb_id": "",
+      "tmdb_id": "1628081",
       "metadata_match_version": 2,
       "metadata_confidence": "medium",
       "metadata_evidence": [
-        "imdb_strict_title"
+        "justwatch_strict_title"
       ]
     },
     {
       "rank": 2,
-      "title": "I Am KIRISHIMA",
+      "title": "My Crazy Feminist Girlfriend",
       "weeks_in_top_10": 1,
       "cn_title": "",
-      "year": "2025",
+      "year": "2026",
       "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BNWU2NWVhNmUtM2RhNi00ZTNmLWExMzYtYmUzNTVjZjYxZGI2XkEyXkFqcGc@._V1_.jpg"
+        "https://m.media-amazon.com/images/M/MV5BMmQxYWI3YzAtODg0MS00YjlhLWE3NWEtMGVjNWViYmQwZDc2XkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt35870713",
+      "imdb_id": "tt39107065",
       "tmdb_id": "",
       "metadata_match_version": 2,
       "metadata_confidence": "medium",
@@ -43,38 +43,16 @@
     },
     {
       "rank": 3,
-      "title": "The Final Piece",
+      "title": "The Roundup: No Way Out",
       "weeks_in_top_10": 1,
       "cn_title": "",
-      "year": "2018",
+      "year": "2023",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/343640245/s332/.jpg",
-        "https://m.media-amazon.com/images/M/MV5BZGZhNGU4YTEtZjBhYS00MjIzLTlkMWItZWE4NzIxNzJlZGMwXkEyXkFqcGc@._V1_.jpg"
+        "https://m.media-amazon.com/images/M/MV5BMWRmZjhhMWMtNzdlMi00YWYzLTgzNzMtM2JlMmVhMjQyNDI1XkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt9033520",
-      "tmdb_id": "",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "Higuma!! The Killer Bear",
-      "weeks_in_top_10": 1,
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BMjhiNzQ4ZDQtNTM3My00OTdlLWEzNTQtN2QxMWI0MTljNzQwXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt41732373",
+      "imdb_id": "tt21364552",
       "tmdb_id": "",
       "metadata_match_version": 2,
       "metadata_confidence": "medium",
@@ -83,9 +61,24 @@
       ]
     },
     {
+      "rank": 4,
+      "title": "#Iwilltellyouthetruth",
+      "weeks_in_top_10": 1,
+      "cn_title": "",
+      "year": "",
+      "poster_candidates": [],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "",
+      "tmdb_id": "",
+      "metadata_match_version": 2,
+      "metadata_confidence": "none",
+      "metadata_evidence": []
+    },
+    {
       "rank": 5,
       "title": "Blacklight",
-      "weeks_in_top_10": 1,
+      "weeks_in_top_10": 2,
       "cn_title": "",
       "year": "2022",
       "poster_candidates": [
@@ -106,83 +99,16 @@
     },
     {
       "rank": 6,
-      "title": "I Don't Know You,",
-      "weeks_in_top_10": 1,
+      "title": "One Year to Live, Buy a Man",
+      "weeks_in_top_10": 5,
       "cn_title": "",
       "year": "2026",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/346228726/s332/si-haanatawozhi-ranai.jpg"
+        "https://m.media-amazon.com/images/M/MV5BNTg3ZjZmODAtNTZjYS00NDMzLTg3NjYtZWYyMzkyY2VlZjRhXkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "",
-      "tmdb_id": "1628081",
-      "metadata_match_version": 2,
-      "metadata_confidence": "medium",
-      "metadata_evidence": [
-        "justwatch_strict_title"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Steps",
-      "weeks_in_top_10": 1,
-      "cn_title": "童话继姐妹",
-      "year": "2026",
-      "poster_candidates": [
-        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936552187.jpg",
-        "https://images.justwatch.com/poster/357720487/s332/seutebseu.jpg",
-        "https://m.media-amazon.com/images/M/MV5BZTQyNjk2NmUtZWZlYi00ZDY4LWExYzgtNDY1ZGY3YTA2NDhlXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "37383586",
-      "douban_url": "https://movie.douban.com/subject/37383586/?suggest=Steps",
-      "imdb_id": "tt14413964",
-      "tmdb_id": "1595124",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "douban_strict_title",
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Guarding Stars",
-      "weeks_in_top_10": 2,
-      "cn_title": "守护星",
-      "year": "2026",
-      "poster_candidates": [
-        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937626548.jpg",
-        "https://images.justwatch.com/poster/357367247/s332/seutayi-bodigadeu.jpg",
-        "https://m.media-amazon.com/images/M/MV5BODcwOTdjZTItZDA5Zi00YzgwLTkwMmQtNTk2Zjc2ZDc1ZjlkXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "37862971",
-      "douban_url": "https://movie.douban.com/subject/37862971/?suggest=Guarding+Stars",
-      "imdb_id": "tt6611324",
-      "tmdb_id": "1551025",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "douban_strict_title",
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Godzilla Minus One",
-      "weeks_in_top_10": 6,
-      "cn_title": "",
-      "year": "2023",
-      "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BMjc5MjllMGUtMDIwMS00ZDVkLWEzODQtM2NlMTMwMTZhNThmXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt23289160",
+      "imdb_id": "tt39400541",
       "tmdb_id": "",
       "metadata_match_version": 2,
       "metadata_confidence": "medium",
@@ -191,35 +117,121 @@
       ]
     },
     {
-      "rank": 10,
-      "title": "The Mosquito Bowl",
+      "rank": 7,
+      "title": "Men of Plastic",
       "weeks_in_top_10": 1,
-      "cn_title": "蚊子杯：最后一役",
-      "year": "2026",
+      "cn_title": "",
+      "year": "2022",
       "poster_candidates": [
-        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935699033.jpg",
-        "https://images.justwatch.com/poster/358171703/s332/moseukito-bol-jeonjangyi-majimag-teocidaun.jpg",
-        "https://m.media-amazon.com/images/M/MV5BNzYzOWQ4ZjYtMmQyMS00Y2YwLWIxNDctZDlhNjcxZDE5MjVhXkEyXkFqcGc@._V1_.jpg"
+        "https://m.media-amazon.com/images/M/MV5BY2Q1MGQ4YTgtMTkzMi00ZTRjLTk5NTktMzk3MDYxYTI4Yjk4XkEyXkFqcGc@._V1_.jpg"
       ],
-      "douban_id": "37305697",
-      "douban_url": "https://movie.douban.com/subject/37305697/?suggest=The+Mosquito+Bowl",
-      "imdb_id": "tt36413910",
-      "tmdb_id": "1458300",
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt23157348",
+      "tmdb_id": "",
+      "metadata_match_version": 2,
+      "metadata_confidence": "medium",
+      "metadata_evidence": [
+        "imdb_strict_title"
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "The Final Piece",
+      "weeks_in_top_10": 2,
+      "cn_title": "",
+      "year": "2018",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/343640245/s332/.jpg",
+        "https://m.media-amazon.com/images/M/MV5BZGZhNGU4YTEtZjBhYS00MjIzLTlkMWItZWE4NzIxNzJlZGMwXkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt9033520",
+      "tmdb_id": "",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
-        "douban_strict_title",
         "justwatch_strict_title",
         "imdb_strict_title",
         "year_consensus"
       ]
+    },
+    {
+      "rank": 9,
+      "title": "Stolen Identity Final Hacking Game",
+      "weeks_in_top_10": 1,
+      "cn_title": "",
+      "year": "",
+      "poster_candidates": [],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "",
+      "tmdb_id": "",
+      "metadata_match_version": 2,
+      "metadata_confidence": "none",
+      "metadata_evidence": []
+    },
+    {
+      "rank": 10,
+      "title": "Badboys -the Movie-",
+      "weeks_in_top_10": 1,
+      "cn_title": "",
+      "year": "",
+      "poster_candidates": [],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "",
+      "tmdb_id": "",
+      "metadata_match_version": 2,
+      "metadata_confidence": "none",
+      "metadata_evidence": []
     }
   ],
   "tv": [
     {
       "rank": 1,
+      "title": "HONEY TRAP",
+      "weeks_in_top_10": 1,
+      "season": "HONEY TRAP: Season 1",
+      "cn_title": "",
+      "year": "2026",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/358419834/s332/hanitoratsupu-2026.jpg",
+        "https://m.media-amazon.com/images/M/MV5BYjczYjkyMmEtOTkyZC00ZDAzLWEyN2UtNjgyODg3ZWE3NzgzXkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt51314202",
+      "tmdb_id": "344318",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Fool Night",
+      "weeks_in_top_10": 2,
+      "season": "Fool Night: Season 1",
+      "cn_title": "",
+      "year": "",
+      "poster_candidates": [],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "",
+      "tmdb_id": "",
+      "metadata_match_version": 2,
+      "metadata_confidence": "none",
+      "metadata_evidence": []
+    },
+    {
+      "rank": 3,
       "title": "Extraordinary Attorney Minami",
-      "weeks_in_top_10": 6,
+      "weeks_in_top_10": 7,
       "season": "Extraordinary Attorney Minami: Season 1",
       "cn_title": "",
       "year": "2026",
@@ -237,29 +249,9 @@
       ]
     },
     {
-      "rank": 2,
-      "title": "The Blue Road",
-      "weeks_in_top_10": 2,
-      "season": "The Blue Road: Limited Series",
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BYTE2YjI4MDctMTY3YS00ODYyLTgwOTMtZmVkZDljZGQ3OWI1XkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt38336631",
-      "tmdb_id": "",
-      "metadata_match_version": 2,
-      "metadata_confidence": "medium",
-      "metadata_evidence": [
-        "imdb_strict_title"
-      ]
-    },
-    {
-      "rank": 3,
+      "rank": 4,
       "title": "LOST10",
-      "weeks_in_top_10": 7,
+      "weeks_in_top_10": 8,
       "season": "LOST10: Season 1",
       "cn_title": "",
       "year": "2026",
@@ -281,9 +273,9 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "Picturelogue ～Escape From Oogiri Labyrinth～",
-      "weeks_in_top_10": 1,
+      "weeks_in_top_10": 2,
       "season": "Picturelogue ～Escape From Oogiri Labyrinth～: Season 1",
       "cn_title": "",
       "year": "2026",
@@ -301,9 +293,9 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "The Apothecary Diaries",
-      "weeks_in_top_10": 8,
+      "weeks_in_top_10": 9,
       "season": "The Apothecary Diaries: Season 3",
       "cn_title": "",
       "year": "2023",
@@ -322,9 +314,72 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "Last One Standing",
+      "rank": 7,
+      "title": "Vivant",
+      "weeks_in_top_10": 21,
+      "season": "Vivant: Season 1",
+      "cn_title": "",
+      "year": "2023",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/310470283/s332/vivant.jpg",
+        "https://m.media-amazon.com/images/M/MV5BYzJjZDQxZTQtMTM5Zi00M2U0LTg2YjEtZDU4ZTM2YWVhZWU1XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt28314144",
+      "tmdb_id": "218038",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "The Blue Road",
       "weeks_in_top_10": 3,
+      "season": "The Blue Road: Limited Series",
+      "cn_title": "",
+      "year": "2026",
+      "poster_candidates": [
+        "https://m.media-amazon.com/images/M/MV5BYTE2YjI4MDctMTY3YS00ODYyLTgwOTMtZmVkZDljZGQ3OWI1XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt38336631",
+      "tmdb_id": "",
+      "metadata_match_version": 2,
+      "metadata_confidence": "medium",
+      "metadata_evidence": [
+        "imdb_strict_title"
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Firefly Wedding",
+      "weeks_in_top_10": 7,
+      "season": "Firefly Wedding: Season 1",
+      "cn_title": "",
+      "year": "2026",
+      "poster_candidates": [
+        "https://m.media-amazon.com/images/M/MV5BYzQ0ODJjYTQtZGY0Mi00MGQ5LTljZDQtZDQxZmFmMzdmNjY1XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt39394153",
+      "tmdb_id": "",
+      "metadata_match_version": 2,
+      "metadata_confidence": "medium",
+      "metadata_evidence": [
+        "imdb_strict_title"
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "Last One Standing",
+      "weeks_in_top_10": 4,
       "season": "Last One Standing: Season 4",
       "cn_title": "",
       "year": "",
@@ -336,80 +391,8 @@
       "metadata_match_version": 2,
       "metadata_confidence": "none",
       "metadata_evidence": []
-    },
-    {
-      "rank": 7,
-      "title": "PoliticaLupin",
-      "weeks_in_top_10": 8,
-      "season": "PoliticaLupin: Season 1",
-      "cn_title": "",
-      "year": "",
-      "poster_candidates": [],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "",
-      "tmdb_id": "",
-      "metadata_match_version": 2,
-      "metadata_confidence": "none",
-      "metadata_evidence": []
-    },
-    {
-      "rank": 8,
-      "title": "Bones of Steel",
-      "weeks_in_top_10": 1,
-      "season": "Bones of Steel: Season 1",
-      "cn_title": "",
-      "year": "2020",
-      "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BYzQ2ODBiZjgtNjRkMS00ZDI1LThlOTUtMWI2NTgzMTgxMGFkXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt11322730",
-      "tmdb_id": "",
-      "metadata_match_version": 2,
-      "metadata_confidence": "medium",
-      "metadata_evidence": [
-        "imdb_strict_title"
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Fool Night",
-      "weeks_in_top_10": 1,
-      "season": "Fool Night: Season 1",
-      "cn_title": "",
-      "year": "",
-      "poster_candidates": [],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "",
-      "tmdb_id": "",
-      "metadata_match_version": 2,
-      "metadata_confidence": "none",
-      "metadata_evidence": []
-    },
-    {
-      "rank": 10,
-      "title": "Did Someone Happen to Mention Me?",
-      "weeks_in_top_10": 6,
-      "season": "Did Someone Happen to Mention Me?: Season 1",
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BMDc1NGFkY2UtMjY0Zi00N2IyLWI3MDgtOTUxOTVlZDJkYjk2XkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt38337376",
-      "tmdb_id": "",
-      "metadata_match_version": 2,
-      "metadata_confidence": "medium",
-      "metadata_evidence": [
-        "imdb_strict_title"
-      ]
     }
   ],
   "metadata_version": 2,
-  "metadata_enriched_at": "2026-12-08T06:27:10.458440+00:00"
+  "metadata_enriched_at": "2026-12-09T02:00:33.075866+00:00"
 }
