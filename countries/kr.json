@@ -275,15 +275,19 @@
       "weeks_in_top_10": 2,
       "season": "Nine to Six: Season1",
       "cn_title": "",
-      "year": "",
-      "poster_candidates": [],
+      "year": "2026",
+      "poster_candidates": [
+        "https://m.media-amazon.com/images/M/MV5BMTY0ZjU2N2YtNDhjYy00NjA0LWFjNjctM2I0YTM4YzcxYWVhXkEyXkFqcGc@._V1_.jpg"
+      ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "",
+      "imdb_id": "tt41743360",
       "tmdb_id": "",
       "metadata_match_version": 2,
-      "metadata_confidence": "none",
-      "metadata_evidence": []
+      "metadata_confidence": "medium",
+      "metadata_evidence": [
+        "imdb_strict_title"
+      ]
     },
     {
       "rank": 5,
@@ -379,8 +383,9 @@
       "cn_title": "",
       "year": "2026",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/357661983/s332/.jpg",
-        "https://m.media-amazon.com/images/M/MV5BNzJmZTk2M2MtNjgyMy00NGM0LWE1OTgtMDg0NWMzYmZhZDg3XkEyXkFqcGc@._V1_.jpg"
+        "https://images.justwatch.com/poster/357661983/s332/debeulseupeulraen-b.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNzJmZTk2M2MtNjgyMy00NGM0LWE1OTgtMDg0NWMzYmZhZDg3XkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/357661983/s332/.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
@@ -416,5 +421,5 @@
     }
   ],
   "metadata_version": 2,
-  "metadata_enriched_at": "2026-12-09T02:00:33.075866+00:00"
+  "metadata_enriched_at": "2026-12-10T08:18:54.944300+00:00"
 }

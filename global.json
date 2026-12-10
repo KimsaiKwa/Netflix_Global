@@ -462,19 +462,22 @@
       "runtime_hours": 1.6333,
       "weeks_in_top_10": 1,
       "source_category": "Films (English)",
-      "cn_title": "",
+      "cn_title": "超级马力欧银河大电影",
       "year": "2026",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/342918218/s332/super-mario-galaxy-le-film.jpg",
-        "https://m.media-amazon.com/images/M/MV5BMGIzMGI4OWYtNzdkMy00MjJlLWJiMDMtZjY1Y2UwMzQ0YzY3XkEyXkFqcGc@._V1_.jpg"
+        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2930472372.jpg",
+        "https://images.justwatch.com/poster/342918218/s332/the-super-mario-galaxy-movie.jpg",
+        "https://m.media-amazon.com/images/M/MV5BMGIzMGI4OWYtNzdkMy00MjJlLWJiMDMtZjY1Y2UwMzQ0YzY3XkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/342918218/s332/super-mario-galaxy-le-film.jpg"
       ],
-      "douban_id": "",
-      "douban_url": "",
+      "douban_id": "36806351",
+      "douban_url": "https://movie.douban.com/subject/36806351/?suggest=The+Super+Mario+Galaxy+Movie",
       "imdb_id": "tt28650488",
       "tmdb_id": "1226863",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
+        "douban_strict_title",
         "justwatch_strict_title",
         "imdb_strict_title",
         "year_consensus"
@@ -727,8 +730,9 @@
       "cn_title": "",
       "year": "2025",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/358081581/s332/the-hunting-wives.jpg",
+        "https://images.justwatch.com/poster/358417943/s332/the-hunting-wives.jpg",
         "https://m.media-amazon.com/images/M/MV5BMGNhMjZiYjgtYjVhYy00NGNjLTgyYTItNDA3NzVhYTBjYjRmXkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/358081581/s332/the-hunting-wives.jpg",
         "https://images.justwatch.com/poster/333611736/s332/the-hunting-wives.jpg",
         "https://m.media-amazon.com/images/M/MV5BZGYyODY2ODQtM2U2ZS00MWEzLTk5YTgtMjIyZmQ1OTdjOTI5XkEyXkFqcGc@._V1_.jpg"
       ],
@@ -785,8 +789,9 @@
       "cn_title": "",
       "year": "2025",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/358081581/s332/the-hunting-wives.jpg",
+        "https://images.justwatch.com/poster/358417943/s332/the-hunting-wives.jpg",
         "https://m.media-amazon.com/images/M/MV5BMGNhMjZiYjgtYjVhYy00NGNjLTgyYTItNDA3NzVhYTBjYjRmXkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/358081581/s332/the-hunting-wives.jpg",
         "https://images.justwatch.com/poster/333611736/s332/the-hunting-wives.jpg",
         "https://m.media-amazon.com/images/M/MV5BZGYyODY2ODQtM2U2ZS00MWEzLTk5YTgtMjIyZmQ1OTdjOTI5XkEyXkFqcGc@._V1_.jpg"
       ],
@@ -944,5 +949,5 @@
     }
   ],
   "metadata_version": 2,
-  "metadata_enriched_at": "2026-12-09T02:00:33.075866+00:00"
+  "metadata_enriched_at": "2026-12-10T08:18:54.944300+00:00"
 }

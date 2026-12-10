@@ -191,16 +191,20 @@
       "rank": 10,
       "title": "Snake Eyes: G.I. Joe Origins",
       "weeks_in_top_10": 2,
-      "cn_title": "",
-      "year": "",
-      "poster_candidates": [],
-      "douban_id": "",
-      "douban_url": "",
+      "cn_title": "特种部队：蛇眼起源",
+      "year": "2021",
+      "poster_candidates": [
+        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2709891880.jpg"
+      ],
+      "douban_id": "30396443",
+      "douban_url": "https://movie.douban.com/subject/30396443/?suggest=%E7%89%B9%E7%A7%8D%E9%83%A8%E9%98%9F%EF%BC%9A%E8%9B%87%E7%9C%BC%E8%B5%B7%E6%BA%90",
       "imdb_id": "",
       "tmdb_id": "",
       "metadata_match_version": 2,
-      "metadata_confidence": "none",
-      "metadata_evidence": []
+      "metadata_confidence": "medium",
+      "metadata_evidence": [
+        "douban_strict_title"
+      ]
     }
   ],
   "tv": [
@@ -382,8 +386,9 @@
       "cn_title": "",
       "year": "2025",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/358081581/s332/the-hunting-wives.jpg",
+        "https://images.justwatch.com/poster/358417943/s332/the-hunting-wives.jpg",
         "https://m.media-amazon.com/images/M/MV5BMGNhMjZiYjgtYjVhYy00NGNjLTgyYTItNDA3NzVhYTBjYjRmXkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/358081581/s332/the-hunting-wives.jpg",
         "https://images.justwatch.com/poster/333611736/s332/the-hunting-wives.jpg",
         "https://m.media-amazon.com/images/M/MV5BZGYyODY2ODQtM2U2ZS00MWEzLTk5YTgtMjIyZmQ1OTdjOTI5XkEyXkFqcGc@._V1_.jpg"
       ],
@@ -421,5 +426,5 @@
     }
   ],
   "metadata_version": 2,
-  "metadata_enriched_at": "2026-12-09T02:00:33.075866+00:00"
+  "metadata_enriched_at": "2026-12-10T08:18:54.944300+00:00"
 }
