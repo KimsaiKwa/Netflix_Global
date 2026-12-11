@@ -270,15 +270,19 @@
       "weeks_in_top_10": 3,
       "season": "The Law of Beasts: Season 1",
       "cn_title": "",
-      "year": "",
-      "poster_candidates": [],
+      "year": "2026",
+      "poster_candidates": [
+        "https://m.media-amazon.com/images/M/MV5BNTI1NzRkOTAtNzFhMi00NmE4LWFjNTYtZGNiZmMzYzNjZDU4XkEyXkFqcGc@._V1_.jpg"
+      ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "",
+      "imdb_id": "tt44079238",
       "tmdb_id": "",
       "metadata_match_version": 2,
-      "metadata_confidence": "none",
-      "metadata_evidence": []
+      "metadata_confidence": "medium",
+      "metadata_evidence": [
+        "imdb_strict_title"
+      ]
     },
     {
       "rank": 4,
@@ -431,5 +435,5 @@
     }
   ],
   "metadata_version": 2,
-  "metadata_enriched_at": "2026-12-10T08:18:54.944300+00:00"
+  "metadata_enriched_at": "2026-12-11T09:43:27.697061+00:00"
 }
