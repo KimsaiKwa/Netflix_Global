@@ -1,23 +1,23 @@
 {
-  "week": "2026-12-06",
+  "week": "2026-12-13",
   "country_iso2": "NL",
   "country_name": "Netherlands",
   "films": [
     {
       "rank": 1,
-      "title": "Spider-Man: Brand New Day",
-      "weeks_in_top_10": 2,
-      "cn_title": "蜘蛛侠：崭新之日",
+      "title": "Bad Day",
+      "weeks_in_top_10": 1,
+      "cn_title": "超级倒霉日",
       "year": "2026",
       "poster_candidates": [
-        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2934276912.jpg",
-        "https://images.justwatch.com/poster/355393083/s332/untitled-spider-man-sequel.jpg",
-        "https://m.media-amazon.com/images/M/MV5BOWNjYWM3NWItOGE0ZS00MWRjLThiZWEtYjc4ZmNmMmU5ZTVmXkEyXkFqcGc@._V1_.jpg"
+        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937263770.jpg",
+        "https://images.justwatch.com/poster/359185004/s332/bad-day.jpg",
+        "https://m.media-amazon.com/images/M/MV5BOGJhZjdjYzUtNTk0NS00MDlhLTk5M2QtNjBmODYxMDQ4YWQxXkEyXkFqcGc@._V1_.jpg"
       ],
-      "douban_id": "36246195",
-      "douban_url": "https://movie.douban.com/subject/36246195/?suggest=Spider-Man%3A+Brand+New+Day",
-      "imdb_id": "tt22084616",
-      "tmdb_id": "969681",
+      "douban_id": "37437634",
+      "douban_url": "https://movie.douban.com/subject/37437634/?suggest=Bad+Day",
+      "imdb_id": "tt37593192",
+      "tmdb_id": "1515392",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
@@ -30,7 +30,7 @@
     {
       "rank": 2,
       "title": "In a Holidaze",
-      "weeks_in_top_10": 1,
+      "weeks_in_top_10": 2,
       "cn_title": "重返心动圣诞",
       "year": "2026",
       "poster_candidates": [
@@ -53,27 +53,54 @@
     },
     {
       "rank": 3,
-      "title": "The Hunchback, Soul of Paris",
-      "weeks_in_top_10": 2,
+      "title": "Paw Patrol: The Movie",
+      "weeks_in_top_10": 26,
       "cn_title": "",
-      "year": "2026",
+      "year": "2021",
       "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BMWNhN2I2NWUtODkyMi00MmNmLWI3MzUtZTMyZDgxZWFiMDg1XkEyXkFqcGc@._V1_.jpg"
+        "https://images.justwatch.com/poster/327084380/s332/la-pat-patrouille-le-film.jpg",
+        "https://m.media-amazon.com/images/M/MV5BYTJmM2Q1YTMtZjQ1Yi00NGYzLTlhZWEtOTc1NGJkMjYzMTQ4XkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt37267166",
-      "tmdb_id": "",
+      "imdb_id": "tt11832046",
+      "tmdb_id": "675445",
       "metadata_match_version": 2,
-      "metadata_confidence": "medium",
+      "metadata_confidence": "high",
       "metadata_evidence": [
-        "imdb_strict_title"
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
       ]
     },
     {
       "rank": 4,
-      "title": "Guarding Stars",
+      "title": "Spider-Man: Brand New Day",
       "weeks_in_top_10": 3,
+      "cn_title": "蜘蛛侠：崭新之日",
+      "year": "2026",
+      "poster_candidates": [
+        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2934276912.jpg",
+        "https://images.justwatch.com/poster/355393083/s332/untitled-spider-man-sequel.jpg",
+        "https://m.media-amazon.com/images/M/MV5BOWNjYWM3NWItOGE0ZS00MWRjLThiZWEtYjc4ZmNmMmU5ZTVmXkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "36246195",
+      "douban_url": "https://movie.douban.com/subject/36246195/?suggest=Spider-Man%3A+Brand+New+Day",
+      "imdb_id": "tt22084616",
+      "tmdb_id": "969681",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "douban_strict_title",
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Guarding Stars",
+      "weeks_in_top_10": 4,
       "cn_title": "守护星",
       "year": "2026",
       "poster_candidates": [
@@ -95,33 +122,9 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "The Mosquito Bowl",
-      "weeks_in_top_10": 2,
-      "cn_title": "蚊子杯：最后一役",
-      "year": "2026",
-      "poster_candidates": [
-        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935699033.jpg",
-        "https://images.justwatch.com/poster/358171703/s332/moseukito-bol-jeonjangyi-majimag-teocidaun.jpg",
-        "https://m.media-amazon.com/images/M/MV5BNzYzOWQ4ZjYtMmQyMS00Y2YwLWIxNDctZDlhNjcxZDE5MjVhXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "37305697",
-      "douban_url": "https://movie.douban.com/subject/37305697/?suggest=The+Mosquito+Bowl",
-      "imdb_id": "tt36413910",
-      "tmdb_id": "1458300",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "douban_strict_title",
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
       "rank": 6,
-      "title": "De film van Rutger, Thomas & Paco 2",
-      "weeks_in_top_10": 1,
+      "title": "Dr. Seuss' The Grinch",
+      "weeks_in_top_10": 13,
       "cn_title": "",
       "year": "",
       "poster_candidates": [],
@@ -135,18 +138,18 @@
     },
     {
       "rank": 7,
-      "title": "De film van Rutger, Thomas & Paco",
+      "title": "Proxies",
       "weeks_in_top_10": 1,
       "cn_title": "",
-      "year": "2025",
+      "year": "1921",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/330641686/s332/de-film-van-rutger-thomas-and-paco.jpg",
-        "https://m.media-amazon.com/images/M/MV5BNmZmZjhhN2QtM2NkNy00ZGExLThmMTItNTU1MWE1NzM2YTVjXkEyXkFqcGc@._V1_.jpg"
+        "https://images.justwatch.com/poster/320384469/s332/.jpg",
+        "https://m.media-amazon.com/images/M/MV5BZjQ5ZWJjODEtYTY0Mi00MWU0LWE4OTAtZjZkYTVjNGU2Y2E3XkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt36650010",
-      "tmdb_id": "1494468",
+      "imdb_id": "tt0012595",
+      "tmdb_id": "623318",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
@@ -157,23 +160,21 @@
     },
     {
       "rank": 8,
-      "title": "Steps",
-      "weeks_in_top_10": 3,
-      "cn_title": "童话继姐妹",
+      "title": "Permafrost",
+      "weeks_in_top_10": 1,
+      "cn_title": "",
       "year": "2026",
       "poster_candidates": [
-        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936552187.jpg",
-        "https://images.justwatch.com/poster/357720487/s332/seutebseu.jpg",
-        "https://m.media-amazon.com/images/M/MV5BZTQyNjk2NmUtZWZlYi00ZDY4LWExYzgtNDY1ZGY3YTA2NDhlXkEyXkFqcGc@._V1_.jpg"
+        "https://images.justwatch.com/poster/359180174/s332/permafrost-2026.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNTY5YzM1ZWQtMGMxYS00YWY5LTliYjctYjc5MTQ0NjRmMjhkXkEyXkFqcGc@._V1_.jpg"
       ],
-      "douban_id": "37383586",
-      "douban_url": "https://movie.douban.com/subject/37383586/?suggest=Steps",
-      "imdb_id": "tt14413964",
-      "tmdb_id": "1595124",
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt39396318",
+      "tmdb_id": "1625106",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
-        "douban_strict_title",
         "justwatch_strict_title",
         "imdb_strict_title",
         "year_consensus"
@@ -181,8 +182,8 @@
     },
     {
       "rank": 9,
-      "title": "Dr. Seuss' The Grinch",
-      "weeks_in_top_10": 12,
+      "title": "De film van Rutger, Thomas & Paco 2",
+      "weeks_in_top_10": 2,
       "cn_title": "",
       "year": "",
       "poster_candidates": [],
@@ -197,7 +198,7 @@
     {
       "rank": 10,
       "title": "Tummy Tom: A New Friend for Tummy Tom",
-      "weeks_in_top_10": 12,
+      "weeks_in_top_10": 13,
       "cn_title": "",
       "year": "2024",
       "poster_candidates": [
@@ -218,7 +219,7 @@
     {
       "rank": 1,
       "title": "Toos: The Van der Valk Kidnapping",
-      "weeks_in_top_10": 2,
+      "weeks_in_top_10": 3,
       "season": "Toos: The Van der Valk Kidnapping: Limited Series",
       "cn_title": "",
       "year": "2026",
@@ -237,14 +238,38 @@
     },
     {
       "rank": 2,
-      "title": "Trinity",
+      "title": "YOLANTHE",
       "weeks_in_top_10": 1,
+      "season": "YOLANTHE: Season 2",
+      "cn_title": "",
+      "year": "2025",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/331705097/s332/yolanthe.jpg",
+        "https://m.media-amazon.com/images/M/MV5BOThkNGVkMzQtYjcwOS00ZGJmLWI5MmEtZWYyMzYxMzUwYzM0XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt33989829",
+      "tmdb_id": "290388",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Trinity",
+      "weeks_in_top_10": 2,
       "season": "Trinity: Season 1",
       "cn_title": "",
       "year": "2026",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/358413441/s332/trinity.jpg",
-        "https://m.media-amazon.com/images/M/MV5BNDkyMmQwMTMtNDRiNC00MDkzLTk5MWItYzZhNTM3ZjdhMWQ3XkEyXkFqcGc@._V1_.jpg"
+        "https://images.justwatch.com/poster/359247232/s332/trinity.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNDkyMmQwMTMtNDRiNC00MDkzLTk5MWItYzZhNTM3ZjdhMWQ3XkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/358413441/s332/trinity.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
@@ -259,9 +284,32 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "The Hunting Wives",
+      "rank": 4,
+      "title": "Pride and Prejudice",
       "weeks_in_top_10": 2,
+      "season": "Pride and Prejudice: Limited Series",
+      "cn_title": "",
+      "year": "1995",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/307714967/s332/Stolz-und-Vorurteil.jpg",
+        "https://m.media-amazon.com/images/M/MV5BYzNkMjRmZGMtODg1Ni00MjIxLWI4MTYtOGEwM2YyMmZiMjUzXkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt0112130",
+      "tmdb_id": "1457",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "The Hunting Wives",
+      "weeks_in_top_10": 3,
       "season": "The Hunting Wives: Season 1",
       "cn_title": "",
       "year": "2025",
@@ -285,32 +333,9 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "Pride and Prejudice",
-      "weeks_in_top_10": 1,
-      "season": "Pride and Prejudice: Limited Series",
-      "cn_title": "",
-      "year": "1995",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/307714967/s332/Stolz-und-Vorurteil.jpg",
-        "https://m.media-amazon.com/images/M/MV5BYzNkMjRmZGMtODg1Ni00MjIxLWI4MTYtOGEwM2YyMmZiMjUzXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt0112130",
-      "tmdb_id": "1457",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 5,
+      "rank": 6,
       "title": "The Hunting Wives",
-      "weeks_in_top_10": 1,
+      "weeks_in_top_10": 2,
       "season": "The Hunting Wives: Season 2",
       "cn_title": "",
       "year": "2025",
@@ -334,9 +359,79 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "World War II: Behind Enemy Lines",
+      "rank": 7,
+      "title": "The Murder of JonBenét Ramsey",
       "weeks_in_top_10": 1,
+      "season": "The Murder of JonBenét Ramsey: Limited Series",
+      "cn_title": "",
+      "year": "2026",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/359247129/s332/the-murder-of-jonbenet-ramsey.jpg",
+        "https://m.media-amazon.com/images/M/MV5BZjA4MzZkODgtMGQwMS00ZWJmLWFjOTYtYTFiZTNjODVkZTk0XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt31614143",
+      "tmdb_id": "270596",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Selling Sunset",
+      "weeks_in_top_10": 1,
+      "season": "Selling Sunset: Season 10",
+      "cn_title": "",
+      "year": "2019",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/338323194/s332/Selling-Sunset.jpg",
+        "https://m.media-amazon.com/images/M/MV5BYzFmMTEyYmQtYmEwZC00ZjQ0LWFmNDYtM2ZmZTgyMmYzMWIzXkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/338323194/s332/selling-sunset.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt9817298",
+      "tmdb_id": "87826",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Gabby’s Dollhouse: Makers and Bakers Holiday",
+      "weeks_in_top_10": 1,
+      "season": "Gabby’s Dollhouse: Makers and Bakers Holiday: Season 1",
+      "cn_title": "",
+      "year": "2026",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/355269109/s332/gabbys-dollhouse-makers-and-bakers.jpg",
+        "https://m.media-amazon.com/images/M/MV5BODNhMDBmZTItOTIxMy00MGIzLTliNzUtODUxZGRhOTlhYzdiXkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt43610460",
+      "tmdb_id": "336605",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "World War II: Behind Enemy Lines",
+      "weeks_in_top_10": 2,
       "season": "World War II: Behind Enemy Lines: Season 1",
       "cn_title": "",
       "year": "2026",
@@ -355,99 +450,8 @@
         "imdb_strict_title",
         "year_consensus"
       ]
-    },
-    {
-      "rank": 7,
-      "title": "Salish's 12 Games of Christmas",
-      "weeks_in_top_10": 2,
-      "season": "Salish's 12 Games of Christmas: Season 1",
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/358306569/s332/salishs-12-games-of-christmas.jpg",
-        "https://m.media-amazon.com/images/M/MV5BYWU3NzcyN2YtYmIyYi00MjlhLWI4ZGEtNGUyODM4YWE4ZWFhXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt50366235",
-      "tmdb_id": "341600",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "The Trials of Karen Read",
-      "weeks_in_top_10": 2,
-      "season": "The Trials of Karen Read: Season 1",
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/358276238/s332/the-trials-of-karen-read.jpg",
-        "https://m.media-amazon.com/images/M/MV5BMDIzNTc1OWItNTFmZS00ZWY2LWE5MDgtMjBlMzY2NWQxZTgwXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt33004920",
-      "tmdb_id": "340615",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Black Doves",
-      "weeks_in_top_10": 5,
-      "season": "Black Doves: Season 2",
-      "cn_title": "",
-      "year": "2024",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/357114526/s332/black-doves.jpg",
-        "https://m.media-amazon.com/images/M/MV5BMDQyNzE2NmYtMzExMy00NTBjLWE4ODItNjI1OTNkZWVjNDUyXkEyXkFqcGc@._V1_.jpg",
-        "https://images.justwatch.com/poster/323408786/s332/black-doves.jpg",
-        "https://m.media-amazon.com/images/M/MV5BZTEwYTVlNmItOGUyYi00MTRjLTliNmItZmZjOTBlMTc2NGMyXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt27995113",
-      "tmdb_id": "225385",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "Always on Call",
-      "weeks_in_top_10": 1,
-      "season": "Always on Call: Season 1",
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BNjdhOTcyMWYtNzQxMC00MGUyLWFiNTAtZTdlM2EwMzdhNTJiXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt36951910",
-      "tmdb_id": "",
-      "metadata_match_version": 2,
-      "metadata_confidence": "medium",
-      "metadata_evidence": [
-        "imdb_strict_title"
-      ]
     }
   ],
   "metadata_version": 2,
-  "metadata_enriched_at": "2026-12-15T14:40:33.682440+00:00"
+  "metadata_enriched_at": "2026-12-16T07:47:13.654177+00:00"
 }

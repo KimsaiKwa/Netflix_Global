@@ -1,31 +1,36 @@
 {
-  "week": "2026-12-06",
+  "week": "2026-12-13",
   "country_iso2": "IT",
   "country_name": "Italy",
   "films": [
     {
       "rank": 1,
-      "title": "The Hunchback, Soul of Paris",
-      "weeks_in_top_10": 2,
-      "cn_title": "",
+      "title": "Bad Day",
+      "weeks_in_top_10": 1,
+      "cn_title": "超级倒霉日",
       "year": "2026",
       "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BMWNhN2I2NWUtODkyMi00MmNmLWI3MzUtZTMyZDgxZWFiMDg1XkEyXkFqcGc@._V1_.jpg"
+        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937263770.jpg",
+        "https://images.justwatch.com/poster/359185004/s332/bad-day.jpg",
+        "https://m.media-amazon.com/images/M/MV5BOGJhZjdjYzUtNTk0NS00MDlhLTk5M2QtNjBmODYxMDQ4YWQxXkEyXkFqcGc@._V1_.jpg"
       ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt37267166",
-      "tmdb_id": "",
+      "douban_id": "37437634",
+      "douban_url": "https://movie.douban.com/subject/37437634/?suggest=Bad+Day",
+      "imdb_id": "tt37593192",
+      "tmdb_id": "1515392",
       "metadata_match_version": 2,
-      "metadata_confidence": "medium",
+      "metadata_confidence": "high",
       "metadata_evidence": [
-        "imdb_strict_title"
+        "douban_strict_title",
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
       ]
     },
     {
       "rank": 2,
       "title": "In a Holidaze",
-      "weeks_in_top_10": 1,
+      "weeks_in_top_10": 2,
       "cn_title": "重返心动圣诞",
       "year": "2026",
       "poster_candidates": [
@@ -48,16 +53,75 @@
     },
     {
       "rank": 3,
-      "title": "Chiara Ferragni: Front Facing",
-      "weeks_in_top_10": 2,
+      "title": "Trust",
+      "weeks_in_top_10": 1,
       "cn_title": "",
-      "year": "2026",
+      "year": "2025",
       "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BN2Q2YjI5ZTQtYzEyMi00MzFlLTk5ODYtZGUyN2I3NzIwY2ZiXkEyXkFqcGc@._V1_.jpg"
+        "https://images.justwatch.com/poster/335982912/s332/trust-2025.jpg",
+        "https://m.media-amazon.com/images/M/MV5BMTA2NjQxYmMtODFlMi00ZmQ3LWE5MTktODRmYzYyMzI3ODY0XkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt51547822",
+      "imdb_id": "tt31314745",
+      "tmdb_id": "1244953",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Proxies",
+      "weeks_in_top_10": 1,
+      "cn_title": "",
+      "year": "1921",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/320384469/s332/.jpg",
+        "https://m.media-amazon.com/images/M/MV5BZjQ5ZWJjODEtYTY0Mi00MWU0LWE4OTAtZjZkYTVjNGU2Y2E3XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt0012595",
+      "tmdb_id": "623318",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Dr. Seuss' The Grinch",
+      "weeks_in_top_10": 19,
+      "cn_title": "",
+      "year": "",
+      "poster_candidates": [],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "",
+      "tmdb_id": "",
+      "metadata_match_version": 2,
+      "metadata_confidence": "none",
+      "metadata_evidence": []
+    },
+    {
+      "rank": 6,
+      "title": "The Hunchback, Soul of Paris",
+      "weeks_in_top_10": 3,
+      "cn_title": "",
+      "year": "2026",
+      "poster_candidates": [
+        "https://m.media-amazon.com/images/M/MV5BMWNhN2I2NWUtODkyMi00MmNmLWI3MzUtZTMyZDgxZWFiMDg1XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt37267166",
       "tmdb_id": "",
       "metadata_match_version": 2,
       "metadata_confidence": "medium",
@@ -66,9 +130,9 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 7,
       "title": "Guarding Stars",
-      "weeks_in_top_10": 3,
+      "weeks_in_top_10": 4,
       "cn_title": "守护星",
       "year": "2026",
       "poster_candidates": [
@@ -90,81 +154,20 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "The Child",
-      "weeks_in_top_10": 1,
-      "cn_title": "",
-      "year": "2022",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/249784332/s332/.jpg",
-        "https://m.media-amazon.com/images/M/MV5BYTdlMjY2YjYtODA1Yy00MzM1LTk0MGEtODdjNDExNjJhYWM1XkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt12429066",
-      "tmdb_id": "832953",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "Dr. Seuss' The Grinch",
-      "weeks_in_top_10": 18,
-      "cn_title": "",
-      "year": "",
-      "poster_candidates": [],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "",
-      "tmdb_id": "",
-      "metadata_match_version": 2,
-      "metadata_confidence": "none",
-      "metadata_evidence": []
-    },
-    {
-      "rank": 7,
-      "title": "The Mosquito Bowl",
-      "weeks_in_top_10": 2,
-      "cn_title": "蚊子杯：最后一役",
-      "year": "2026",
-      "poster_candidates": [
-        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935699033.jpg",
-        "https://images.justwatch.com/poster/358171703/s332/moseukito-bol-jeonjangyi-majimag-teocidaun.jpg",
-        "https://m.media-amazon.com/images/M/MV5BNzYzOWQ4ZjYtMmQyMS00Y2YwLWIxNDctZDlhNjcxZDE5MjVhXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "37305697",
-      "douban_url": "https://movie.douban.com/subject/37305697/?suggest=The+Mosquito+Bowl",
-      "imdb_id": "tt36413910",
-      "tmdb_id": "1458300",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "douban_strict_title",
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
       "rank": 8,
-      "title": "The Christmas Switch",
-      "weeks_in_top_10": 4,
-      "cn_title": "圣诞变身",
-      "year": "2014",
+      "title": "Constantine",
+      "weeks_in_top_10": 2,
+      "cn_title": "康斯坦丁",
+      "year": "2005",
       "poster_candidates": [
-        "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2603515935.jpg",
-        "https://images.justwatch.com/poster/11621522/s332/.jpg",
-        "https://m.media-amazon.com/images/M/MV5BOThiZmE1ODgtMzkzOC00MTYxLTk2ZGYtMGZlNzBhOTU3N2Y5XkEyXkFqcGc@._V1_.jpg"
+        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p907374250.jpg",
+        "https://images.justwatch.com/poster/310390380/s332/constantine.jpg",
+        "https://m.media-amazon.com/images/M/MV5BMjNhNTlmYmYtYjcxZi00ZDU1LTkxMWYtYzFlMWMzY2RiODM1XkEyXkFqcGc@._V1_.jpg"
       ],
-      "douban_id": "34677447",
-      "douban_url": "https://movie.douban.com/subject/34677447/?suggest=%E5%9C%A3%E8%AF%9E%E5%8F%98%E8%BA%AB",
-      "imdb_id": "tt3786326",
-      "tmdb_id": "313093",
+      "douban_id": "1309021",
+      "douban_url": "https://movie.douban.com/subject/1309021/?suggest=Constantine",
+      "imdb_id": "tt0360486",
+      "tmdb_id": "561",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
@@ -176,23 +179,21 @@
     },
     {
       "rank": 9,
-      "title": "Steps",
-      "weeks_in_top_10": 3,
-      "cn_title": "童话继姐妹",
-      "year": "2026",
+      "title": "The Friend",
+      "weeks_in_top_10": 1,
+      "cn_title": "",
+      "year": "2025",
       "poster_candidates": [
-        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936552187.jpg",
-        "https://images.justwatch.com/poster/357720487/s332/seutebseu.jpg",
-        "https://m.media-amazon.com/images/M/MV5BZTQyNjk2NmUtZWZlYi00ZDY4LWExYzgtNDY1ZGY3YTA2NDhlXkEyXkFqcGc@._V1_.jpg"
+        "https://images.justwatch.com/poster/339079448/s332/the-friend.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNTNjODBhNTEtNzJkMC00ZjY1LTkyOWItNzA2NTYxZTY4ZTYwXkEyXkFqcGc@._V1_.jpg"
       ],
-      "douban_id": "37383586",
-      "douban_url": "https://movie.douban.com/subject/37383586/?suggest=Steps",
-      "imdb_id": "tt14413964",
-      "tmdb_id": "1595124",
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt18108824",
+      "tmdb_id": "1186563",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
-        "douban_strict_title",
         "justwatch_strict_title",
         "imdb_strict_title",
         "year_consensus"
@@ -200,55 +201,29 @@
     },
     {
       "rank": 10,
-      "title": "Constantine",
-      "weeks_in_top_10": 1,
+      "title": "Chiara Ferragni: Front Facing",
+      "weeks_in_top_10": 3,
       "cn_title": "",
-      "year": "2005",
+      "year": "2026",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/310390380/s332/constantine.jpg",
-        "https://m.media-amazon.com/images/M/MV5BMjNhNTlmYmYtYjcxZi00ZDU1LTkxMWYtYzFlMWMzY2RiODM1XkEyXkFqcGc@._V1_.jpg"
+        "https://m.media-amazon.com/images/M/MV5BN2Q2YjI5ZTQtYzEyMi00MzFlLTk5ODYtZGUyN2I3NzIwY2ZiXkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt0360486",
-      "tmdb_id": "561",
+      "imdb_id": "tt51547822",
+      "tmdb_id": "",
       "metadata_match_version": 2,
-      "metadata_confidence": "high",
+      "metadata_confidence": "medium",
       "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
+        "imdb_strict_title"
       ]
     }
   ],
   "tv": [
     {
       "rank": 1,
-      "title": "Trinity",
-      "weeks_in_top_10": 1,
-      "season": "Trinity: Season 1",
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/358413441/s332/trinity.jpg",
-        "https://m.media-amazon.com/images/M/MV5BNDkyMmQwMTMtNDRiNC00MDkzLTk5MWItYzZhNTM3ZjdhMWQ3XkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt37433759",
-      "tmdb_id": "294607",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 2,
       "title": "Pride and Prejudice",
-      "weeks_in_top_10": 1,
+      "weeks_in_top_10": 2,
       "season": "Pride and Prejudice: Limited Series",
       "cn_title": "",
       "year": "1995",
@@ -269,20 +244,21 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "The Good Boss",
-      "weeks_in_top_10": 1,
-      "season": "The Good Boss: Limited Series",
+      "rank": 2,
+      "title": "Trinity",
+      "weeks_in_top_10": 2,
+      "season": "Trinity: Season 1",
       "cn_title": "",
       "year": "2026",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/358363107/s332/il-capo-perfetto.jpg",
-        "https://m.media-amazon.com/images/M/MV5BMGI4ZGM1MDktMGEyOS00ZjEwLTg3MDYtZTVhMjQ3MTYyZWYwXkEyXkFqcGc@._V1_.jpg"
+        "https://images.justwatch.com/poster/359247232/s332/trinity.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNDkyMmQwMTMtNDRiNC00MDkzLTk5MWItYzZhNTM3ZjdhMWQ3XkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/358413441/s332/trinity.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt38811120",
-      "tmdb_id": "341091",
+      "imdb_id": "tt37433759",
+      "tmdb_id": "294607",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
@@ -292,9 +268,78 @@
       ]
     },
     {
+      "rank": 3,
+      "title": "The Good Boss",
+      "weeks_in_top_10": 2,
+      "season": "The Good Boss: Limited Series",
+      "cn_title": "",
+      "year": "2026",
+      "poster_candidates": [
+        "https://m.media-amazon.com/images/M/MV5BMGI4ZGM1MDktMGEyOS00ZjEwLTg3MDYtZTVhMjQ3MTYyZWYwXkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/358363107/s332/il-capo-perfetto.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt38811120",
+      "tmdb_id": "341091",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "imdb_strict_title",
+        "justwatch_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
       "rank": 4,
+      "title": "The Murder of JonBenét Ramsey",
+      "weeks_in_top_10": 1,
+      "season": "The Murder of JonBenét Ramsey: Limited Series",
+      "cn_title": "",
+      "year": "2026",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/359247129/s332/the-murder-of-jonbenet-ramsey.jpg",
+        "https://m.media-amazon.com/images/M/MV5BZjA4MzZkODgtMGQwMS00ZWJmLWFjOTYtYTFiZTNjODVkZTk0XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt31614143",
+      "tmdb_id": "270596",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Will Trent",
+      "weeks_in_top_10": 2,
+      "season": "Will Trent: Season 1",
+      "cn_title": "",
+      "year": "2023",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/304248554/s332/will-trent.jpg",
+        "https://m.media-amazon.com/images/M/MV5BYzI4ZmJhOGItY2UxMS00MjJhLThmZmYtZTQ3MmI3Nzk3YjE0XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt17543592",
+      "tmdb_id": "208569",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 6,
       "title": "ChiaroScuro",
-      "weeks_in_top_10": 4,
+      "weeks_in_top_10": 5,
       "season": "ChiaroScuro: Season 1",
       "cn_title": "",
       "year": "2026",
@@ -316,33 +361,9 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 7,
       "title": "From",
       "weeks_in_top_10": 2,
-      "season": "From: Season 1",
-      "cn_title": "",
-      "year": "2022",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/355221682/s332/From.jpg",
-        "https://m.media-amazon.com/images/M/MV5BNDAwNDljNWEtNWE1Zi00YjFlLWEzM2UtY2E3ZTM1MTcxMTcyXkEyXkFqcGc@._V1_.jpg",
-        "https://images.justwatch.com/poster/355221682/s332/from.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt9813792",
-      "tmdb_id": "124364",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "From",
-      "weeks_in_top_10": 1,
       "season": "From: Season 2",
       "cn_title": "",
       "year": "2022",
@@ -364,40 +385,21 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "Toos: The Van der Valk Kidnapping",
-      "weeks_in_top_10": 1,
-      "season": "Toos: The Van der Valk Kidnapping: Limited Series",
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BZjhlMTBmMzUtYWM5Ni00NWFjLWEwYTktZTUzNjc5MjA4NWI0XkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt38681811",
-      "tmdb_id": "",
-      "metadata_match_version": 2,
-      "metadata_confidence": "medium",
-      "metadata_evidence": [
-        "imdb_strict_title"
-      ]
-    },
-    {
       "rank": 8,
-      "title": "Will Trent",
-      "weeks_in_top_10": 1,
-      "season": "Will Trent: Season 1",
+      "title": "From",
+      "weeks_in_top_10": 3,
+      "season": "From: Season 1",
       "cn_title": "",
-      "year": "2023",
+      "year": "2022",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/304248554/s332/will-trent.jpg",
-        "https://m.media-amazon.com/images/M/MV5BYzI4ZmJhOGItY2UxMS00MjJhLThmZmYtZTQ3MmI3Nzk3YjE0XkEyXkFqcGc@._V1_.jpg"
+        "https://images.justwatch.com/poster/355221682/s332/From.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNDAwNDljNWEtNWE1Zi00YjFlLWEzM2UtY2E3ZTM1MTcxMTcyXkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/355221682/s332/from.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt17543592",
-      "tmdb_id": "208569",
+      "imdb_id": "tt9813792",
+      "tmdb_id": "124364",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
@@ -408,31 +410,8 @@
     },
     {
       "rank": 9,
-      "title": "Salish's 12 Games of Christmas",
-      "weeks_in_top_10": 2,
-      "season": "Salish's 12 Games of Christmas: Season 1",
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/358306569/s332/salishs-12-games-of-christmas.jpg",
-        "https://m.media-amazon.com/images/M/MV5BYWU3NzcyN2YtYmIyYi00MjlhLWI4ZGEtNGUyODM4YWE4ZWFhXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt50366235",
-      "tmdb_id": "341600",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 10,
       "title": "From",
-      "weeks_in_top_10": 1,
+      "weeks_in_top_10": 2,
       "season": "From: Season 3",
       "cn_title": "",
       "year": "2022",
@@ -452,8 +431,28 @@
         "imdb_strict_title",
         "year_consensus"
       ]
+    },
+    {
+      "rank": 10,
+      "title": "Grifters",
+      "weeks_in_top_10": 1,
+      "season": "Grifters: Season 1",
+      "cn_title": "",
+      "year": "2016",
+      "poster_candidates": [
+        "https://m.media-amazon.com/images/M/MV5BZGQ5NmUyMWQtODM3MC00YWE4LWExN2QtZGMyMWRmNTdlODJlXkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt5615822",
+      "tmdb_id": "",
+      "metadata_match_version": 2,
+      "metadata_confidence": "medium",
+      "metadata_evidence": [
+        "imdb_strict_title"
+      ]
     }
   ],
   "metadata_version": 2,
-  "metadata_enriched_at": "2026-12-15T14:40:33.682440+00:00"
+  "metadata_enriched_at": "2026-12-16T07:47:13.654177+00:00"
 }
