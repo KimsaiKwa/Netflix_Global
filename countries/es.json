@@ -78,15 +78,17 @@
       "title": "The Child",
       "weeks_in_top_10": 3,
       "cn_title": "",
-      "year": "2022",
+      "year": "2012",
       "poster_candidates": [
+        "https://images.justwatch.com/poster/192637625/s332/.jpg",
+        "https://m.media-amazon.com/images/M/MV5BMjMzOTM1NzkyNF5BMl5BanBnXkFtZTcwNDAwODY0OA@@._V1_.jpg",
         "https://images.justwatch.com/poster/249784332/s332/.jpg",
         "https://m.media-amazon.com/images/M/MV5BYTdlMjY2YjYtODA1Yy00MzM1LTk0MGEtODdjNDExNjJhYWM1XkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt12429066",
-      "tmdb_id": "832953",
+      "imdb_id": "tt1921111",
+      "tmdb_id": "133183",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
@@ -436,5 +438,5 @@
     }
   ],
   "metadata_version": 2,
-  "metadata_enriched_at": "2026-12-17T00:56:52.109395+00:00"
+  "metadata_enriched_at": "2026-12-17T22:49:44.773299+00:00"
 }
