@@ -217,7 +217,7 @@
       "douban_id": "34677447",
       "douban_url": "https://movie.douban.com/subject/34677447/?suggest=%E5%9C%A3%E8%AF%9E%E5%8F%98%E8%BA%AB",
       "imdb_id": "tt3786326",
-      "tmdb_id": "313093",
+      "tmdb_id": "1878311",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
@@ -461,5 +461,5 @@
     }
   ],
   "metadata_version": 2,
-  "metadata_enriched_at": "2026-12-17T22:49:44.773299+00:00"
+  "metadata_enriched_at": "2026-12-18T22:46:27.080300+00:00"
 }
