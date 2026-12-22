@@ -1,12 +1,12 @@
 {
-  "week": "2026-12-13",
+  "week": "2026-12-20",
   "country_iso2": "US",
   "country_name": "United States",
   "films": [
     {
       "rank": 1,
       "title": "Dr. Seuss' The Grinch",
-      "weeks_in_top_10": 2,
+      "weeks_in_top_10": 3,
       "cn_title": "",
       "year": "",
       "poster_candidates": [],
@@ -20,8 +20,30 @@
     },
     {
       "rank": 2,
-      "title": "Bad Day",
+      "title": "Give Me Some Sugah",
       "weeks_in_top_10": 1,
+      "cn_title": "",
+      "year": "2026",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/357739483/s332/give-me-some-sugah.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNDk2Y2YwYjAtMTg4MS00NzZjLTlhNTctYTYzYmE3NTE2NzM1XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt38884617",
+      "tmdb_id": "1559982",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Bad Day",
+      "weeks_in_top_10": 2,
       "cn_title": "超级倒霉日",
       "year": "2026",
       "poster_candidates": [
@@ -43,9 +65,9 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "Gifted",
-      "weeks_in_top_10": 1,
+      "weeks_in_top_10": 2,
       "cn_title": "",
       "year": "2017",
       "poster_candidates": [
@@ -65,33 +87,53 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "In a Holidaze",
-      "weeks_in_top_10": 2,
-      "cn_title": "重返心动圣诞",
+      "rank": 5,
+      "title": "A Deadly Affair: The Pamela Smart Story",
+      "weeks_in_top_10": 1,
+      "cn_title": "",
       "year": "2026",
       "poster_candidates": [
-        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937963382.jpg",
-        "https://images.justwatch.com/poster/358547204/s332/in-a-holidaze.jpg",
-        "https://m.media-amazon.com/images/M/MV5BZWMxMDVjMDctMmQ4My00YTZhLWJjODUtNzVhMDE4NmNhMGI3XkEyXkFqcGc@._V1_.jpg"
+        "https://images.justwatch.com/poster/359480663/s332/a-deadly-affair-the-pamela-smart-story.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNTlkMGQ0ZTQtYTQ5ZS00NWE4LTg2ZDQtN2EyOWUwN2U4OTlhXkEyXkFqcGc@._V1_.jpg"
       ],
-      "douban_id": "37125561",
-      "douban_url": "https://movie.douban.com/subject/37125561/?suggest=In+a+Holidaze",
-      "imdb_id": "tt34691287",
-      "tmdb_id": "1588626",
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt51547873",
+      "tmdb_id": "1831555",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
-        "douban_strict_title",
         "justwatch_strict_title",
         "imdb_strict_title",
         "year_consensus"
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
+      "title": "Proxies",
+      "weeks_in_top_10": 1,
+      "cn_title": "",
+      "year": "1921",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/320384469/s332/.jpg",
+        "https://m.media-amazon.com/images/M/MV5BZjQ5ZWJjODEtYTY0Mi00MWU0LWE4OTAtZjZkYTVjNGU2Y2E3XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt0012595",
+      "tmdb_id": "623318",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 7,
       "title": "The Peanuts Movie",
-      "weeks_in_top_10": 2,
+      "weeks_in_top_10": 3,
       "cn_title": "",
       "year": "2015",
       "poster_candidates": [
@@ -111,9 +153,9 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 8,
       "title": "The Super Mario Galaxy Movie",
-      "weeks_in_top_10": 2,
+      "weeks_in_top_10": 3,
       "cn_title": "超级马力欧银河大电影",
       "year": "2026",
       "poster_candidates": [
@@ -136,66 +178,24 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "Shrek",
-      "weeks_in_top_10": 24,
-      "cn_title": "",
-      "year": "2001",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/305340157/s332/shrek.jpg",
-        "https://m.media-amazon.com/images/M/MV5BN2FkMTRkNTUtYTI0NC00ZjI4LWI5MzUtMDFmOGY0NmU2OGY1XkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt0126029",
-      "tmdb_id": "808",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "The Kitchen",
-      "weeks_in_top_10": 2,
-      "cn_title": "",
-      "year": "2024",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/310361537/s332/the-kitchen-2024.jpg",
-        "https://m.media-amazon.com/images/M/MV5BYWIyZjA1M2YtOGIzNS00ZTUwLTkyMTctZTk4MWI5MjRhYzVhXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt4460800",
-      "tmdb_id": "956262",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
       "rank": 9,
-      "title": "The Secret Life of Bees",
-      "weeks_in_top_10": 1,
-      "cn_title": "",
-      "year": "2008",
+      "title": "In a Holidaze",
+      "weeks_in_top_10": 3,
+      "cn_title": "重返心动圣诞",
+      "year": "2026",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/241068387/s332/the-secret-life-of-bees.jpg",
-        "https://m.media-amazon.com/images/M/MV5BOTgzNDIzMTM2OV5BMl5BanBnXkFtZTcwMTQzNTE4MQ@@._V1_.jpg"
+        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937963382.jpg",
+        "https://images.justwatch.com/poster/358547204/s332/in-a-holidaze.jpg",
+        "https://m.media-amazon.com/images/M/MV5BZWMxMDVjMDctMmQ4My00YTZhLWJjODUtNzVhMDE4NmNhMGI3XkEyXkFqcGc@._V1_.jpg"
       ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt0416212",
-      "tmdb_id": "12837",
+      "douban_id": "37125561",
+      "douban_url": "https://movie.douban.com/subject/37125561/?suggest=In+a+Holidaze",
+      "imdb_id": "tt34691287",
+      "tmdb_id": "1588626",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
+        "douban_strict_title",
         "justwatch_strict_title",
         "imdb_strict_title",
         "year_consensus"
@@ -203,18 +203,18 @@
     },
     {
       "rank": 10,
-      "title": "Shrek 2",
-      "weeks_in_top_10": 11,
+      "title": "All the Money in the World",
+      "weeks_in_top_10": 1,
       "cn_title": "",
-      "year": "2004",
+      "year": "2017",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/305333922/s332/shrek-2.jpg",
-        "https://m.media-amazon.com/images/M/MV5BMzNmNjQ1NmUtNzhiZS00YWE2LTg4N2ItZTA2ODdmOTMwOTQ1XkEyXkFqcGc@._V1_.jpg"
+        "https://images.justwatch.com/poster/294759036/s332/all-the-money-in-the-world.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNjY3Mjg0OTc1OF5BMl5BanBnXkFtZTgwNDU0MzAyNDM@._V1_.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt0298148",
-      "tmdb_id": "809",
+      "imdb_id": "tt5294550",
+      "tmdb_id": "446791",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
@@ -228,7 +228,7 @@
     {
       "rank": 1,
       "title": "The Murder of JonBenét Ramsey",
-      "weeks_in_top_10": 1,
+      "weeks_in_top_10": 2,
       "season": "The Murder of JonBenét Ramsey: Limited Series",
       "cn_title": "",
       "year": "2026",
@@ -250,20 +250,19 @@
     },
     {
       "rank": 2,
-      "title": "Trinity",
-      "weeks_in_top_10": 2,
-      "season": "Trinity: Season 1",
+      "title": "Raising The Cannons",
+      "weeks_in_top_10": 1,
+      "season": "Raising The Cannons: Season 1",
       "cn_title": "",
       "year": "2026",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/359247232/s332/trinity.jpg",
-        "https://m.media-amazon.com/images/M/MV5BNDkyMmQwMTMtNDRiNC00MDkzLTk5MWItYzZhNTM3ZjdhMWQ3XkEyXkFqcGc@._V1_.jpg",
-        "https://images.justwatch.com/poster/358413441/s332/trinity.jpg"
+        "https://images.justwatch.com/poster/357267878/s332/raising-the-cannons.jpg",
+        "https://m.media-amazon.com/images/M/MV5BYWU0MTAxYjYtNzgxNS00OTA1LTk4ODUtNjEwOGU1YWU4ZDgwXkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt37433759",
-      "tmdb_id": "294607",
+      "imdb_id": "tt43098190",
+      "tmdb_id": "342511",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
@@ -275,7 +274,7 @@
     {
       "rank": 3,
       "title": "The Hunting Wives",
-      "weeks_in_top_10": 3,
+      "weeks_in_top_10": 4,
       "season": "The Hunting Wives: Season 2",
       "cn_title": "",
       "year": "2025",
@@ -300,101 +299,8 @@
     },
     {
       "rank": 4,
-      "title": "Pride and Prejudice",
-      "weeks_in_top_10": 2,
-      "season": "Pride and Prejudice: Limited Series",
-      "cn_title": "",
-      "year": "1995",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/307714967/s332/Stolz-und-Vorurteil.jpg",
-        "https://m.media-amazon.com/images/M/MV5BYzNkMjRmZGMtODg1Ni00MjIxLWI4MTYtOGEwM2YyMmZiMjUzXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt0112130",
-      "tmdb_id": "1457",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Selling Sunset",
-      "weeks_in_top_10": 1,
-      "season": "Selling Sunset: Season 10",
-      "cn_title": "",
-      "year": "2019",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/338323194/s332/Selling-Sunset.jpg",
-        "https://m.media-amazon.com/images/M/MV5BYzFmMTEyYmQtYmEwZC00ZjQ0LWFmNDYtM2ZmZTgyMmYzMWIzXkEyXkFqcGc@._V1_.jpg",
-        "https://images.justwatch.com/poster/338323194/s332/selling-sunset.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt9817298",
-      "tmdb_id": "87826",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "Collect & Praise",
-      "weeks_in_top_10": 2,
-      "season": "Collect & Praise: Season 1",
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/356509229/s332/collect-and-praise.jpg",
-        "https://m.media-amazon.com/images/M/MV5BNzI0ZDQ3ZjEtOTBiMi00YmZkLWE0NmQtMGIwNTViNzFhNWFmXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt43728785",
-      "tmdb_id": "340862",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Raw",
-      "weeks_in_top_10": 1,
-      "season": "Raw: December 7, 2026",
-      "cn_title": "",
-      "year": "2008",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/321050063/s332/raw.jpg",
-        "https://m.media-amazon.com/images/M/MV5BMWMzY2RmM2UtNzZlOS00NDI2LWFmYzctZWI2NDFmNjAxOTliXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt1233560",
-      "tmdb_id": "7449",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 8,
       "title": "Danny Go!",
-      "weeks_in_top_10": 3,
+      "weeks_in_top_10": 4,
       "season": "Danny Go!: Season 3",
       "cn_title": "",
       "year": "2020",
@@ -415,20 +321,105 @@
       ]
     },
     {
-      "rank": 9,
-      "title": "2 Broke Girls",
-      "weeks_in_top_10": 1,
-      "season": "2 Broke Girls: Season 1",
+      "rank": 5,
+      "title": "Trinity",
+      "weeks_in_top_10": 3,
+      "season": "Trinity: Season 1",
       "cn_title": "",
-      "year": "2011",
+      "year": "2026",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/305072516/s332/2-broke-girls.jpg",
-        "https://m.media-amazon.com/images/M/MV5BMTYxMDA3Mzg5NV5BMl5BanBnXkFtZTgwNDIxOTcwMDI@._V1_.jpg"
+        "https://images.justwatch.com/poster/359247232/s332/trinity.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNDkyMmQwMTMtNDRiNC00MDkzLTk5MWItYzZhNTM3ZjdhMWQ3XkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/358413441/s332/trinity.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt1845307",
-      "tmdb_id": "39340",
+      "imdb_id": "tt37433759",
+      "tmdb_id": "294607",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Raw",
+      "weeks_in_top_10": 1,
+      "season": "Raw: December 14, 2026",
+      "cn_title": "",
+      "year": "2008",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/321050063/s332/raw.jpg",
+        "https://m.media-amazon.com/images/M/MV5BMWMzY2RmM2UtNzZlOS00NDI2LWFmYzctZWI2NDFmNjAxOTliXkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt1233560",
+      "tmdb_id": "7449",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "WWE Raw: John Cena Classic",
+      "weeks_in_top_10": 1,
+      "cn_title": "",
+      "year": "",
+      "poster_candidates": [],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "",
+      "tmdb_id": "",
+      "metadata_match_version": 2,
+      "metadata_confidence": "none",
+      "metadata_evidence": []
+    },
+    {
+      "rank": 8,
+      "title": "Pride and Prejudice",
+      "weeks_in_top_10": 3,
+      "season": "Pride and Prejudice: Limited Series",
+      "cn_title": "",
+      "year": "1995",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/307714967/s332/Stolz-und-Vorurteil.jpg",
+        "https://m.media-amazon.com/images/M/MV5BYzNkMjRmZGMtODg1Ni00MjIxLWI4MTYtOGEwM2YyMmZiMjUzXkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt0112130",
+      "tmdb_id": "1457",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Eastbound & Down",
+      "weeks_in_top_10": 1,
+      "season": "Eastbound & Down: Season 1",
+      "cn_title": "",
+      "year": "2009",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/300550286/s332/eastbound-and-down.jpg",
+        "https://m.media-amazon.com/images/M/MV5BMjAwNDU2NTM4Nl5BMl5BanBnXkFtZTcwMzg0NTc4Mw@@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt0866442",
+      "tmdb_id": "8624",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
@@ -439,22 +430,19 @@
     },
     {
       "rank": 10,
-      "title": "The Hunting Wives",
-      "weeks_in_top_10": 9,
-      "season": "The Hunting Wives: Season 1",
+      "title": "Ms. Rachel",
+      "weeks_in_top_10": 67,
+      "season": "Ms. Rachel: Season 1",
       "cn_title": "",
       "year": "2025",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/358417943/s332/the-hunting-wives.jpg",
-        "https://m.media-amazon.com/images/M/MV5BMGNhMjZiYjgtYjVhYy00NGNjLTgyYTItNDA3NzVhYTBjYjRmXkEyXkFqcGc@._V1_.jpg",
-        "https://images.justwatch.com/poster/358081581/s332/the-hunting-wives.jpg",
-        "https://images.justwatch.com/poster/333611736/s332/the-hunting-wives.jpg",
-        "https://m.media-amazon.com/images/M/MV5BZGYyODY2ODQtM2U2ZS00MWEzLTk5YTgtMjIyZmQ1OTdjOTI5XkEyXkFqcGc@._V1_.jpg"
+        "https://images.justwatch.com/poster/324853793/s332/ms-rachel.jpg",
+        "https://m.media-amazon.com/images/M/MV5BYmM2OGYxNDItMTdjZi00MTRmLTk0NGItYjFkMDBkZTZlZDVkXkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt31038430",
-      "tmdb_id": "244447",
+      "imdb_id": "tt35406274",
+      "tmdb_id": "282238",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
@@ -465,5 +453,5 @@
     }
   ],
   "metadata_version": 2,
-  "metadata_enriched_at": "2026-12-22T01:23:30.675152+00:00"
+  "metadata_enriched_at": "2026-12-22T21:44:06.128539+00:00"
 }

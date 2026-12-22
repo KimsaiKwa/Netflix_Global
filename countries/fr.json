@@ -1,31 +1,34 @@
 {
-  "week": "2026-12-13",
+  "week": "2026-12-20",
   "country_iso2": "FR",
   "country_name": "France",
   "films": [
     {
       "rank": 1,
-      "title": "All That We Never Were",
+      "title": "Proxies",
       "weeks_in_top_10": 2,
       "cn_title": "",
-      "year": "2026",
+      "year": "1921",
       "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BNTE5YWU3NGQtZmJmNC00NzBjLWJmODItNzc4YzBjYzFhOGNjXkEyXkFqcGc@._V1_.jpg"
+        "https://images.justwatch.com/poster/320384469/s332/.jpg",
+        "https://m.media-amazon.com/images/M/MV5BZjQ5ZWJjODEtYTY0Mi00MWU0LWE4OTAtZjZkYTVjNGU2Y2E3XkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt37284855",
-      "tmdb_id": "",
+      "imdb_id": "tt0012595",
+      "tmdb_id": "623318",
       "metadata_match_version": 2,
-      "metadata_confidence": "medium",
+      "metadata_confidence": "high",
       "metadata_evidence": [
-        "imdb_strict_title"
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
       ]
     },
     {
       "rank": 2,
       "title": "Bad Day",
-      "weeks_in_top_10": 1,
+      "weeks_in_top_10": 2,
       "cn_title": "超级倒霉日",
       "year": "2026",
       "poster_candidates": [
@@ -48,19 +51,18 @@
     },
     {
       "rank": 3,
-      "title": "Nobody",
+      "title": "Give Me Some Sugah",
       "weeks_in_top_10": 1,
       "cn_title": "",
-      "year": "2021",
+      "year": "2026",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/345878285/s332/nobadi.jpg",
-        "https://m.media-amazon.com/images/M/MV5BYmIzOWViNDEtOWRiZS00ZWM4LWFiMmEtNGJjMmQ3NTIxN2U0XkEyXkFqcGc@._V1_.jpg",
-        "https://images.justwatch.com/poster/345878285/s332/Nobody-2021.jpg"
+        "https://images.justwatch.com/poster/357739483/s332/give-me-some-sugah.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNDk2Y2YwYjAtMTg4MS00NzZjLTlhNTctYTYzYmE3NTE2NzM1XkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt7888964",
-      "tmdb_id": "615457",
+      "imdb_id": "tt38884617",
+      "tmdb_id": "1559982",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
@@ -71,18 +73,18 @@
     },
     {
       "rank": 4,
-      "title": "Proxies",
+      "title": "Les blagues de Toto",
       "weeks_in_top_10": 1,
       "cn_title": "",
-      "year": "1921",
+      "year": "2020",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/320384469/s332/.jpg",
-        "https://m.media-amazon.com/images/M/MV5BZjQ5ZWJjODEtYTY0Mi00MWU0LWE4OTAtZjZkYTVjNGU2Y2E3XkEyXkFqcGc@._V1_.jpg"
+        "https://images.justwatch.com/poster/189769012/s332/les-blagues-de-toto.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNzQ3NzExYjMtZDBhNi00NjIxLTlhMTMtZTdhZWVkZjE3ZDY0XkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt0012595",
-      "tmdb_id": "623318",
+      "imdb_id": "tt10233406",
+      "tmdb_id": "671047",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
@@ -94,7 +96,7 @@
     {
       "rank": 5,
       "title": "Frostbite",
-      "weeks_in_top_10": 1,
+      "weeks_in_top_10": 2,
       "cn_title": "",
       "year": "2026",
       "poster_candidates": [
@@ -115,23 +117,21 @@
     },
     {
       "rank": 6,
-      "title": "In a Holidaze",
-      "weeks_in_top_10": 2,
-      "cn_title": "重返心动圣诞",
-      "year": "2026",
+      "title": "Les blagues de Toto 2 - Classe verte",
+      "weeks_in_top_10": 1,
+      "cn_title": "",
+      "year": "2023",
       "poster_candidates": [
-        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937963382.jpg",
-        "https://images.justwatch.com/poster/358547204/s332/in-a-holidaze.jpg",
-        "https://m.media-amazon.com/images/M/MV5BZWMxMDVjMDctMmQ4My00YTZhLWJjODUtNzVhMDE4NmNhMGI3XkEyXkFqcGc@._V1_.jpg"
+        "https://images.justwatch.com/poster/308604922/s332/les-blagues-de-toto-2-classe-verte.jpg",
+        "https://m.media-amazon.com/images/M/MV5BMDczOTZhYzctODFkZS00MDY4LWExYzYtOWZmYWVjZDNlZTIyXkEyXkFqcGc@._V1_.jpg"
       ],
-      "douban_id": "37125561",
-      "douban_url": "https://movie.douban.com/subject/37125561/?suggest=In+a+Holidaze",
-      "imdb_id": "tt34691287",
-      "tmdb_id": "1588626",
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt27736473",
+      "tmdb_id": "944387",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
-        "douban_strict_title",
         "justwatch_strict_title",
         "imdb_strict_title",
         "year_consensus"
@@ -139,19 +139,18 @@
     },
     {
       "rank": 7,
-      "title": "Le Noël sans fin de la famille Berger",
-      "weeks_in_top_10": 2,
+      "title": "Permafrost",
+      "weeks_in_top_10": 1,
       "cn_title": "",
-      "year": "2025",
+      "year": "2026",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/359320735/s332/le-noel-sans-fin-de-la-famille-berger.jpg",
-        "https://m.media-amazon.com/images/M/MV5BMTQwZTlmNDAtMGY4ZC00ODI4LWFmYjQtZWM4NDcwZDVkMzU5XkEyXkFqcGc@._V1_.jpg",
-        "https://images.justwatch.com/poster/358476774/s332/le-noel-sans-fin-de-la-famille-berger.jpg"
+        "https://images.justwatch.com/poster/359180174/s332/permafrost-2026.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNTY5YzM1ZWQtMGMxYS00YWY5LTliYjctYjc5MTQ0NjRmMjhkXkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt37523903",
-      "tmdb_id": "1857264",
+      "imdb_id": "tt39396318",
+      "tmdb_id": "1625106",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
@@ -162,30 +161,23 @@
     },
     {
       "rank": 8,
-      "title": "Nobody 2",
+      "title": "Sweet Sixty",
       "weeks_in_top_10": 1,
       "cn_title": "",
-      "year": "2025",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/335509989/s332/nobody-2.jpg",
-        "https://m.media-amazon.com/images/M/MV5BOWViZjhjYjQtZDI1MC00MWMyLTlhZTktNmIzY2Y0ZWVkMWFhXkEyXkFqcGc@._V1_.jpg"
-      ],
+      "year": "",
+      "poster_candidates": [],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt28996126",
-      "tmdb_id": "1007734",
+      "imdb_id": "",
+      "tmdb_id": "",
       "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
+      "metadata_confidence": "none",
+      "metadata_evidence": []
     },
     {
       "rank": 9,
       "title": "Dr. Seuss' The Grinch",
-      "weeks_in_top_10": 24,
+      "weeks_in_top_10": 25,
       "cn_title": "",
       "year": "",
       "poster_candidates": [],
@@ -199,19 +191,18 @@
     },
     {
       "rank": 10,
-      "title": "Materialists",
-      "weeks_in_top_10": 2,
+      "title": "Dune: Part Two",
+      "weeks_in_top_10": 1,
       "cn_title": "",
-      "year": "2025",
+      "year": "2024",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/338145249/s332/materialists.jpg",
-        "https://m.media-amazon.com/images/M/MV5BNmQxMTI1YmEtOGY3Yi00NzVlLWEzMjAtYTI1NWZkNDFiMDg1XkEyXkFqcGc@._V1_.jpg",
-        "https://images.justwatch.com/poster/338145249/s332/lentremetteuse.jpg"
+        "https://images.justwatch.com/poster/312362426/s332/dune-deuxieme-partie.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNTc0YmQxMjEtODI5MC00NjFiLTlkMWUtOGQ5NjFmYWUyZGJhXkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt30253473",
-      "tmdb_id": "1136867",
+      "imdb_id": "tt15239678",
+      "tmdb_id": "693134",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
@@ -224,8 +215,94 @@
   "tv": [
     {
       "rank": 1,
-      "title": "Trinity",
+      "title": "François Damiens' Hidden Camera Pranks",
+      "weeks_in_top_10": 1,
+      "season": "François Damiens' Hidden Camera Pranks: Season 1",
+      "cn_title": "",
+      "year": "2026",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/359524379/s332/les-cameras-cachees-de-francois-damiens.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "",
+      "tmdb_id": "342320",
+      "metadata_match_version": 2,
+      "metadata_confidence": "medium",
+      "metadata_evidence": [
+        "justwatch_strict_title"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "The Cage",
+      "weeks_in_top_10": 1,
+      "season": "The Cage: Season 2",
+      "cn_title": "",
+      "year": "2026",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/344630473/s332/.jpg",
+        "https://m.media-amazon.com/images/M/MV5BZDc2NWNhNGUtYzE2ZC00ODJmLWFlYTctODdjODAwODFhOGE2XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt33995822",
+      "tmdb_id": "287230",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "The Murder of JonBenét Ramsey",
       "weeks_in_top_10": 2,
+      "season": "The Murder of JonBenét Ramsey: Limited Series",
+      "cn_title": "",
+      "year": "2026",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/359247129/s332/the-murder-of-jonbenet-ramsey.jpg",
+        "https://m.media-amazon.com/images/M/MV5BZjA4MzZkODgtMGQwMS00ZWJmLWFjOTYtYTFiZTNjODVkZTk0XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt31614143",
+      "tmdb_id": "270596",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Grifters",
+      "weeks_in_top_10": 1,
+      "season": "Grifters: Season 1",
+      "cn_title": "",
+      "year": "2016",
+      "poster_candidates": [
+        "https://m.media-amazon.com/images/M/MV5BZGQ5NmUyMWQtODM3MC00YWE4LWExN2QtZGMyMWRmNTdlODJlXkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt5615822",
+      "tmdb_id": "",
+      "metadata_match_version": 2,
+      "metadata_confidence": "medium",
+      "metadata_evidence": [
+        "imdb_strict_title"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Trinity",
+      "weeks_in_top_10": 3,
       "season": "Trinity: Season 1",
       "cn_title": "",
       "year": "2026",
@@ -247,98 +324,9 @@
       ]
     },
     {
-      "rank": 2,
-      "title": "Pride and Prejudice",
-      "weeks_in_top_10": 2,
-      "season": "Pride and Prejudice: Limited Series",
-      "cn_title": "",
-      "year": "1995",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/307714967/s332/Stolz-und-Vorurteil.jpg",
-        "https://m.media-amazon.com/images/M/MV5BYzNkMjRmZGMtODg1Ni00MjIxLWI4MTYtOGEwM2YyMmZiMjUzXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt0112130",
-      "tmdb_id": "1457",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "The Countess of Monte Cristo",
-      "weeks_in_top_10": 4,
-      "season": "The Countess of Monte Cristo: Limited Series",
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BY2MwMmRlYTYtMjY2My00NmFhLTg0ZjctNWExOTM4YjRlMzBlXkEyXkFqcGc@._V1_.jpg",
-        "https://images.justwatch.com/poster/356454796/s332/la-comtesse-de-monte-cristo.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt38688809",
-      "tmdb_id": "271338",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "imdb_strict_title",
-        "justwatch_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "The December Breeze",
-      "weeks_in_top_10": 1,
-      "season": "The December Breeze: Season 1",
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BOGZkMWY2NzktNDdlNS00MWRlLWJmYmItZDdmZTNiZTE5Mzc3XkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt39444596",
-      "tmdb_id": "",
-      "metadata_match_version": 2,
-      "metadata_confidence": "medium",
-      "metadata_evidence": [
-        "imdb_strict_title"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "The Murder of JonBenét Ramsey",
-      "weeks_in_top_10": 1,
-      "season": "The Murder of JonBenét Ramsey: Limited Series",
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/359247129/s332/the-murder-of-jonbenet-ramsey.jpg",
-        "https://m.media-amazon.com/images/M/MV5BZjA4MzZkODgtMGQwMS00ZWJmLWFjOTYtYTFiZTNjODVkZTk0XkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt31614143",
-      "tmdb_id": "270596",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
       "rank": 6,
       "title": "From",
-      "weeks_in_top_10": 3,
+      "weeks_in_top_10": 4,
       "season": "From: Season 1",
       "cn_title": "",
       "year": "2022",
@@ -361,34 +349,8 @@
     },
     {
       "rank": 7,
-      "title": "The Hunting Wives",
-      "weeks_in_top_10": 2,
-      "season": "The Hunting Wives: Season 1",
-      "cn_title": "",
-      "year": "2025",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/358417943/s332/the-hunting-wives.jpg",
-        "https://m.media-amazon.com/images/M/MV5BMGNhMjZiYjgtYjVhYy00NGNjLTgyYTItNDA3NzVhYTBjYjRmXkEyXkFqcGc@._V1_.jpg",
-        "https://images.justwatch.com/poster/358081581/s332/the-hunting-wives.jpg",
-        "https://images.justwatch.com/poster/333611736/s332/the-hunting-wives.jpg",
-        "https://m.media-amazon.com/images/M/MV5BZGYyODY2ODQtM2U2ZS00MWEzLTk5YTgtMjIyZmQ1OTdjOTI5XkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt31038430",
-      "tmdb_id": "244447",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 8,
       "title": "From",
-      "weeks_in_top_10": 3,
+      "weeks_in_top_10": 4,
       "season": "From: Season 2",
       "cn_title": "",
       "year": "2022",
@@ -410,9 +372,9 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "From",
-      "weeks_in_top_10": 2,
+      "weeks_in_top_10": 3,
       "season": "From: Season 3",
       "cn_title": "",
       "year": "2022",
@@ -434,10 +396,33 @@
       ]
     },
     {
+      "rank": 9,
+      "title": "Pride and Prejudice",
+      "weeks_in_top_10": 3,
+      "season": "Pride and Prejudice: Limited Series",
+      "cn_title": "",
+      "year": "1995",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/307714967/s332/Stolz-und-Vorurteil.jpg",
+        "https://m.media-amazon.com/images/M/MV5BYzNkMjRmZGMtODg1Ni00MjIxLWI4MTYtOGEwM2YyMmZiMjUzXkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt0112130",
+      "tmdb_id": "1457",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
       "rank": 10,
       "title": "The Hunting Wives",
-      "weeks_in_top_10": 2,
-      "season": "The Hunting Wives: Season 2",
+      "weeks_in_top_10": 3,
+      "season": "The Hunting Wives: Season 1",
       "cn_title": "",
       "year": "2025",
       "poster_candidates": [
@@ -461,5 +446,5 @@
     }
   ],
   "metadata_version": 2,
-  "metadata_enriched_at": "2026-12-22T01:23:30.675152+00:00"
+  "metadata_enriched_at": "2026-12-22T21:44:06.128539+00:00"
 }

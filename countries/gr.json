@@ -1,12 +1,57 @@
 {
-  "week": "2026-12-13",
+  "week": "2026-12-20",
   "country_iso2": "GR",
   "country_name": "Greece",
   "films": [
     {
       "rank": 1,
-      "title": "Bad Day",
+      "title": "Proxies",
+      "weeks_in_top_10": 2,
+      "cn_title": "",
+      "year": "1921",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/320384469/s332/.jpg",
+        "https://m.media-amazon.com/images/M/MV5BZjQ5ZWJjODEtYTY0Mi00MWU0LWE4OTAtZjZkYTVjNGU2Y2E3XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt0012595",
+      "tmdb_id": "623318",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Mission: Impossible - The Final Reckoning",
       "weeks_in_top_10": 1,
+      "cn_title": "",
+      "year": "2025",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/334653501/s332/mission-impossible-dead-reckoning-teil-zwei.jpg",
+        "https://m.media-amazon.com/images/M/MV5BZGQ5NGEyYTItMjNiMi00Y2EwLTkzOWItMjc5YjJiMjMyNTI0XkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/334653501/s332/mission-impossible-dead-reckoning-partie-2.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt9603208",
+      "tmdb_id": "575265",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Bad Day",
+      "weeks_in_top_10": 2,
       "cn_title": "超级倒霉日",
       "year": "2026",
       "poster_candidates": [
@@ -28,9 +73,9 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 4,
       "title": "Dr. Seuss' The Grinch",
-      "weeks_in_top_10": 26,
+      "weeks_in_top_10": 27,
       "cn_title": "",
       "year": "",
       "poster_candidates": [],
@@ -43,69 +88,22 @@
       "metadata_evidence": []
     },
     {
-      "rank": 3,
-      "title": "Proxies",
+      "rank": 5,
+      "title": "Give Me Some Sugah",
       "weeks_in_top_10": 1,
       "cn_title": "",
-      "year": "1921",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/320384469/s332/.jpg",
-        "https://m.media-amazon.com/images/M/MV5BZjQ5ZWJjODEtYTY0Mi00MWU0LWE4OTAtZjZkYTVjNGU2Y2E3XkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt0012595",
-      "tmdb_id": "623318",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "Nobody",
-      "weeks_in_top_10": 5,
-      "cn_title": "",
-      "year": "2021",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/345878285/s332/nobadi.jpg",
-        "https://m.media-amazon.com/images/M/MV5BYmIzOWViNDEtOWRiZS00ZWM4LWFiMmEtNGJjMmQ3NTIxN2U0XkEyXkFqcGc@._V1_.jpg",
-        "https://images.justwatch.com/poster/345878285/s332/Nobody-2021.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt7888964",
-      "tmdb_id": "615457",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "In a Holidaze",
-      "weeks_in_top_10": 2,
-      "cn_title": "重返心动圣诞",
       "year": "2026",
       "poster_candidates": [
-        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937963382.jpg",
-        "https://images.justwatch.com/poster/358547204/s332/in-a-holidaze.jpg",
-        "https://m.media-amazon.com/images/M/MV5BZWMxMDVjMDctMmQ4My00YTZhLWJjODUtNzVhMDE4NmNhMGI3XkEyXkFqcGc@._V1_.jpg"
+        "https://images.justwatch.com/poster/357739483/s332/give-me-some-sugah.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNDk2Y2YwYjAtMTg4MS00NzZjLTlhNTctYTYzYmE3NTE2NzM1XkEyXkFqcGc@._V1_.jpg"
       ],
-      "douban_id": "37125561",
-      "douban_url": "https://movie.douban.com/subject/37125561/?suggest=In+a+Holidaze",
-      "imdb_id": "tt34691287",
-      "tmdb_id": "1588626",
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt38884617",
+      "tmdb_id": "1559982",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
-        "douban_strict_title",
         "justwatch_strict_title",
         "imdb_strict_title",
         "year_consensus"
@@ -113,8 +111,96 @@
     },
     {
       "rank": 6,
+      "title": "Karate Kid: Legends",
+      "weeks_in_top_10": 1,
+      "cn_title": "",
+      "year": "2025",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/331265441/s332/karate-kid.jpg",
+        "https://m.media-amazon.com/images/M/MV5BM2MwYTlkY2MtNmUzNy00MTljLThjNDAtZGUzNzMxMzcxNzM5XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt1674782",
+      "tmdb_id": "1011477",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Paw Patrol: The Movie",
+      "weeks_in_top_10": 16,
+      "cn_title": "",
+      "year": "2021",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/327084380/s332/la-pat-patrouille-le-film.jpg",
+        "https://m.media-amazon.com/images/M/MV5BYTJmM2Q1YTMtZjQ1Yi00NGYzLTlhZWEtOTc1NGJkMjYzMTQ4XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt11832046",
+      "tmdb_id": "675445",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "One Battle After Another",
+      "weeks_in_top_10": 1,
+      "cn_title": "",
+      "year": "2025",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/336133342/s332/une-bataille-apres-lautre.jpg",
+        "https://m.media-amazon.com/images/M/MV5BMzBkZmQ0NjMtNTZlMy00ZjdlLTg5ODUtYWFlNGM0YzE3MTg0XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt30144839",
+      "tmdb_id": "1054867",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Permafrost",
+      "weeks_in_top_10": 1,
+      "cn_title": "",
+      "year": "2026",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/359180174/s332/permafrost-2026.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNTY5YzM1ZWQtMGMxYS00YWY5LTliYjctYjc5MTQ0NjRmMjhkXkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt39396318",
+      "tmdb_id": "1625106",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 10,
       "title": "Spider-Man: Brand New Day",
-      "weeks_in_top_10": 3,
+      "weeks_in_top_10": 4,
       "cn_title": "蜘蛛侠：崭新之日",
       "year": "2026",
       "poster_candidates": [
@@ -134,133 +220,40 @@
         "imdb_strict_title",
         "year_consensus"
       ]
-    },
-    {
-      "rank": 7,
-      "title": "The Matrix Resurrections",
-      "weeks_in_top_10": 1,
-      "cn_title": "",
-      "year": "2021",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/293060489/s332/the-matrix-resurrections.jpg",
-        "https://m.media-amazon.com/images/M/MV5BMDMyNDIzYzMtZTMyMy00NjUyLWI3Y2MtYzYzOGE1NzQ1MTBiXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt10838180",
-      "tmdb_id": "624860",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Seven",
-      "weeks_in_top_10": 1,
-      "cn_title": "",
-      "year": "1979",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/330171327/s332/.jpg",
-        "https://m.media-amazon.com/images/M/MV5BY2M2Y2YyMjEtNWZhYS00ZjczLWE0MjAtZjRmZDBmY2JlMzIyXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt0079882",
-      "tmdb_id": "102961",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "The Hunchback, Soul of Paris",
-      "weeks_in_top_10": 3,
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BMWNhN2I2NWUtODkyMi00MmNmLWI3MzUtZTMyZDgxZWFiMDg1XkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt37267166",
-      "tmdb_id": "",
-      "metadata_match_version": 2,
-      "metadata_confidence": "medium",
-      "metadata_evidence": [
-        "imdb_strict_title"
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "Run All Night",
-      "weeks_in_top_10": 1,
-      "cn_title": "",
-      "year": "2015",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/297160433/s332/nukhterine-katadioxe.jpg",
-        "https://m.media-amazon.com/images/M/MV5BMTU2ODI3ODEyOV5BMl5BanBnXkFtZTgwMTM3NTQzNDE@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt2199571",
-      "tmdb_id": "241554",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
     }
   ],
   "tv": [
     {
       "rank": 1,
-      "title": "Pride and Prejudice",
-      "weeks_in_top_10": 2,
-      "season": "Pride and Prejudice: Limited Series",
+      "title": "Maestro in Blue",
+      "weeks_in_top_10": 1,
+      "season": "Maestro in Blue: Season 4",
       "cn_title": "",
-      "year": "1995",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/307714967/s332/Stolz-und-Vorurteil.jpg",
-        "https://m.media-amazon.com/images/M/MV5BYzNkMjRmZGMtODg1Ni00MjIxLWI4MTYtOGEwM2YyMmZiMjUzXkEyXkFqcGc@._V1_.jpg"
-      ],
+      "year": "",
+      "poster_candidates": [],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt0112130",
-      "tmdb_id": "1457",
+      "imdb_id": "",
+      "tmdb_id": "",
       "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
+      "metadata_confidence": "none",
+      "metadata_evidence": []
     },
     {
       "rank": 2,
-      "title": "Trinity",
+      "title": "The Murder of JonBenét Ramsey",
       "weeks_in_top_10": 2,
-      "season": "Trinity: Season 1",
+      "season": "The Murder of JonBenét Ramsey: Limited Series",
       "cn_title": "",
       "year": "2026",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/359247232/s332/trinity.jpg",
-        "https://m.media-amazon.com/images/M/MV5BNDkyMmQwMTMtNDRiNC00MDkzLTk5MWItYzZhNTM3ZjdhMWQ3XkEyXkFqcGc@._V1_.jpg",
-        "https://images.justwatch.com/poster/358413441/s332/trinity.jpg"
+        "https://images.justwatch.com/poster/359247129/s332/the-murder-of-jonbenet-ramsey.jpg",
+        "https://m.media-amazon.com/images/M/MV5BZjA4MzZkODgtMGQwMS00ZWJmLWFjOTYtYTFiZTNjODVkZTk0XkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt37433759",
-      "tmdb_id": "294607",
+      "imdb_id": "tt31614143",
+      "tmdb_id": "270596",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
@@ -271,8 +264,40 @@
     },
     {
       "rank": 3,
+      "title": "Special Ops: Lioness",
+      "weeks_in_top_10": 2,
+      "season": "Special Ops: Lioness: Season 1",
+      "cn_title": "",
+      "year": "",
+      "poster_candidates": [],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "",
+      "tmdb_id": "",
+      "metadata_match_version": 2,
+      "metadata_confidence": "none",
+      "metadata_evidence": []
+    },
+    {
+      "rank": 4,
+      "title": "Special Ops: Lioness",
+      "weeks_in_top_10": 2,
+      "season": "Special Ops: Lioness: Season 2",
+      "cn_title": "",
+      "year": "",
+      "poster_candidates": [],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "",
+      "tmdb_id": "",
+      "metadata_match_version": 2,
+      "metadata_confidence": "none",
+      "metadata_evidence": []
+    },
+    {
+      "rank": 5,
       "title": "From",
-      "weeks_in_top_10": 3,
+      "weeks_in_top_10": 4,
       "season": "From: Season 1",
       "cn_title": "",
       "year": "2022",
@@ -294,32 +319,9 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "The Murder of JonBenét Ramsey",
-      "weeks_in_top_10": 1,
-      "season": "The Murder of JonBenét Ramsey: Limited Series",
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/359247129/s332/the-murder-of-jonbenet-ramsey.jpg",
-        "https://m.media-amazon.com/images/M/MV5BZjA4MzZkODgtMGQwMS00ZWJmLWFjOTYtYTFiZTNjODVkZTk0XkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt31614143",
-      "tmdb_id": "270596",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 5,
+      "rank": 6,
       "title": "From",
-      "weeks_in_top_10": 3,
+      "weeks_in_top_10": 4,
       "season": "From: Season 2",
       "cn_title": "",
       "year": "2022",
@@ -341,25 +343,9 @@
       ]
     },
     {
-      "rank": 6,
-      "title": "Special Ops: Lioness",
-      "weeks_in_top_10": 1,
-      "season": "Special Ops: Lioness: Season 2",
-      "cn_title": "",
-      "year": "",
-      "poster_candidates": [],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "",
-      "tmdb_id": "",
-      "metadata_match_version": 2,
-      "metadata_confidence": "none",
-      "metadata_evidence": []
-    },
-    {
       "rank": 7,
       "title": "From",
-      "weeks_in_top_10": 2,
+      "weeks_in_top_10": 3,
       "season": "From: Season 3",
       "cn_title": "",
       "year": "2022",
@@ -382,19 +368,19 @@
     },
     {
       "rank": 8,
-      "title": "Gabby’s Dollhouse: Makers and Bakers Holiday",
-      "weeks_in_top_10": 1,
-      "season": "Gabby’s Dollhouse: Makers and Bakers Holiday: Season 1",
+      "title": "Pride and Prejudice",
+      "weeks_in_top_10": 3,
+      "season": "Pride and Prejudice: Limited Series",
       "cn_title": "",
-      "year": "2026",
+      "year": "1995",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/355269109/s332/gabbys-dollhouse-makers-and-bakers.jpg",
-        "https://m.media-amazon.com/images/M/MV5BODNhMDBmZTItOTIxMy00MGIzLTliNzUtODUxZGRhOTlhYzdiXkEyXkFqcGc@._V1_.jpg"
+        "https://images.justwatch.com/poster/307714967/s332/Stolz-und-Vorurteil.jpg",
+        "https://m.media-amazon.com/images/M/MV5BYzNkMjRmZGMtODg1Ni00MjIxLWI4MTYtOGEwM2YyMmZiMjUzXkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt43610460",
-      "tmdb_id": "336605",
+      "imdb_id": "tt0112130",
+      "tmdb_id": "1457",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
@@ -405,9 +391,9 @@
     },
     {
       "rank": 9,
-      "title": "Special Ops: Lioness",
-      "weeks_in_top_10": 1,
-      "season": "Special Ops: Lioness: Season 1",
+      "title": "Maestro in Blue",
+      "weeks_in_top_10": 7,
+      "season": "Maestro in Blue: Season 3",
       "cn_title": "",
       "year": "",
       "poster_candidates": [],
@@ -421,22 +407,20 @@
     },
     {
       "rank": 10,
-      "title": "The Hunting Wives",
+      "title": "Trinity",
       "weeks_in_top_10": 3,
-      "season": "The Hunting Wives: Season 1",
+      "season": "Trinity: Season 1",
       "cn_title": "",
-      "year": "2025",
+      "year": "2026",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/358417943/s332/the-hunting-wives.jpg",
-        "https://m.media-amazon.com/images/M/MV5BMGNhMjZiYjgtYjVhYy00NGNjLTgyYTItNDA3NzVhYTBjYjRmXkEyXkFqcGc@._V1_.jpg",
-        "https://images.justwatch.com/poster/358081581/s332/the-hunting-wives.jpg",
-        "https://images.justwatch.com/poster/333611736/s332/the-hunting-wives.jpg",
-        "https://m.media-amazon.com/images/M/MV5BZGYyODY2ODQtM2U2ZS00MWEzLTk5YTgtMjIyZmQ1OTdjOTI5XkEyXkFqcGc@._V1_.jpg"
+        "https://images.justwatch.com/poster/359247232/s332/trinity.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNDkyMmQwMTMtNDRiNC00MDkzLTk5MWItYzZhNTM3ZjdhMWQ3XkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/358413441/s332/trinity.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt31038430",
-      "tmdb_id": "244447",
+      "imdb_id": "tt37433759",
+      "tmdb_id": "294607",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
@@ -447,5 +431,5 @@
     }
   ],
   "metadata_version": 2,
-  "metadata_enriched_at": "2026-12-22T01:23:30.675152+00:00"
+  "metadata_enriched_at": "2026-12-22T21:44:06.128539+00:00"
 }

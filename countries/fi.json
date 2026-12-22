@@ -1,12 +1,12 @@
 {
-  "week": "2026-12-13",
+  "week": "2026-12-20",
   "country_iso2": "FI",
   "country_name": "Finland",
   "films": [
     {
       "rank": 1,
       "title": "Bad Day",
-      "weeks_in_top_10": 1,
+      "weeks_in_top_10": 2,
       "cn_title": "超级倒霉日",
       "year": "2026",
       "poster_candidates": [
@@ -29,42 +29,44 @@
     },
     {
       "rank": 2,
-      "title": "The Arctic Convoy",
+      "title": "Mission: Impossible - The Final Reckoning",
       "weeks_in_top_10": 1,
       "cn_title": "",
-      "year": "2023",
+      "year": "2025",
       "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BOTAzZWU3M2MtNGZjMC00NTUyLWJjMzYtMTdjZTljODg3ZTg2XkEyXkFqcGc@._V1_.jpg"
+        "https://images.justwatch.com/poster/334653501/s332/mission-impossible-dead-reckoning-teil-zwei.jpg",
+        "https://m.media-amazon.com/images/M/MV5BZGQ5NGEyYTItMjNiMi00Y2EwLTkzOWItMjc5YjJiMjMyNTI0XkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/334653501/s332/mission-impossible-dead-reckoning-partie-2.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt27724113",
-      "tmdb_id": "",
+      "imdb_id": "tt9603208",
+      "tmdb_id": "575265",
       "metadata_match_version": 2,
-      "metadata_confidence": "medium",
+      "metadata_confidence": "high",
       "metadata_evidence": [
-        "imdb_strict_title"
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
       ]
     },
     {
       "rank": 3,
-      "title": "In a Holidaze",
-      "weeks_in_top_10": 2,
-      "cn_title": "重返心动圣诞",
+      "title": "A Deadly Affair: The Pamela Smart Story",
+      "weeks_in_top_10": 1,
+      "cn_title": "",
       "year": "2026",
       "poster_candidates": [
-        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937963382.jpg",
-        "https://images.justwatch.com/poster/358547204/s332/in-a-holidaze.jpg",
-        "https://m.media-amazon.com/images/M/MV5BZWMxMDVjMDctMmQ4My00YTZhLWJjODUtNzVhMDE4NmNhMGI3XkEyXkFqcGc@._V1_.jpg"
+        "https://images.justwatch.com/poster/359480663/s332/a-deadly-affair-the-pamela-smart-story.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNTlkMGQ0ZTQtYTQ5ZS00NWE4LTg2ZDQtN2EyOWUwN2U4OTlhXkEyXkFqcGc@._V1_.jpg"
       ],
-      "douban_id": "37125561",
-      "douban_url": "https://movie.douban.com/subject/37125561/?suggest=In+a+Holidaze",
-      "imdb_id": "tt34691287",
-      "tmdb_id": "1588626",
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt51547873",
+      "tmdb_id": "1831555",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
-        "douban_strict_title",
         "justwatch_strict_title",
         "imdb_strict_title",
         "year_consensus"
@@ -72,8 +74,52 @@
     },
     {
       "rank": 4,
-      "title": "Permafrost",
+      "title": "Proxies",
       "weeks_in_top_10": 1,
+      "cn_title": "",
+      "year": "1921",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/320384469/s332/.jpg",
+        "https://m.media-amazon.com/images/M/MV5BZjQ5ZWJjODEtYTY0Mi00MWU0LWE4OTAtZjZkYTVjNGU2Y2E3XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt0012595",
+      "tmdb_id": "623318",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Give Me Some Sugah",
+      "weeks_in_top_10": 1,
+      "cn_title": "",
+      "year": "2026",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/357739483/s332/give-me-some-sugah.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNDk2Y2YwYjAtMTg4MS00NzZjLTlhNTctYTYzYmE3NTE2NzM1XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt38884617",
+      "tmdb_id": "1559982",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Permafrost",
+      "weeks_in_top_10": 2,
       "cn_title": "",
       "year": "2026",
       "poster_candidates": [
@@ -93,20 +139,19 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "Nobody",
-      "weeks_in_top_10": 5,
+      "rank": 7,
+      "title": "Paw Patrol: The Movie",
+      "weeks_in_top_10": 37,
       "cn_title": "",
       "year": "2021",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/345878285/s332/nobadi.jpg",
-        "https://m.media-amazon.com/images/M/MV5BYmIzOWViNDEtOWRiZS00ZWM4LWFiMmEtNGJjMmQ3NTIxN2U0XkEyXkFqcGc@._V1_.jpg",
-        "https://images.justwatch.com/poster/345878285/s332/Nobody-2021.jpg"
+        "https://images.justwatch.com/poster/327084380/s332/la-pat-patrouille-le-film.jpg",
+        "https://m.media-amazon.com/images/M/MV5BYTJmM2Q1YTMtZjQ1Yi00NGYzLTlhZWEtOTc1NGJkMjYzMTQ4XkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt7888964",
-      "tmdb_id": "615457",
+      "imdb_id": "tt11832046",
+      "tmdb_id": "675445",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
@@ -116,9 +161,24 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 8,
+      "title": "Hope",
+      "weeks_in_top_10": 1,
+      "cn_title": "",
+      "year": "",
+      "poster_candidates": [],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "",
+      "tmdb_id": "",
+      "metadata_match_version": 2,
+      "metadata_confidence": "none",
+      "metadata_evidence": []
+    },
+    {
+      "rank": 9,
       "title": "Spider-Man: Brand New Day",
-      "weeks_in_top_10": 3,
+      "weeks_in_top_10": 4,
       "cn_title": "蜘蛛侠：崭新之日",
       "year": "2026",
       "poster_candidates": [
@@ -140,33 +200,9 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "Constantine",
-      "weeks_in_top_10": 2,
-      "cn_title": "康斯坦丁",
-      "year": "2005",
-      "poster_candidates": [
-        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p907374250.jpg",
-        "https://images.justwatch.com/poster/310390380/s332/constantine.jpg",
-        "https://m.media-amazon.com/images/M/MV5BMjNhNTlmYmYtYjcxZi00ZDU1LTkxMWYtYzFlMWMzY2RiODM1XkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "1309021",
-      "douban_url": "https://movie.douban.com/subject/1309021/?suggest=Constantine",
-      "imdb_id": "tt0360486",
-      "tmdb_id": "561",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "douban_strict_title",
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 8,
+      "rank": 10,
       "title": "Guarding Stars",
-      "weeks_in_top_10": 4,
+      "weeks_in_top_10": 5,
       "cn_title": "守护星",
       "year": "2026",
       "poster_candidates": [
@@ -186,21 +222,24 @@
         "imdb_strict_title",
         "year_consensus"
       ]
-    },
+    }
+  ],
+  "tv": [
     {
-      "rank": 9,
-      "title": "Paw Patrol: The Movie",
-      "weeks_in_top_10": 36,
+      "rank": 1,
+      "title": "The Murder of JonBenét Ramsey",
+      "weeks_in_top_10": 2,
+      "season": "The Murder of JonBenét Ramsey: Limited Series",
       "cn_title": "",
-      "year": "2021",
+      "year": "2026",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/327084380/s332/la-pat-patrouille-le-film.jpg",
-        "https://m.media-amazon.com/images/M/MV5BYTJmM2Q1YTMtZjQ1Yi00NGYzLTlhZWEtOTc1NGJkMjYzMTQ4XkEyXkFqcGc@._V1_.jpg"
+        "https://images.justwatch.com/poster/359247129/s332/the-murder-of-jonbenet-ramsey.jpg",
+        "https://m.media-amazon.com/images/M/MV5BZjA4MzZkODgtMGQwMS00ZWJmLWFjOTYtYTFiZTNjODVkZTk0XkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt11832046",
-      "tmdb_id": "675445",
+      "imdb_id": "tt31614143",
+      "tmdb_id": "270596",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
@@ -210,26 +249,9 @@
       ]
     },
     {
-      "rank": 10,
-      "title": "Dr. Seuss' The Grinch",
-      "weeks_in_top_10": 12,
-      "cn_title": "",
-      "year": "",
-      "poster_candidates": [],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "",
-      "tmdb_id": "",
-      "metadata_match_version": 2,
-      "metadata_confidence": "none",
-      "metadata_evidence": []
-    }
-  ],
-  "tv": [
-    {
-      "rank": 1,
+      "rank": 2,
       "title": "Pride and Prejudice",
-      "weeks_in_top_10": 2,
+      "weeks_in_top_10": 3,
       "season": "Pride and Prejudice: Limited Series",
       "cn_title": "",
       "year": "1995",
@@ -250,9 +272,9 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "Trinity",
-      "weeks_in_top_10": 2,
+      "weeks_in_top_10": 3,
       "season": "Trinity: Season 1",
       "cn_title": "",
       "year": "2026",
@@ -274,32 +296,9 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "The Murder of JonBenét Ramsey",
-      "weeks_in_top_10": 1,
-      "season": "The Murder of JonBenét Ramsey: Limited Series",
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/359247129/s332/the-murder-of-jonbenet-ramsey.jpg",
-        "https://m.media-amazon.com/images/M/MV5BZjA4MzZkODgtMGQwMS00ZWJmLWFjOTYtYTFiZTNjODVkZTk0XkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt31614143",
-      "tmdb_id": "270596",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
       "rank": 4,
       "title": "The Hunting Wives",
-      "weeks_in_top_10": 3,
+      "weeks_in_top_10": 4,
       "season": "The Hunting Wives: Season 1",
       "cn_title": "",
       "year": "2025",
@@ -325,7 +324,7 @@
     {
       "rank": 5,
       "title": "The Hunting Wives",
-      "weeks_in_top_10": 2,
+      "weeks_in_top_10": 3,
       "season": "The Hunting Wives: Season 2",
       "cn_title": "",
       "year": "2025",
@@ -351,7 +350,7 @@
     {
       "rank": 6,
       "title": "Gabby’s Dollhouse: Makers and Bakers Holiday",
-      "weeks_in_top_10": 1,
+      "weeks_in_top_10": 2,
       "season": "Gabby’s Dollhouse: Makers and Bakers Holiday: Season 1",
       "cn_title": "",
       "year": "2026",
@@ -373,19 +372,21 @@
     },
     {
       "rank": 7,
-      "title": "World War II: Behind Enemy Lines",
-      "weeks_in_top_10": 2,
-      "season": "World War II: Behind Enemy Lines: Season 1",
+      "title": "The Body",
+      "weeks_in_top_10": 5,
+      "season": "The Body: Season 1",
       "cn_title": "",
       "year": "2026",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/358514737/s332/world-war-ii-behind-enemy-lines.jpg",
-        "https://m.media-amazon.com/images/M/MV5BNDc0YWIyZGMtYTYyNC00MTBjLWFlMjItZWRjMjBhMTkyZGZiXkEyXkFqcGc@._V1_.jpg"
+        "https://images.justwatch.com/poster/358375838/s332/the-body.jpg",
+        "https://m.media-amazon.com/images/M/MV5BZWYwZTZiZGEtNjBlOS00MGEzLWI3MmUtMTRhMWM4NzAwYTQ1XkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/356944726/s332/the-body.jpg",
+        "https://m.media-amazon.com/images/M/MV5BY2QzYzRkYzctNDI3Zi00MWFmLWJhOTYtMDA4MzQ3YzZmNjg3XkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt50986405",
-      "tmdb_id": "343798",
+      "imdb_id": "tt8014982",
+      "tmdb_id": "291507",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
@@ -396,8 +397,31 @@
     },
     {
       "rank": 8,
+      "title": "Lawmen: Bass Reeves",
+      "weeks_in_top_10": 1,
+      "season": "Lawmen: Bass Reeves: Season 1",
+      "cn_title": "",
+      "year": "2023",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/308825777/s332/lawmen-bass-reeves.jpg",
+        "https://m.media-amazon.com/images/M/MV5BOTI2MDY2MTYtY2FlMi00YjZkLTlmNTctM2NjYTNiNTA3NTRiXkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt15399640",
+      "tmdb_id": "157732",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 9,
       "title": "Salish's 12 Games of Christmas",
-      "weeks_in_top_10": 3,
+      "weeks_in_top_10": 4,
       "season": "Salish's 12 Games of Christmas: Season 1",
       "cn_title": "",
       "year": "2026",
@@ -419,46 +443,21 @@
       ]
     },
     {
-      "rank": 9,
-      "title": "Selling Sunset",
-      "weeks_in_top_10": 1,
-      "season": "Selling Sunset: Season 10",
-      "cn_title": "",
-      "year": "2019",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/338323194/s332/Selling-Sunset.jpg",
-        "https://m.media-amazon.com/images/M/MV5BYzFmMTEyYmQtYmEwZC00ZjQ0LWFmNDYtM2ZmZTgyMmYzMWIzXkEyXkFqcGc@._V1_.jpg",
-        "https://images.justwatch.com/poster/338323194/s332/selling-sunset.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt9817298",
-      "tmdb_id": "87826",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
       "rank": 10,
-      "title": "The Body",
-      "weeks_in_top_10": 4,
-      "season": "The Body: Season 1",
+      "title": "From",
+      "weeks_in_top_10": 1,
+      "season": "From: Season 3",
       "cn_title": "",
-      "year": "2026",
+      "year": "2022",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/358375838/s332/the-body.jpg",
-        "https://m.media-amazon.com/images/M/MV5BZWYwZTZiZGEtNjBlOS00MGEzLWI3MmUtMTRhMWM4NzAwYTQ1XkEyXkFqcGc@._V1_.jpg",
-        "https://images.justwatch.com/poster/356944726/s332/the-body.jpg",
-        "https://m.media-amazon.com/images/M/MV5BY2QzYzRkYzctNDI3Zi00MWFmLWJhOTYtMDA4MzQ3YzZmNjg3XkEyXkFqcGc@._V1_.jpg"
+        "https://images.justwatch.com/poster/355221682/s332/From.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNDAwNDljNWEtNWE1Zi00YjFlLWEzM2UtY2E3ZTM1MTcxMTcyXkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/355221682/s332/from.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt8014982",
-      "tmdb_id": "291507",
+      "imdb_id": "tt9813792",
+      "tmdb_id": "124364",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
@@ -469,5 +468,5 @@
     }
   ],
   "metadata_version": 2,
-  "metadata_enriched_at": "2026-12-22T01:23:30.675152+00:00"
+  "metadata_enriched_at": "2026-12-22T21:44:06.128539+00:00"
 }

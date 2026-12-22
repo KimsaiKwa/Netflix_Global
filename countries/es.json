@@ -1,12 +1,12 @@
 {
-  "week": "2026-12-13",
+  "week": "2026-12-20",
   "country_iso2": "ES",
   "country_name": "Spain",
   "films": [
     {
       "rank": 1,
       "title": "Proxies",
-      "weeks_in_top_10": 1,
+      "weeks_in_top_10": 2,
       "cn_title": "",
       "year": "1921",
       "poster_candidates": [
@@ -28,7 +28,7 @@
     {
       "rank": 2,
       "title": "Bad Day",
-      "weeks_in_top_10": 1,
+      "weeks_in_top_10": 2,
       "cn_title": "超级倒霉日",
       "year": "2026",
       "poster_candidates": [
@@ -51,23 +51,21 @@
     },
     {
       "rank": 3,
-      "title": "In a Holidaze",
-      "weeks_in_top_10": 2,
-      "cn_title": "重返心动圣诞",
+      "title": "Give Me Some Sugah",
+      "weeks_in_top_10": 1,
+      "cn_title": "",
       "year": "2026",
       "poster_candidates": [
-        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937963382.jpg",
-        "https://images.justwatch.com/poster/358547204/s332/in-a-holidaze.jpg",
-        "https://m.media-amazon.com/images/M/MV5BZWMxMDVjMDctMmQ4My00YTZhLWJjODUtNzVhMDE4NmNhMGI3XkEyXkFqcGc@._V1_.jpg"
+        "https://images.justwatch.com/poster/357739483/s332/give-me-some-sugah.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNDk2Y2YwYjAtMTg4MS00NzZjLTlhNTctYTYzYmE3NTE2NzM1XkEyXkFqcGc@._V1_.jpg"
       ],
-      "douban_id": "37125561",
-      "douban_url": "https://movie.douban.com/subject/37125561/?suggest=In+a+Holidaze",
-      "imdb_id": "tt34691287",
-      "tmdb_id": "1588626",
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt38884617",
+      "tmdb_id": "1559982",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
-        "douban_strict_title",
         "justwatch_strict_title",
         "imdb_strict_title",
         "year_consensus"
@@ -75,20 +73,19 @@
     },
     {
       "rank": 4,
-      "title": "The Child",
-      "weeks_in_top_10": 3,
+      "title": "Mission: Impossible - The Final Reckoning",
+      "weeks_in_top_10": 1,
       "cn_title": "",
-      "year": "2012",
+      "year": "2025",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/192637625/s332/.jpg",
-        "https://m.media-amazon.com/images/M/MV5BMjMzOTM1NzkyNF5BMl5BanBnXkFtZTcwNDAwODY0OA@@._V1_.jpg",
-        "https://images.justwatch.com/poster/249784332/s332/.jpg",
-        "https://m.media-amazon.com/images/M/MV5BYTdlMjY2YjYtODA1Yy00MzM1LTk0MGEtODdjNDExNjJhYWM1XkEyXkFqcGc@._V1_.jpg"
+        "https://images.justwatch.com/poster/334653501/s332/mission-impossible-dead-reckoning-teil-zwei.jpg",
+        "https://m.media-amazon.com/images/M/MV5BZGQ5NGEyYTItMjNiMi00Y2EwLTkzOWItMjc5YjJiMjMyNTI0XkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/334653501/s332/mission-impossible-dead-reckoning-partie-2.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt1921111",
-      "tmdb_id": "133183",
+      "imdb_id": "tt9603208",
+      "tmdb_id": "575265",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
@@ -99,8 +96,111 @@
     },
     {
       "rank": 5,
-      "title": "The Shack",
+      "title": "Permafrost",
+      "weeks_in_top_10": 2,
+      "cn_title": "",
+      "year": "2026",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/359180174/s332/permafrost-2026.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNTY5YzM1ZWQtMGMxYS00YWY5LTliYjctYjc5MTQ0NjRmMjhkXkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt39396318",
+      "tmdb_id": "1625106",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Dr. Seuss' The Grinch",
+      "weeks_in_top_10": 20,
+      "cn_title": "",
+      "year": "",
+      "poster_candidates": [],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "",
+      "tmdb_id": "",
+      "metadata_match_version": 2,
+      "metadata_confidence": "none",
+      "metadata_evidence": []
+    },
+    {
+      "rank": 7,
+      "title": "A Deadly Affair: The Pamela Smart Story",
       "weeks_in_top_10": 1,
+      "cn_title": "",
+      "year": "2026",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/359480663/s332/a-deadly-affair-the-pamela-smart-story.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNTlkMGQ0ZTQtYTQ5ZS00NWE4LTg2ZDQtN2EyOWUwN2U4OTlhXkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt51547873",
+      "tmdb_id": "1831555",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "One Battle After Another",
+      "weeks_in_top_10": 1,
+      "cn_title": "",
+      "year": "2025",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/336133342/s332/une-bataille-apres-lautre.jpg",
+        "https://m.media-amazon.com/images/M/MV5BMzBkZmQ0NjMtNTZlMy00ZjdlLTg5ODUtYWFlNGM0YzE3MTg0XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt30144839",
+      "tmdb_id": "1054867",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Devil in a Blue Dress",
+      "weeks_in_top_10": 1,
+      "cn_title": "",
+      "year": "1995",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/272119282/s332/el-demonio-vestido-de-azul.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNDM1YzFjMWYtOTEyNS00Mzk3LWFhNzEtYTBlYmMxNDZlYjdlXkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt0112857",
+      "tmdb_id": "8512",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "The Shack",
+      "weeks_in_top_10": 2,
       "cn_title": "陋室",
       "year": "2017",
       "poster_candidates": [
@@ -120,11 +220,57 @@
         "imdb_strict_title",
         "year_consensus"
       ]
+    }
+  ],
+  "tv": [
+    {
+      "rank": 1,
+      "title": "The Murder of JonBenét Ramsey",
+      "weeks_in_top_10": 2,
+      "season": "The Murder of JonBenét Ramsey: Limited Series",
+      "cn_title": "",
+      "year": "2026",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/359247129/s332/the-murder-of-jonbenet-ramsey.jpg",
+        "https://m.media-amazon.com/images/M/MV5BZjA4MzZkODgtMGQwMS00ZWJmLWFjOTYtYTFiZTNjODVkZTk0XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt31614143",
+      "tmdb_id": "270596",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
     },
     {
-      "rank": 6,
-      "title": "Dr. Seuss' The Grinch",
-      "weeks_in_top_10": 19,
+      "rank": 2,
+      "title": "Grifters",
+      "weeks_in_top_10": 2,
+      "season": "Grifters: Season 1",
+      "cn_title": "",
+      "year": "2016",
+      "poster_candidates": [
+        "https://m.media-amazon.com/images/M/MV5BZGQ5NmUyMWQtODM3MC00YWE4LWExN2QtZGMyMWRmNTdlODJlXkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt5615822",
+      "tmdb_id": "",
+      "metadata_match_version": 2,
+      "metadata_confidence": "medium",
+      "metadata_evidence": [
+        "imdb_strict_title"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Hide and See!",
+      "weeks_in_top_10": 1,
+      "season": "Hide and See!: Limited Series",
       "cn_title": "",
       "year": "",
       "poster_candidates": [],
@@ -137,95 +283,9 @@
       "metadata_evidence": []
     },
     {
-      "rank": 7,
-      "title": "Who Killed the Banker’s Widow?",
-      "weeks_in_top_10": 2,
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BZDgzNzhhM2UtNGU0MS00NzI2LTg1YWItNGE5Y2Q0ZjBlYmRjXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt50819963",
-      "tmdb_id": "",
-      "metadata_match_version": 2,
-      "metadata_confidence": "medium",
-      "metadata_evidence": [
-        "imdb_strict_title"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "The Hunchback, Soul of Paris",
-      "weeks_in_top_10": 3,
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BMWNhN2I2NWUtODkyMi00MmNmLWI3MzUtZTMyZDgxZWFiMDg1XkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt37267166",
-      "tmdb_id": "",
-      "metadata_match_version": 2,
-      "metadata_confidence": "medium",
-      "metadata_evidence": [
-        "imdb_strict_title"
-      ]
-    },
-    {
-      "rank": 9,
-      "title": "Guarding Stars",
-      "weeks_in_top_10": 4,
-      "cn_title": "守护星",
-      "year": "2026",
-      "poster_candidates": [
-        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937626548.jpg",
-        "https://images.justwatch.com/poster/357367247/s332/seutayi-bodigadeu.jpg",
-        "https://m.media-amazon.com/images/M/MV5BODcwOTdjZTItZDA5Zi00YzgwLTkwMmQtNTk2Zjc2ZDc1ZjlkXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "37862971",
-      "douban_url": "https://movie.douban.com/subject/37862971/?suggest=Guarding+Stars",
-      "imdb_id": "tt6611324",
-      "tmdb_id": "1551025",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "douban_strict_title",
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 10,
-      "title": "Permafrost",
-      "weeks_in_top_10": 1,
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/359180174/s332/permafrost-2026.jpg",
-        "https://m.media-amazon.com/images/M/MV5BNTY5YzM1ZWQtMGMxYS00YWY5LTliYjctYjc5MTQ0NjRmMjhkXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt39396318",
-      "tmdb_id": "1625106",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    }
-  ],
-  "tv": [
-    {
-      "rank": 1,
+      "rank": 4,
       "title": "Trinity",
-      "weeks_in_top_10": 2,
+      "weeks_in_top_10": 3,
       "season": "Trinity: Season 1",
       "cn_title": "",
       "year": "2026",
@@ -247,9 +307,32 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 5,
+      "title": "Beyond Society",
+      "weeks_in_top_10": 1,
+      "season": "Beyond Society: Limited Series",
+      "cn_title": "",
+      "year": "2026",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/354942448/s332/mas-alla-de-la-sociedad.jpg",
+        "https://m.media-amazon.com/images/M/MV5BMTkwOGQ4NjItNzlhOC00NDA3LWFmZGUtOWY2NGQzZjI2MzllXkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt43659288",
+      "tmdb_id": "330808",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 6,
       "title": "Pride and Prejudice",
-      "weeks_in_top_10": 2,
+      "weeks_in_top_10": 3,
       "season": "Pride and Prejudice: Limited Series",
       "cn_title": "",
       "year": "1995",
@@ -270,68 +353,9 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "The Murder of JonBenét Ramsey",
-      "weeks_in_top_10": 1,
-      "season": "The Murder of JonBenét Ramsey: Limited Series",
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/359247129/s332/the-murder-of-jonbenet-ramsey.jpg",
-        "https://m.media-amazon.com/images/M/MV5BZjA4MzZkODgtMGQwMS00ZWJmLWFjOTYtYTFiZTNjODVkZTk0XkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt31614143",
-      "tmdb_id": "270596",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "The December Breeze",
-      "weeks_in_top_10": 1,
-      "season": "The December Breeze: Season 1",
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BOGZkMWY2NzktNDdlNS00MWRlLWJmYmItZDdmZTNiZTE5Mzc3XkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt39444596",
-      "tmdb_id": "",
-      "metadata_match_version": 2,
-      "metadata_confidence": "medium",
-      "metadata_evidence": [
-        "imdb_strict_title"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Welcome to El Bulli",
-      "weeks_in_top_10": 4,
-      "season": "Welcome to El Bulli: Limited Series",
-      "cn_title": "",
-      "year": "",
-      "poster_candidates": [],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "",
-      "tmdb_id": "",
-      "metadata_match_version": 2,
-      "metadata_confidence": "none",
-      "metadata_evidence": []
-    },
-    {
-      "rank": 6,
+      "rank": 7,
       "title": "Murder in Galicia",
-      "weeks_in_top_10": 5,
+      "weeks_in_top_10": 6,
       "season": "Murder in Galicia: Limited Series",
       "cn_title": "",
       "year": "2026",
@@ -349,42 +373,20 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "Grifters",
+      "rank": 8,
+      "title": "The Embassy",
       "weeks_in_top_10": 1,
-      "season": "Grifters: Season 1",
+      "season": "The Embassy: Season 1",
       "cn_title": "",
       "year": "2016",
       "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BZGQ5NmUyMWQtODM3MC00YWE4LWExN2QtZGMyMWRmNTdlODJlXkEyXkFqcGc@._V1_.jpg"
+        "https://images.justwatch.com/poster/320920875/s332/la-embajada.jpg",
+        "https://m.media-amazon.com/images/M/MV5BYmQ5M2NkZjEtODljNy00NWQxLWI4MTUtODE4OGRkMjY1ZDBmXkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt5615822",
-      "tmdb_id": "",
-      "metadata_match_version": 2,
-      "metadata_confidence": "medium",
-      "metadata_evidence": [
-        "imdb_strict_title"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "The Body",
-      "weeks_in_top_10": 5,
-      "season": "The Body: Season 1",
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/358375838/s332/the-body.jpg",
-        "https://m.media-amazon.com/images/M/MV5BZWYwZTZiZGEtNjBlOS00MGEzLWI3MmUtMTRhMWM4NzAwYTQ1XkEyXkFqcGc@._V1_.jpg",
-        "https://images.justwatch.com/poster/356944726/s332/the-body.jpg",
-        "https://m.media-amazon.com/images/M/MV5BY2QzYzRkYzctNDI3Zi00MWFmLWJhOTYtMDA4MzQ3YzZmNjg3XkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt8014982",
-      "tmdb_id": "291507",
+      "imdb_id": "tt5266278",
+      "tmdb_id": "65536",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
@@ -395,40 +397,33 @@
     },
     {
       "rank": 9,
-      "title": "Gabby’s Dollhouse: Makers and Bakers Holiday",
-      "weeks_in_top_10": 1,
-      "season": "Gabby’s Dollhouse: Makers and Bakers Holiday: Season 1",
+      "title": "Welcome to El Bulli",
+      "weeks_in_top_10": 5,
+      "season": "Welcome to El Bulli: Limited Series",
       "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/355269109/s332/gabbys-dollhouse-makers-and-bakers.jpg",
-        "https://m.media-amazon.com/images/M/MV5BODNhMDBmZTItOTIxMy00MGIzLTliNzUtODUxZGRhOTlhYzdiXkEyXkFqcGc@._V1_.jpg"
-      ],
+      "year": "",
+      "poster_candidates": [],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt43610460",
-      "tmdb_id": "336605",
+      "imdb_id": "",
+      "tmdb_id": "",
       "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
+      "metadata_confidence": "none",
+      "metadata_evidence": []
     },
     {
       "rank": 10,
-      "title": "The Riot",
-      "weeks_in_top_10": 1,
-      "season": "The Riot: Season 1",
+      "title": "The December Breeze",
+      "weeks_in_top_10": 2,
+      "season": "The December Breeze: Season 1",
       "cn_title": "",
       "year": "2026",
       "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BZjBlYjg3NjktMzk0Mi00NjQyLTkyMjgtZDJmN2E0MjcyYWQ4XkEyXkFqcGc@._V1_.jpg"
+        "https://m.media-amazon.com/images/M/MV5BOGZkMWY2NzktNDdlNS00MWRlLWJmYmItZDdmZTNiZTE5Mzc3XkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt38681839",
+      "imdb_id": "tt39444596",
       "tmdb_id": "",
       "metadata_match_version": 2,
       "metadata_confidence": "medium",
@@ -438,5 +433,5 @@
     }
   ],
   "metadata_version": 2,
-  "metadata_enriched_at": "2026-12-22T01:23:30.675152+00:00"
+  "metadata_enriched_at": "2026-12-22T21:44:06.128539+00:00"
 }
