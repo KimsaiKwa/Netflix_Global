@@ -86,8 +86,9 @@
       "cn_title": "",
       "year": "2021",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/327084380/s332/la-pat-patrouille-le-film.jpg",
-        "https://m.media-amazon.com/images/M/MV5BYTJmM2Q1YTMtZjQ1Yi00NGYzLTlhZWEtOTc1NGJkMjYzMTQ4XkEyXkFqcGc@._V1_.jpg"
+        "https://images.justwatch.com/poster/327084380/s332/PAW-Patrol-The-Movie.jpg",
+        "https://m.media-amazon.com/images/M/MV5BYTJmM2Q1YTMtZjQ1Yi00NGYzLTlhZWEtOTc1NGJkMjYzMTQ4XkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/327084380/s332/la-pat-patrouille-le-film.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
@@ -191,8 +192,9 @@
       "cn_title": "",
       "year": "2015",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/336055489/s332/Krampus.jpg",
-        "https://m.media-amazon.com/images/M/MV5BMjk0MjMzMTI3NV5BMl5BanBnXkFtZTgwODEyODkxNzE@._V1_.jpg"
+        "https://images.justwatch.com/poster/336055489/s332/krampus-tahni-k-certu.jpg",
+        "https://m.media-amazon.com/images/M/MV5BMjk0MjMzMTI3NV5BMl5BanBnXkFtZTgwODEyODkxNzE@._V1_.jpg",
+        "https://images.justwatch.com/poster/336055489/s332/Krampus.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
@@ -431,5 +433,5 @@
     }
   ],
   "metadata_version": 2,
-  "metadata_enriched_at": "2026-12-22T21:44:06.128539+00:00"
+  "metadata_enriched_at": "2026-12-23T23:44:56.366409+00:00"
 }

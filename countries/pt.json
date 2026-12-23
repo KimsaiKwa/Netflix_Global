@@ -184,8 +184,9 @@
       "cn_title": "",
       "year": "2021",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/327084380/s332/la-pat-patrouille-le-film.jpg",
-        "https://m.media-amazon.com/images/M/MV5BYTJmM2Q1YTMtZjQ1Yi00NGYzLTlhZWEtOTc1NGJkMjYzMTQ4XkEyXkFqcGc@._V1_.jpg"
+        "https://images.justwatch.com/poster/327084380/s332/PAW-Patrol-The-Movie.jpg",
+        "https://m.media-amazon.com/images/M/MV5BYTJmM2Q1YTMtZjQ1Yi00NGYzLTlhZWEtOTc1NGJkMjYzMTQ4XkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/327084380/s332/la-pat-patrouille-le-film.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
@@ -203,19 +204,21 @@
       "rank": 10,
       "title": "Permafrost",
       "weeks_in_top_10": 1,
-      "cn_title": "",
+      "cn_title": "冻土追击",
       "year": "2026",
       "poster_candidates": [
+        "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2938206384.jpg",
         "https://images.justwatch.com/poster/359180174/s332/permafrost-2026.jpg",
         "https://m.media-amazon.com/images/M/MV5BNTY5YzM1ZWQtMGMxYS00YWY5LTliYjctYjc5MTQ0NjRmMjhkXkEyXkFqcGc@._V1_.jpg"
       ],
-      "douban_id": "",
-      "douban_url": "",
+      "douban_id": "38228422",
+      "douban_url": "https://movie.douban.com/subject/38228422/?suggest=Permafrost",
       "imdb_id": "tt39396318",
       "tmdb_id": "1625106",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
+        "douban_strict_title",
         "justwatch_strict_title",
         "imdb_strict_title",
         "year_consensus"
@@ -449,5 +452,5 @@
     }
   ],
   "metadata_version": 2,
-  "metadata_enriched_at": "2026-12-22T21:44:06.128539+00:00"
+  "metadata_enriched_at": "2026-12-23T23:44:56.366409+00:00"
 }

@@ -185,8 +185,9 @@
       "cn_title": "",
       "year": "2006",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/330368496/s332/Liebe-braucht-keine-Ferien.jpg",
+        "https://images.justwatch.com/poster/330368496/s332/the-holiday.jpg",
         "https://m.media-amazon.com/images/M/MV5BZmEwNDg0M2QtMDdiNy00YTliLTk4ZjctOThjZjczODVmMTdkXkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/330368496/s332/Liebe-braucht-keine-Ferien.jpg",
         "https://images.justwatch.com/poster/330368496/s332/prazdniny.jpg"
       ],
       "douban_id": "",
@@ -378,9 +379,9 @@
       "cn_title": "",
       "year": "2019",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/338323194/s332/Selling-Sunset.jpg",
+        "https://images.justwatch.com/poster/338323194/s332/selling-sunset.jpg",
         "https://m.media-amazon.com/images/M/MV5BYzFmMTEyYmQtYmEwZC00ZjQ0LWFmNDYtM2ZmZTgyMmYzMWIzXkEyXkFqcGc@._V1_.jpg",
-        "https://images.justwatch.com/poster/338323194/s332/selling-sunset.jpg"
+        "https://images.justwatch.com/poster/338323194/s332/Selling-Sunset.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
@@ -466,5 +467,5 @@
     }
   ],
   "metadata_version": 2,
-  "metadata_enriched_at": "2026-12-22T21:44:06.128539+00:00"
+  "metadata_enriched_at": "2026-12-23T23:44:56.366409+00:00"
 }

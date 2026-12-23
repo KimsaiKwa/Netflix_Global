@@ -161,8 +161,9 @@
       "cn_title": "",
       "year": "2006",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/330368496/s332/Liebe-braucht-keine-Ferien.jpg",
+        "https://images.justwatch.com/poster/330368496/s332/the-holiday.jpg",
         "https://m.media-amazon.com/images/M/MV5BZmEwNDg0M2QtMDdiNy00YTliLTk4ZjctOThjZjczODVmMTdkXkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/330368496/s332/Liebe-braucht-keine-Ferien.jpg",
         "https://images.justwatch.com/poster/330368496/s332/prazdniny.jpg"
       ],
       "douban_id": "",
@@ -181,19 +182,21 @@
       "rank": 9,
       "title": "Dog Man",
       "weeks_in_top_10": 2,
-      "cn_title": "",
+      "cn_title": "神探狗狗",
       "year": "2025",
       "poster_candidates": [
+        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2918259532.jpg",
         "https://images.justwatch.com/poster/343784202/s332/untitled-dreamworks-animation-film-2024.jpg",
         "https://m.media-amazon.com/images/M/MV5BNDVlZGQyM2MtNjA2OS00MjdkLThiNDQtZTYzMTA1MGU3M2M0XkEyXkFqcGc@._V1_.jpg"
       ],
-      "douban_id": "",
-      "douban_url": "",
+      "douban_id": "36754453",
+      "douban_url": "https://movie.douban.com/subject/36754453/?suggest=%E7%A5%9E%E6%8E%A2%E7%8B%97%E7%8B%97",
       "imdb_id": "tt10954718",
       "tmdb_id": "774370",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
+        "douban_strict_title",
         "justwatch_strict_title",
         "imdb_strict_title",
         "year_consensus"
@@ -354,9 +357,9 @@
       "cn_title": "",
       "year": "2019",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/338323194/s332/Selling-Sunset.jpg",
+        "https://images.justwatch.com/poster/338323194/s332/selling-sunset.jpg",
         "https://m.media-amazon.com/images/M/MV5BYzFmMTEyYmQtYmEwZC00ZjQ0LWFmNDYtM2ZmZTgyMmYzMWIzXkEyXkFqcGc@._V1_.jpg",
-        "https://images.justwatch.com/poster/338323194/s332/selling-sunset.jpg"
+        "https://images.justwatch.com/poster/338323194/s332/Selling-Sunset.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
@@ -465,5 +468,5 @@
     }
   ],
   "metadata_version": 2,
-  "metadata_enriched_at": "2026-12-22T21:44:06.128539+00:00"
+  "metadata_enriched_at": "2026-12-23T23:44:56.366409+00:00"
 }

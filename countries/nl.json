@@ -157,19 +157,23 @@
       "rank": 8,
       "title": "How to Train Your Dragon",
       "weeks_in_top_10": 1,
-      "cn_title": "",
-      "year": "2010",
+      "cn_title": "新·驯龙高手",
+      "year": "2025",
       "poster_candidates": [
+        "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2922512455.jpg",
+        "https://images.justwatch.com/poster/333833500/s332/how-to-train-your-dragon-2025-0.jpg",
+        "https://m.media-amazon.com/images/M/MV5BODA5Y2M0NjctNWQzMy00ODRhLWE0MzUtYmE1YTAzZjYyYmQyXkEyXkFqcGc@._V1_.jpg",
         "https://images.justwatch.com/poster/310054102/s332/how-to-train-your-dragon.jpg",
         "https://m.media-amazon.com/images/M/MV5BMjA5NDQyMjc2NF5BMl5BanBnXkFtZTcwMjg5ODcyMw@@._V1_.jpg"
       ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt0892769",
-      "tmdb_id": "10191",
+      "douban_id": "36247731",
+      "douban_url": "https://movie.douban.com/subject/36247731/?suggest=How+to+Train+Your+Dragon",
+      "imdb_id": "tt26743210",
+      "tmdb_id": "1087192",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
+        "douban_strict_title",
         "justwatch_strict_title",
         "imdb_strict_title",
         "year_consensus"
@@ -461,5 +465,5 @@
     }
   ],
   "metadata_version": 2,
-  "metadata_enriched_at": "2026-12-22T21:44:06.128539+00:00"
+  "metadata_enriched_at": "2026-12-23T23:44:56.366409+00:00"
 }
