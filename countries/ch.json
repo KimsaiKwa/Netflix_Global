@@ -163,8 +163,9 @@
       "year": "2026",
       "poster_candidates": [
         "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937626548.jpg",
-        "https://images.justwatch.com/poster/357367247/s332/seutayi-bodigadeu.jpg",
-        "https://m.media-amazon.com/images/M/MV5BODcwOTdjZTItZDA5Zi00YzgwLTkwMmQtNTk2Zjc2ZDc1ZjlkXkEyXkFqcGc@._V1_.jpg"
+        "https://images.justwatch.com/poster/357367247/s332/guarding-stars.jpg",
+        "https://m.media-amazon.com/images/M/MV5BODcwOTdjZTItZDA5Zi00YzgwLTkwMmQtNTk2Zjc2ZDc1ZjlkXkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/357367247/s332/seutayi-bodigadeu.jpg"
       ],
       "douban_id": "37862971",
       "douban_url": "https://movie.douban.com/subject/37862971/?suggest=Guarding+Stars",
@@ -450,5 +451,5 @@
     }
   ],
   "metadata_version": 2,
-  "metadata_enriched_at": "2026-12-24T23:28:33.222612+00:00"
+  "metadata_enriched_at": "2026-12-25T23:26:37.329150+00:00"
 }
