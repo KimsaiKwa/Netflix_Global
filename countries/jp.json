@@ -1,12 +1,12 @@
 {
-  "week": "2026-12-20",
+  "week": "2026-12-27",
   "country_iso2": "JP",
   "country_name": "Japan",
   "films": [
     {
       "rank": 1,
       "title": "AnyMart",
-      "weeks_in_top_10": 1,
+      "weeks_in_top_10": 2,
       "cn_title": "",
       "year": "2026",
       "poster_candidates": [
@@ -24,16 +24,16 @@
     },
     {
       "rank": 2,
-      "title": "My Crazy Feminist Girlfriend",
-      "weeks_in_top_10": 3,
+      "title": "Mission: Cross 2",
+      "weeks_in_top_10": 1,
       "cn_title": "",
       "year": "2026",
       "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BMmQxYWI3YzAtODg0MS00YjlhLWE3NWEtMGVjNWViYmQwZDc2XkEyXkFqcGc@._V1_.jpg"
+        "https://m.media-amazon.com/images/M/MV5BNmMyYzk5ZGUtODg2NC00NWM0LTljY2MtN2IzMDRhMDA2YmU0XkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt39107065",
+      "imdb_id": "tt38958590",
       "tmdb_id": "",
       "metadata_match_version": 2,
       "metadata_confidence": "medium",
@@ -43,19 +43,19 @@
     },
     {
       "rank": 3,
-      "title": "Bad Day",
-      "weeks_in_top_10": 2,
-      "cn_title": "超级倒霉日",
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "weeks_in_top_10": 1,
+      "cn_title": "克里夫·布斯的惊险再冒险",
       "year": "2026",
       "poster_candidates": [
-        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937263770.jpg",
-        "https://images.justwatch.com/poster/359185004/s332/bad-day.jpg",
-        "https://m.media-amazon.com/images/M/MV5BOGJhZjdjYzUtNTk0NS00MDlhLTk5M2QtNjBmODYxMDQ4YWQxXkEyXkFqcGc@._V1_.jpg"
+        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937172632.jpg",
+        "https://images.justwatch.com/poster/359165694/s332/keulripeu-buseuyi-deo-bbeonbbeonhan-moheom.jpg",
+        "https://m.media-amazon.com/images/M/MV5BMDgzOWExNGMtOWVhNy00ZGVlLTg1MDQtODA4NWFjOTM5MzE1XkEyXkFqcGc@._V1_.jpg"
       ],
-      "douban_id": "37437634",
-      "douban_url": "https://movie.douban.com/subject/37437634/?suggest=Bad+Day",
-      "imdb_id": "tt37593192",
-      "tmdb_id": "1515392",
+      "douban_id": "37296243",
+      "douban_url": "https://movie.douban.com/subject/37296243/?suggest=THE+FURTHER+MIS-ADVENTURES+OF+CLIFF+BOOTH",
+      "imdb_id": "tt36408401",
+      "tmdb_id": "1457866",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
@@ -67,57 +67,38 @@
     },
     {
       "rank": 4,
-      "title": "Frontline - Yokohama Bay",
+      "title": "Rental Family",
       "weeks_in_top_10": 1,
       "cn_title": "",
       "year": "2025",
       "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BMmY4NDkzOTktYjUyNy00YTQzLWIxZWEtMTQxMjcwZmMyNWEwXkEyXkFqcGc@._V1_.jpg"
+        "https://images.justwatch.com/poster/340491819/s332/rentaruhuamiri.jpg",
+        "https://m.media-amazon.com/images/M/MV5BMzFiNTViOTQtOTUxNi00ODczLWI0MTgtNDE1ZWU5YmIzMjY2XkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt35302488",
-      "tmdb_id": "",
+      "imdb_id": "tt14142060",
+      "tmdb_id": "1208348",
       "metadata_match_version": 2,
-      "metadata_confidence": "medium",
+      "metadata_confidence": "high",
       "metadata_evidence": [
-        "imdb_strict_title"
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
       ]
     },
     {
       "rank": 5,
-      "title": "Flight Risk",
-      "weeks_in_top_10": 2,
+      "title": "The Supernatural Sweet Shop: The Movie",
+      "weeks_in_top_10": 1,
       "cn_title": "",
-      "year": "2025",
+      "year": "2024",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/326165081/s332/flight-risk-2024.jpg",
-        "https://m.media-amazon.com/images/M/MV5BOGZlZjAyYTItMDdjYy00OGZlLWI3NDAtYzM5ZjAwNjg0NWUxXkEyXkFqcGc@._V1_.jpg"
+        "https://m.media-amazon.com/images/M/MV5BMGE3Y2JmYjUtMDQwNS00ZTE0LTg0ZTctNGU1YzZmNWQyODMxXkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt10078772",
-      "tmdb_id": "1126166",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "Himeanole",
-      "weeks_in_top_10": 2,
-      "cn_title": "",
-      "year": "2016",
-      "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BYTNkMWNiMTItNzIzOS00MzkwLWI3ZDAtYzBkNTk4OGRlNDM4XkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt4949100",
+      "imdb_id": "tt33256912",
       "tmdb_id": "",
       "metadata_match_version": 2,
       "metadata_confidence": "medium",
@@ -126,8 +107,8 @@
       ]
     },
     {
-      "rank": 7,
-      "title": "The Back of Shadow",
+      "rank": 6,
+      "title": "EVANGELION:3.0+1.01 Thrice Upon a Time",
       "weeks_in_top_10": 2,
       "cn_title": "",
       "year": "",
@@ -141,9 +122,56 @@
       "metadata_evidence": []
     },
     {
+      "rank": 7,
+      "title": "Greenland",
+      "weeks_in_top_10": 4,
+      "cn_title": "",
+      "year": "2020",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/293471095/s332/greenland.jpg",
+        "https://m.media-amazon.com/images/M/MV5BZWZjZGMwNmUtYmRiMS00ODEwLTgyYjQtOGUzMDNhOGU3OGQ0XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt7737786",
+      "tmdb_id": "524047",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
       "rank": 8,
-      "title": "EVANGELION:1.11 You Are (Not) Alone.",
+      "title": "Give Me Some Sugah",
       "weeks_in_top_10": 1,
+      "cn_title": "人生来点甜",
+      "year": "2026",
+      "poster_candidates": [
+        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937797609.jpg",
+        "https://images.justwatch.com/poster/357739483/s332/gibeu-mi-seom-syuga.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNDk2Y2YwYjAtMTg4MS00NzZjLTlhNTctYTYzYmE3NTE2NzM1XkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/357739483/s332/give-me-some-sugah.jpg"
+      ],
+      "douban_id": "37816724",
+      "douban_url": "https://movie.douban.com/subject/37816724/?suggest=Give+Me+Some+Sugah",
+      "imdb_id": "tt38884617",
+      "tmdb_id": "1559982",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "douban_strict_title",
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "EVANGELION:1.11 You Are (Not) Alone.",
+      "weeks_in_top_10": 2,
       "cn_title": "",
       "year": "",
       "poster_candidates": [],
@@ -156,30 +184,8 @@
       "metadata_evidence": []
     },
     {
-      "rank": 9,
-      "title": "Kandahar",
-      "weeks_in_top_10": 1,
-      "cn_title": "",
-      "year": "2023",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/308633759/s332/kandahar.jpg",
-        "https://m.media-amazon.com/images/M/MV5BOTQ5NTlkZTctODdmMi00Nzc1LWI0NTMtYmY0MDhjZTBkYjI2XkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt5761544",
-      "tmdb_id": "717930",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
       "rank": 10,
-      "title": "EVANGELION:3.0+1.01 Thrice Upon a Time",
+      "title": "EVANGELION:2.22 You Can (Not) Advance.",
       "weeks_in_top_10": 1,
       "cn_title": "",
       "year": "",
@@ -196,8 +202,28 @@
   "tv": [
     {
       "rank": 1,
+      "title": "Quiztopia",
+      "weeks_in_top_10": 2,
+      "season": "Quiztopia: Season 1",
+      "cn_title": "",
+      "year": "2026",
+      "poster_candidates": [
+        "https://m.media-amazon.com/images/M/MV5BZTQ3OTY0OTktNDljZi00YzkyLThiZDItMzUxMzhkNTBhNzQyXkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt35609216",
+      "tmdb_id": "",
+      "metadata_match_version": 2,
+      "metadata_confidence": "medium",
+      "metadata_evidence": [
+        "imdb_strict_title"
+      ]
+    },
+    {
+      "rank": 2,
       "title": "HONEY TRAP",
-      "weeks_in_top_10": 3,
+      "weeks_in_top_10": 4,
       "season": "HONEY TRAP: Season 1",
       "cn_title": "",
       "year": "2026",
@@ -218,18 +244,18 @@
       ]
     },
     {
-      "rank": 2,
-      "title": "Quiztopia",
-      "weeks_in_top_10": 1,
-      "season": "Quiztopia: Season 1",
+      "rank": 3,
+      "title": "Extraordinary Attorney Minami",
+      "weeks_in_top_10": 10,
+      "season": "Extraordinary Attorney Minami: Season 1",
       "cn_title": "",
       "year": "2026",
       "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BZTQ3OTY0OTktNDljZi00YzkyLThiZDItMzUxMzhkNTBhNzQyXkEyXkFqcGc@._V1_.jpg"
+        "https://m.media-amazon.com/images/M/MV5BOGIxOWU2ZWYtNTc3ZC00MzEzLTgxYjMtZjE2ZWQ0OGRlNWFmXkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt35609216",
+      "imdb_id": "tt44840674",
       "tmdb_id": "",
       "metadata_match_version": 2,
       "metadata_confidence": "medium",
@@ -238,9 +264,46 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "title": "The Locked Room Murders",
+      "weeks_in_top_10": 1,
+      "season": "The Locked Room Murders: Season 1",
+      "cn_title": "",
+      "year": "",
+      "poster_candidates": [],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "",
+      "tmdb_id": "",
+      "metadata_match_version": 2,
+      "metadata_confidence": "none",
+      "metadata_evidence": []
+    },
+    {
+      "rank": 5,
+      "title": "The Apothecary Diaries",
+      "weeks_in_top_10": 12,
+      "season": "The Apothecary Diaries: Season 3",
+      "cn_title": "",
+      "year": "2023",
+      "poster_candidates": [
+        "https://m.media-amazon.com/images/M/MV5BNjAxMmFjZjgtYjM1ZS00NzdmLTliZDktZmIyMzU5YTBlNDBmXkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt26743760",
+      "tmdb_id": "333686",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title"
+      ]
+    },
+    {
+      "rank": 6,
       "title": "LOST10",
-      "weeks_in_top_10": 10,
+      "weeks_in_top_10": 11,
       "season": "LOST10: Season 1",
       "cn_title": "",
       "year": "2026",
@@ -262,86 +325,9 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "Extraordinary Attorney Minami",
-      "weeks_in_top_10": 9,
-      "season": "Extraordinary Attorney Minami: Season 1",
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BOGIxOWU2ZWYtNTc3ZC00MzEzLTgxYjMtZjE2ZWQ0OGRlNWFmXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt44840674",
-      "tmdb_id": "",
-      "metadata_match_version": 2,
-      "metadata_confidence": "medium",
-      "metadata_evidence": [
-        "imdb_strict_title"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "The Apothecary Diaries",
-      "weeks_in_top_10": 11,
-      "season": "The Apothecary Diaries: Season 3",
-      "cn_title": "",
-      "year": "2023",
-      "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BNjAxMmFjZjgtYjM1ZS00NzdmLTliZDktZmIyMzU5YTBlNDBmXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt26743760",
-      "tmdb_id": "333686",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "PoliticaLupin",
-      "weeks_in_top_10": 10,
-      "season": "PoliticaLupin: Season 1",
-      "cn_title": "",
-      "year": "",
-      "poster_candidates": [],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "",
-      "tmdb_id": "",
-      "metadata_match_version": 2,
-      "metadata_confidence": "none",
-      "metadata_evidence": []
-    },
-    {
       "rank": 7,
-      "title": "Fool Night",
-      "weeks_in_top_10": 4,
-      "season": "Fool Night: Season 1",
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BMmNiMDQ0NzItNmFjYy00MGFiLTlmNDEtODI3NWUxMjE2YzlmXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt43613803",
-      "tmdb_id": "",
-      "metadata_match_version": 2,
-      "metadata_confidence": "medium",
-      "metadata_evidence": [
-        "imdb_strict_title"
-      ]
-    },
-    {
-      "rank": 8,
       "title": "Vivant",
-      "weeks_in_top_10": 23,
+      "weeks_in_top_10": 24,
       "season": "Vivant: (2023)",
       "cn_title": "",
       "year": "2023",
@@ -362,29 +348,48 @@
       ]
     },
     {
-      "rank": 9,
-      "title": "Lucky Seven",
-      "weeks_in_top_10": 1,
-      "season": "Lucky Seven: Season 1",
+      "rank": 8,
+      "title": "PoliticaLupin",
+      "weeks_in_top_10": 11,
+      "season": "PoliticaLupin: Season 1",
       "cn_title": "",
-      "year": "2012",
+      "year": "",
+      "poster_candidates": [],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "",
+      "tmdb_id": "",
+      "metadata_match_version": 2,
+      "metadata_confidence": "none",
+      "metadata_evidence": []
+    },
+    {
+      "rank": 9,
+      "title": "Emily in Paris",
+      "weeks_in_top_10": 1,
+      "season": "Emily in Paris: Season 6",
+      "cn_title": "",
+      "year": "2020",
       "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BNTUwMWU0MTgtMWVhNi00ZDQ1LTlmY2UtMmQwYmY3OTVhOTZkXkEyXkFqcGc@._V1_.jpg"
+        "https://images.justwatch.com/poster/340313779/s332/emily-in-paris.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNWIwMWZjN2YtZDZkOC00ZWMwLTlmMDMtZWE0MTg4OTQzMGI3XkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt2108808",
-      "tmdb_id": "",
+      "imdb_id": "tt8962124",
+      "tmdb_id": "82596",
       "metadata_match_version": 2,
-      "metadata_confidence": "medium",
+      "metadata_confidence": "high",
       "metadata_evidence": [
-        "imdb_strict_title"
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
       ]
     },
     {
       "rank": 10,
       "title": "Scream",
-      "weeks_in_top_10": 1,
+      "weeks_in_top_10": 2,
       "season": "Scream: Season 1",
       "cn_title": "",
       "year": "1997",
@@ -405,5 +410,5 @@
     }
   ],
   "metadata_version": 2,
-  "metadata_enriched_at": "2026-12-29T02:24:10.398525+00:00"
+  "metadata_enriched_at": "2026-12-29T22:19:51.584784+00:00"
 }

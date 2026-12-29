@@ -1,12 +1,36 @@
 {
-  "week": "2026-12-20",
+  "week": "2026-12-27",
   "country_iso2": "IT",
   "country_name": "Italy",
   "films": [
     {
       "rank": 1,
-      "title": "The Champs",
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
       "weeks_in_top_10": 1,
+      "cn_title": "克里夫·布斯的惊险再冒险",
+      "year": "2026",
+      "poster_candidates": [
+        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937172632.jpg",
+        "https://images.justwatch.com/poster/359165694/s332/keulripeu-buseuyi-deo-bbeonbbeonhan-moheom.jpg",
+        "https://m.media-amazon.com/images/M/MV5BMDgzOWExNGMtOWVhNy00ZGVlLTg1MDQtODA4NWFjOTM5MzE1XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "37296243",
+      "douban_url": "https://movie.douban.com/subject/37296243/?suggest=THE+FURTHER+MIS-ADVENTURES+OF+CLIFF+BOOTH",
+      "imdb_id": "tt36408401",
+      "tmdb_id": "1457866",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "douban_strict_title",
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "The Champs",
+      "weeks_in_top_10": 2,
       "cn_title": "",
       "year": "2026",
       "poster_candidates": [
@@ -23,9 +47,9 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "Proxies",
-      "weeks_in_top_10": 2,
+      "weeks_in_top_10": 3,
       "cn_title": "",
       "year": "1921",
       "poster_candidates": [
@@ -45,20 +69,21 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "Bad Day",
+      "rank": 4,
+      "title": "Give Me Some Sugah",
       "weeks_in_top_10": 2,
-      "cn_title": "超级倒霉日",
+      "cn_title": "人生来点甜",
       "year": "2026",
       "poster_candidates": [
-        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937263770.jpg",
-        "https://images.justwatch.com/poster/359185004/s332/bad-day.jpg",
-        "https://m.media-amazon.com/images/M/MV5BOGJhZjdjYzUtNTk0NS00MDlhLTk5M2QtNjBmODYxMDQ4YWQxXkEyXkFqcGc@._V1_.jpg"
+        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937797609.jpg",
+        "https://images.justwatch.com/poster/357739483/s332/gibeu-mi-seom-syuga.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNDk2Y2YwYjAtMTg4MS00NzZjLTlhNTctYTYzYmE3NTE2NzM1XkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/357739483/s332/give-me-some-sugah.jpg"
       ],
-      "douban_id": "37437634",
-      "douban_url": "https://movie.douban.com/subject/37437634/?suggest=Bad+Day",
-      "imdb_id": "tt37593192",
-      "tmdb_id": "1515392",
+      "douban_id": "37816724",
+      "douban_url": "https://movie.douban.com/subject/37816724/?suggest=Give+Me+Some+Sugah",
+      "imdb_id": "tt38884617",
+      "tmdb_id": "1559982",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
@@ -69,31 +94,9 @@
       ]
     },
     {
-      "rank": 4,
-      "title": "Give Me Some Sugah",
-      "weeks_in_top_10": 1,
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/357739483/s332/give-me-some-sugah.jpg",
-        "https://m.media-amazon.com/images/M/MV5BNDk2Y2YwYjAtMTg4MS00NzZjLTlhNTctYTYzYmE3NTE2NzM1XkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt38884617",
-      "tmdb_id": "1559982",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
       "rank": 5,
       "title": "Mission: Impossible - The Final Reckoning",
-      "weeks_in_top_10": 1,
+      "weeks_in_top_10": 2,
       "cn_title": "",
       "year": "2025",
       "poster_candidates": [
@@ -115,58 +118,8 @@
     },
     {
       "rank": 6,
-      "title": "How to Train Your Dragon",
-      "weeks_in_top_10": 1,
-      "cn_title": "新·驯龙高手",
-      "year": "2025",
-      "poster_candidates": [
-        "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2922512455.jpg",
-        "https://images.justwatch.com/poster/333833500/s332/how-to-train-your-dragon-2025-0.jpg",
-        "https://m.media-amazon.com/images/M/MV5BODA5Y2M0NjctNWQzMy00ODRhLWE0MzUtYmE1YTAzZjYyYmQyXkEyXkFqcGc@._V1_.jpg",
-        "https://images.justwatch.com/poster/310054102/s332/how-to-train-your-dragon.jpg",
-        "https://m.media-amazon.com/images/M/MV5BMjA5NDQyMjc2NF5BMl5BanBnXkFtZTcwMjg5ODcyMw@@._V1_.jpg"
-      ],
-      "douban_id": "36247731",
-      "douban_url": "https://movie.douban.com/subject/36247731/?suggest=How+to+Train+Your+Dragon",
-      "imdb_id": "tt26743210",
-      "tmdb_id": "1087192",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "douban_strict_title",
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Permafrost",
-      "weeks_in_top_10": 1,
-      "cn_title": "冻土追击",
-      "year": "2026",
-      "poster_candidates": [
-        "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2938206384.jpg",
-        "https://images.justwatch.com/poster/359180174/s332/permafrost-2026.jpg",
-        "https://m.media-amazon.com/images/M/MV5BNTY5YzM1ZWQtMGMxYS00YWY5LTliYjctYjc5MTQ0NjRmMjhkXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "38228422",
-      "douban_url": "https://movie.douban.com/subject/38228422/?suggest=Permafrost",
-      "imdb_id": "tt39396318",
-      "tmdb_id": "1625106",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "douban_strict_title",
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 8,
       "title": "Dr. Seuss' The Grinch",
-      "weeks_in_top_10": 20,
+      "weeks_in_top_10": 21,
       "cn_title": "",
       "year": "",
       "poster_candidates": [],
@@ -179,20 +132,67 @@
       "metadata_evidence": []
     },
     {
-      "rank": 9,
-      "title": "Krampus",
+      "rank": 7,
+      "title": "Ray Gunn",
       "weeks_in_top_10": 1,
-      "cn_title": "",
-      "year": "2015",
+      "cn_title": "雷·古恩：黑暗星城",
+      "year": "2026",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/336055489/s332/krampus-tahni-k-certu.jpg",
-        "https://m.media-amazon.com/images/M/MV5BMjk0MjMzMTI3NV5BMl5BanBnXkFtZTgwODEyODkxNzE@._V1_.jpg",
-        "https://images.justwatch.com/poster/336055489/s332/Krampus.jpg"
+        "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2938412184.jpg",
+        "https://images.justwatch.com/poster/355561971/s332/ray-gunn.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNzBiOThmMTMtNTM4Zi00MDE2LWEyNmQtZTU0M2Q0NTM1NTU4XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "35807331",
+      "douban_url": "https://movie.douban.com/subject/35807331/?suggest=Ray+Gunn",
+      "imdb_id": "tt18270542",
+      "tmdb_id": "940009",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "douban_strict_title",
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Bad Day",
+      "weeks_in_top_10": 3,
+      "cn_title": "超级倒霉日",
+      "year": "2026",
+      "poster_candidates": [
+        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937263770.jpg",
+        "https://images.justwatch.com/poster/359185004/s332/bad-day.jpg",
+        "https://m.media-amazon.com/images/M/MV5BOGJhZjdjYzUtNTk0NS00MDlhLTk5M2QtNjBmODYxMDQ4YWQxXkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "37437634",
+      "douban_url": "https://movie.douban.com/subject/37437634/?suggest=Bad+Day",
+      "imdb_id": "tt37593192",
+      "tmdb_id": "1515392",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "douban_strict_title",
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Top Gun: Maverick",
+      "weeks_in_top_10": 6,
+      "cn_title": "",
+      "year": "2022",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/302215375/s332/top-gun-maverick.jpg",
+        "https://m.media-amazon.com/images/M/MV5BMDBkZDNjMWEtOTdmMi00NmExLTg5MmMtNTFlYTJlNWY5YTdmXkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt3850590",
-      "tmdb_id": "287903",
+      "imdb_id": "tt1745960",
+      "tmdb_id": "361743",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
@@ -203,24 +203,22 @@
     },
     {
       "rank": 10,
-      "title": "Guarding Stars",
+      "title": "Dune",
       "weeks_in_top_10": 5,
-      "cn_title": "守护星",
-      "year": "2026",
+      "cn_title": "",
+      "year": "2021",
       "poster_candidates": [
-        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937626548.jpg",
-        "https://images.justwatch.com/poster/357367247/s332/guarding-stars.jpg",
-        "https://m.media-amazon.com/images/M/MV5BODcwOTdjZTItZDA5Zi00YzgwLTkwMmQtNTk2Zjc2ZDc1ZjlkXkEyXkFqcGc@._V1_.jpg",
-        "https://images.justwatch.com/poster/357367247/s332/seutayi-bodigadeu.jpg"
+        "https://images.justwatch.com/poster/309978844/s332/Dune.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNWIyNmU5MGYtZDZmNi00ZjAwLWJlYjgtZTc0ZGIxMDE4ZGYwXkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/309978844/s332/dune-2021.jpg"
       ],
-      "douban_id": "37862971",
-      "douban_url": "https://movie.douban.com/subject/37862971/?suggest=Guarding+Stars",
-      "imdb_id": "tt6611324",
-      "tmdb_id": "1551025",
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt1160419",
+      "tmdb_id": "438631",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
-        "douban_strict_title",
         "justwatch_strict_title",
         "imdb_strict_title",
         "year_consensus"
@@ -230,8 +228,31 @@
   "tv": [
     {
       "rank": 1,
+      "title": "Emily in Paris",
+      "weeks_in_top_10": 1,
+      "season": "Emily in Paris: Season 6",
+      "cn_title": "",
+      "year": "2020",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/340313779/s332/emily-in-paris.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNWIwMWZjN2YtZDZkOC00ZWMwLTlmMDMtZWE0MTg4OTQzMGI3XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt8962124",
+      "tmdb_id": "82596",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 2,
       "title": "The Murder of JonBenét Ramsey",
-      "weeks_in_top_10": 2,
+      "weeks_in_top_10": 3,
       "season": "The Murder of JonBenét Ramsey: Limited Series",
       "cn_title": "",
       "year": "2026",
@@ -252,9 +273,9 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "Pride and Prejudice",
-      "weeks_in_top_10": 3,
+      "weeks_in_top_10": 4,
       "season": "Pride and Prejudice: Limited Series",
       "cn_title": "",
       "year": "1995",
@@ -275,29 +296,9 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "Grifters",
-      "weeks_in_top_10": 2,
-      "season": "Grifters: Season 1",
-      "cn_title": "",
-      "year": "2016",
-      "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BZGQ5NmUyMWQtODM3MC00YWE4LWExN2QtZGMyMWRmNTdlODJlXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt5615822",
-      "tmdb_id": "",
-      "metadata_match_version": 2,
-      "metadata_confidence": "medium",
-      "metadata_evidence": [
-        "imdb_strict_title"
-      ]
-    },
-    {
       "rank": 4,
       "title": "The Cage",
-      "weeks_in_top_10": 1,
+      "weeks_in_top_10": 2,
       "season": "The Cage: Season 2",
       "cn_title": "",
       "year": "2026",
@@ -319,56 +320,29 @@
     },
     {
       "rank": 5,
-      "title": "Trinity",
-      "weeks_in_top_10": 3,
-      "season": "Trinity: Season 1",
+      "title": "Hide and See!",
+      "weeks_in_top_10": 2,
+      "season": "Hide and See!: Limited Series",
       "cn_title": "",
-      "year": "2026",
+      "year": "2022",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/359247232/s332/trinity.jpg",
-        "https://m.media-amazon.com/images/M/MV5BNDkyMmQwMTMtNDRiNC00MDkzLTk5MWItYzZhNTM3ZjdhMWQ3XkEyXkFqcGc@._V1_.jpg",
-        "https://images.justwatch.com/poster/358413441/s332/trinity.jpg"
+        "https://m.media-amazon.com/images/M/MV5BZWUzNmZiMGItOWE3Yy00Njc2LTk1ODAtMmFmYjYxOWNkNTUzXkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt37433759",
-      "tmdb_id": "294607",
+      "imdb_id": "tt20222682",
+      "tmdb_id": "",
       "metadata_match_version": 2,
-      "metadata_confidence": "high",
+      "metadata_confidence": "medium",
       "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
+        "imdb_strict_title"
       ]
     },
     {
       "rank": 6,
-      "title": "The Good Boss",
-      "weeks_in_top_10": 3,
-      "season": "The Good Boss: Limited Series",
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BMGI4ZGM1MDktMGEyOS00ZjEwLTg3MDYtZTVhMjQ3MTYyZWYwXkEyXkFqcGc@._V1_.jpg",
-        "https://images.justwatch.com/poster/358363107/s332/il-capo-perfetto.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt38811120",
-      "tmdb_id": "341091",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "imdb_strict_title",
-        "justwatch_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Hide and See!",
+      "title": "Six Kings Slam",
       "weeks_in_top_10": 1,
-      "season": "Hide and See!: Limited Series",
+      "season": "Six Kings Slam: Season 2",
       "cn_title": "",
       "year": "",
       "poster_candidates": [],
@@ -381,33 +355,29 @@
       "metadata_evidence": []
     },
     {
-      "rank": 8,
-      "title": "ChiaroScuro",
-      "weeks_in_top_10": 6,
-      "season": "ChiaroScuro: Season 1",
+      "rank": 7,
+      "title": "Grifters",
+      "weeks_in_top_10": 3,
+      "season": "Grifters: Season 1",
       "cn_title": "",
-      "year": "2026",
+      "year": "2016",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/358452723/s332/chiaroscuro.jpg",
-        "https://m.media-amazon.com/images/M/MV5BYjYxMGNhMWUtNzc4ZC00OTBmLWFhZGEtNTA4NjY3M2NiOTQ0XkEyXkFqcGc@._V1_.jpg",
-        "https://images.justwatch.com/poster/355066770/s332/chiaroscuro.jpg"
+        "https://m.media-amazon.com/images/M/MV5BZGQ5NmUyMWQtODM3MC00YWE4LWExN2QtZGMyMWRmNTdlODJlXkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt37214564",
-      "tmdb_id": "336243",
+      "imdb_id": "tt5615822",
+      "tmdb_id": "",
       "metadata_match_version": 2,
-      "metadata_confidence": "high",
+      "metadata_confidence": "medium",
       "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
+        "imdb_strict_title"
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "title": "From",
-      "weeks_in_top_10": 4,
+      "weeks_in_top_10": 5,
       "season": "From: Season 1",
       "cn_title": "",
       "year": "2022",
@@ -429,9 +399,33 @@
       ]
     },
     {
+      "rank": 9,
+      "title": "ChiaroScuro",
+      "weeks_in_top_10": 7,
+      "season": "ChiaroScuro: Season 1",
+      "cn_title": "",
+      "year": "2026",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/358452723/s332/chiaroscuro.jpg",
+        "https://m.media-amazon.com/images/M/MV5BYjYxMGNhMWUtNzc4ZC00OTBmLWFhZGEtNTA4NjY3M2NiOTQ0XkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/355066770/s332/chiaroscuro.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt37214564",
+      "tmdb_id": "336243",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
       "rank": 10,
       "title": "From",
-      "weeks_in_top_10": 3,
+      "weeks_in_top_10": 4,
       "season": "From: Season 3",
       "cn_title": "",
       "year": "2022",
@@ -454,5 +448,5 @@
     }
   ],
   "metadata_version": 2,
-  "metadata_enriched_at": "2026-12-29T02:24:10.398525+00:00"
+  "metadata_enriched_at": "2026-12-29T22:19:51.584784+00:00"
 }

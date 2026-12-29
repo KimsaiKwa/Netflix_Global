@@ -1,6 +1,6 @@
 {
-  "week": "2026-12-20",
-  "generated_at": "2026-12-22T21:36:46.754939+00:00",
+  "week": "2026-12-27",
+  "generated_at": "2026-12-29T22:17:33.740229+00:00",
   "source": "Netflix Tudum Top 10",
   "source_url": "https://top10.netflix.com/data/all-weeks-global.tsv",
   "derived": true,
@@ -9,93 +9,93 @@
     "Films (English)": [
       {
         "source_rank": 1,
-        "title": "Bad Day",
+        "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
         "season": null,
-        "views": 24300000,
-        "hours_viewed": 41800000,
-        "runtime_hours": 1.7167,
-        "weeks_in_top_10": 2
+        "views": 20900000,
+        "hours_viewed": 50800000,
+        "runtime_hours": 2.4333,
+        "weeks_in_top_10": 1
       },
       {
         "source_rank": 2,
-        "title": "Give Me Some Sugah",
+        "title": "Dr. Seuss' The Grinch",
         "season": null,
-        "views": 21200000,
-        "hours_viewed": 35000000,
-        "runtime_hours": 1.65,
-        "weeks_in_top_10": 1
+        "views": 20700000,
+        "hours_viewed": 29700000,
+        "runtime_hours": 1.4333,
+        "weeks_in_top_10": 21
       },
       {
         "source_rank": 3,
-        "title": "Dr. Seuss' The Grinch",
+        "title": "Give Me Some Sugah",
         "season": null,
-        "views": 17500000,
-        "hours_viewed": 25100000,
-        "runtime_hours": 1.4333,
-        "weeks_in_top_10": 20
+        "views": 19900000,
+        "hours_viewed": 32900000,
+        "runtime_hours": 1.65,
+        "weeks_in_top_10": 2
       },
       {
         "source_rank": 4,
-        "title": "A Deadly Affair: The Pamela Smart Story",
+        "title": "Ray Gunn",
         "season": null,
-        "views": 8300000,
-        "hours_viewed": 11900000,
-        "runtime_hours": 1.4333,
-        "weeks_in_top_10": 1
+        "views": 11000000,
+        "hours_viewed": 22400000,
+        "runtime_hours": 2.0333,
+        "weeks_in_top_10": 2
       },
       {
         "source_rank": 5,
-        "title": "Ray Gunn",
+        "title": "Bad Day",
         "season": null,
-        "views": 4900000,
-        "hours_viewed": 10000000,
-        "runtime_hours": 2.0333,
-        "weeks_in_top_10": 1
-      },
-      {
-        "source_rank": 6,
-        "title": "Another Disaster Holiday",
-        "season": null,
-        "views": 4800000,
-        "hours_viewed": 7300000,
-        "runtime_hours": 1.5333,
-        "weeks_in_top_10": 1
-      },
-      {
-        "source_rank": 7,
-        "title": "In a Holidaze",
-        "season": null,
-        "views": 4700000,
-        "hours_viewed": 8400000,
-        "runtime_hours": 1.7833,
+        "views": 9600000,
+        "hours_viewed": 16500000,
+        "runtime_hours": 1.7167,
         "weeks_in_top_10": 3
       },
       {
-        "source_rank": 8,
-        "title": "Steps",
+        "source_rank": 6,
+        "title": "How the Grinch Stole Christmas",
         "season": null,
-        "views": 4100000,
-        "hours_viewed": 7400000,
-        "runtime_hours": 1.7833,
-        "weeks_in_top_10": 5
+        "views": 5000000,
+        "hours_viewed": 8600000,
+        "runtime_hours": 1.7333,
+        "weeks_in_top_10": 11
+      },
+      {
+        "source_rank": 7,
+        "title": "A Deadly Affair: The Pamela Smart Story",
+        "season": null,
+        "views": 4900000,
+        "hours_viewed": 7000000,
+        "runtime_hours": 1.4333,
+        "weeks_in_top_10": 2
+      },
+      {
+        "source_rank": 8,
+        "title": "Superman",
+        "season": null,
+        "views": 4900000,
+        "hours_viewed": 10500000,
+        "runtime_hours": 2.15,
+        "weeks_in_top_10": 1
       },
       {
         "source_rank": 9,
-        "title": "Gifted",
+        "title": "The Christmas Chronicles",
         "season": null,
-        "views": 3900000,
-        "hours_viewed": 6700000,
-        "runtime_hours": 1.7,
-        "weeks_in_top_10": 4
+        "views": 4800000,
+        "hours_viewed": 8400000,
+        "runtime_hours": 1.75,
+        "weeks_in_top_10": 10
       },
       {
         "source_rank": 10,
-        "title": "Guarding Stars",
+        "title": "One Last Shot",
         "season": null,
-        "views": 3800000,
+        "views": 4200000,
         "hours_viewed": 6900000,
-        "runtime_hours": 1.8333,
-        "weeks_in_top_10": 5
+        "runtime_hours": 1.6333,
+        "weeks_in_top_10": 1
       }
     ],
     "Films (Non-English)": [
@@ -103,183 +103,183 @@
         "source_rank": 1,
         "title": "Proxies",
         "season": null,
-        "views": 22100000,
-        "hours_viewed": 47500000,
+        "views": 12600000,
+        "hours_viewed": 27100000,
         "runtime_hours": 2.15,
-        "weeks_in_top_10": 2
+        "weeks_in_top_10": 3
       },
       {
         "source_rank": 2,
-        "title": "Permafrost",
+        "title": "Mission: Cross 2",
         "season": null,
-        "views": 4600000,
-        "hours_viewed": 8200000,
-        "runtime_hours": 1.7667,
-        "weeks_in_top_10": 2
+        "views": 6100000,
+        "hours_viewed": 11500000,
+        "runtime_hours": 1.9,
+        "weeks_in_top_10": 1
       },
       {
         "source_rank": 3,
-        "title": "Chor Nikal Ke Bhaga 2",
+        "title": "Aakasam Lo Oka Tara",
         "season": null,
         "views": 4300000,
-        "hours_viewed": 8100000,
-        "runtime_hours": 1.8833,
+        "hours_viewed": 11300000,
+        "runtime_hours": 2.6,
         "weeks_in_top_10": 1
       },
       {
         "source_rank": 4,
-        "title": "O.M Operation Mole",
+        "title": "March of the Jaguars",
         "season": null,
-        "views": 3300000,
-        "hours_viewed": 9800000,
-        "runtime_hours": 2.95,
+        "views": 4300000,
+        "hours_viewed": 5400000,
+        "runtime_hours": 1.25,
         "weeks_in_top_10": 1
       },
       {
         "source_rank": 5,
-        "title": "Prahaar - The Nikam Story",
+        "title": "Revenge",
         "season": null,
-        "views": 2900000,
-        "hours_viewed": 6800000,
-        "runtime_hours": 2.3333,
-        "weeks_in_top_10": 2
-      },
-      {
-        "source_rank": 6,
-        "title": "Kungfu (International Cut)",
-        "season": null,
-        "views": 2600000,
-        "hours_viewed": 4900000,
-        "runtime_hours": 1.9167,
+        "views": 4000000,
+        "hours_viewed": 6500000,
+        "runtime_hours": 1.6167,
         "weeks_in_top_10": 1
       },
       {
-        "source_rank": 7,
-        "title": "John Doe",
+        "source_rank": 6,
+        "title": "Udta Teer",
         "season": null,
-        "views": 2500000,
-        "hours_viewed": 6100000,
-        "runtime_hours": 2.4333,
+        "views": 3800000,
+        "hours_viewed": 8600000,
+        "runtime_hours": 2.25,
+        "weeks_in_top_10": 2
+      },
+      {
+        "source_rank": 7,
+        "title": "O.M Operation Mole",
+        "season": null,
+        "views": 3700000,
+        "hours_viewed": 11000000,
+        "runtime_hours": 2.95,
         "weeks_in_top_10": 2
       },
       {
         "source_rank": 8,
-        "title": "Crappy Birthday To You",
+        "title": "Chor Nikal Ke Bhaga 2",
         "season": null,
-        "views": 2100000,
-        "hours_viewed": 3100000,
-        "runtime_hours": 1.45,
-        "weeks_in_top_10": 1
+        "views": 3500000,
+        "hours_viewed": 6500000,
+        "runtime_hours": 1.8833,
+        "weeks_in_top_10": 2
       },
       {
         "source_rank": 9,
-        "title": "Udta Teer",
+        "title": "Hail Mary",
         "season": null,
-        "views": 2000000,
-        "hours_viewed": 4500000,
-        "runtime_hours": 2.25,
+        "views": 2600000,
+        "hours_viewed": 6500000,
+        "runtime_hours": 2.5,
         "weeks_in_top_10": 1
       },
       {
         "source_rank": 10,
-        "title": "The Champs",
+        "title": "Permafrost",
         "season": null,
-        "views": 2000000,
-        "hours_viewed": 3600000,
-        "runtime_hours": 1.8,
-        "weeks_in_top_10": 1
+        "views": 2100000,
+        "hours_viewed": 3700000,
+        "runtime_hours": 1.7667,
+        "weeks_in_top_10": 3
       }
     ],
     "TV (English)": [
       {
         "source_rank": 1,
-        "title": "The Murder of JonBenét Ramsey",
-        "season": "The Murder of JonBenét Ramsey: Limited Series",
-        "views": 12000000,
-        "hours_viewed": 66600000,
-        "runtime_hours": 5.5667,
-        "weeks_in_top_10": 2
+        "title": "Emily in Paris",
+        "season": "Emily in Paris: Season 6",
+        "views": 12700000,
+        "hours_viewed": 77500000,
+        "runtime_hours": 6.1,
+        "weeks_in_top_10": 1
       },
       {
         "source_rank": 2,
-        "title": "Trinity",
-        "season": "Trinity: Season 1",
-        "views": 3700000,
-        "hours_viewed": 16500000,
-        "runtime_hours": 4.4167,
-        "weeks_in_top_10": 3
+        "title": "Raising The Cannons",
+        "season": "Raising The Cannons: Season 1",
+        "views": 6600000,
+        "hours_viewed": 41000000,
+        "runtime_hours": 6.2167,
+        "weeks_in_top_10": 2
       },
       {
         "source_rank": 3,
-        "title": "From",
-        "season": "From: Season 1",
-        "views": 3700000,
-        "hours_viewed": 30900000,
-        "runtime_hours": 8.3333,
-        "weeks_in_top_10": 6
-      },
-      {
-        "source_rank": 4,
-        "title": "Pride and Prejudice",
-        "season": "Pride and Prejudice: Limited Series",
-        "views": 3400000,
-        "hours_viewed": 18000000,
-        "runtime_hours": 5.35,
+        "title": "The Murder of JonBenét Ramsey",
+        "season": "The Murder of JonBenét Ramsey: Limited Series",
+        "views": 4600000,
+        "hours_viewed": 25400000,
+        "runtime_hours": 5.5667,
         "weeks_in_top_10": 3
       },
       {
-        "source_rank": 5,
-        "title": "Raising The Cannons",
-        "season": "Raising The Cannons: Season 1",
+        "source_rank": 4,
+        "title": "From",
+        "season": "From: Season 1",
         "views": 3300000,
-        "hours_viewed": 20500000,
-        "runtime_hours": 6.2167,
+        "hours_viewed": 27600000,
+        "runtime_hours": 8.3333,
+        "weeks_in_top_10": 7
+      },
+      {
+        "source_rank": 5,
+        "title": "Goliath",
+        "season": "Goliath: Season 1",
+        "views": 2500000,
+        "hours_viewed": 18400000,
+        "runtime_hours": 7.4667,
         "weeks_in_top_10": 1
       },
       {
         "source_rank": 6,
-        "title": "The Hunting Wives",
-        "season": "The Hunting Wives: Season 2",
-        "views": 2600000,
-        "hours_viewed": 19400000,
-        "runtime_hours": 7.5333,
+        "title": "Trinity",
+        "season": "Trinity: Season 1",
+        "views": 2400000,
+        "hours_viewed": 10600000,
+        "runtime_hours": 4.4167,
         "weeks_in_top_10": 4
       },
       {
         "source_rank": 7,
-        "title": "The Body",
-        "season": "The Body: Season 1",
-        "views": 2200000,
-        "hours_viewed": 16600000,
-        "runtime_hours": 7.3833,
-        "weeks_in_top_10": 6
+        "title": "Raw",
+        "season": "Raw: December 21, 2026",
+        "views": 2100000,
+        "hours_viewed": 3400000,
+        "runtime_hours": 1.55,
+        "weeks_in_top_10": 1
       },
       {
         "source_rank": 8,
-        "title": "The Hunting Wives",
-        "season": "The Hunting Wives: Season 1",
-        "views": 2100000,
-        "hours_viewed": 13800000,
-        "runtime_hours": 6.6833,
-        "weeks_in_top_10": 8
+        "title": "Unaccustomed Earth",
+        "season": "Unaccustomed Earth: Season 1",
+        "views": 2000000,
+        "hours_viewed": 12400000,
+        "runtime_hours": 6.25,
+        "weeks_in_top_10": 1
       },
       {
         "source_rank": 9,
-        "title": "Danny Go!",
-        "season": "Danny Go!: Season 3",
-        "views": 2000000,
-        "hours_viewed": 1400000,
-        "runtime_hours": 0.7167,
-        "weeks_in_top_10": 2
+        "title": "Pride and Prejudice",
+        "season": "Pride and Prejudice: Limited Series",
+        "views": 1800000,
+        "hours_viewed": 9700000,
+        "runtime_hours": 5.35,
+        "weeks_in_top_10": 4
       },
       {
         "source_rank": 10,
-        "title": "Raw",
-        "season": "Raw: December 14, 2026",
-        "views": 1800000,
-        "hours_viewed": 3100000,
-        "runtime_hours": 1.5667,
-        "weeks_in_top_10": 1
+        "title": "Danny Go!",
+        "season": "Danny Go!: Season 3",
+        "views": 1700000,
+        "hours_viewed": 1200000,
+        "runtime_hours": 0.7167,
+        "weeks_in_top_10": 3
       }
     ],
     "TV (Non-English)": [
@@ -287,90 +287,90 @@
         "source_rank": 1,
         "title": "Grifters",
         "season": "Grifters: Season 1",
-        "views": 7500000,
-        "hours_viewed": 55800000,
+        "views": 3600000,
+        "hours_viewed": 26900000,
         "runtime_hours": 7.4167,
-        "weeks_in_top_10": 2
+        "weeks_in_top_10": 3
       },
       {
         "source_rank": 2,
-        "title": "Tantara",
-        "season": "Tantara: Limited Series",
-        "views": 3000000,
-        "hours_viewed": 37300000,
-        "runtime_hours": 12.45,
+        "title": "Million Dollar Secret: Mexico",
+        "season": "Million Dollar Secret: Mexico: Season 1",
+        "views": 3500000,
+        "hours_viewed": 28100000,
+        "runtime_hours": 8.0167,
         "weeks_in_top_10": 2
       },
       {
         "source_rank": 3,
         "title": "Hide and See!",
         "season": "Hide and See!: Limited Series",
-        "views": 2500000,
-        "hours_viewed": 15700000,
+        "views": 2900000,
+        "hours_viewed": 18400000,
         "runtime_hours": 6.2667,
-        "weeks_in_top_10": 1
+        "weeks_in_top_10": 2
       },
       {
         "source_rank": 4,
-        "title": "Million Dollar Secret: Mexico",
-        "season": "Million Dollar Secret: Mexico: Season 1",
-        "views": 2200000,
-        "hours_viewed": 13500000,
-        "runtime_hours": 6.0833,
-        "weeks_in_top_10": 1
+        "title": "Tantara",
+        "season": "Tantara: Limited Series",
+        "views": 2500000,
+        "hours_viewed": 47200000,
+        "runtime_hours": 18.55,
+        "weeks_in_top_10": 3
       },
       {
         "source_rank": 5,
         "title": "The Cage",
         "season": "The Cage: Season 2",
-        "views": 1800000,
-        "hours_viewed": 8400000,
+        "views": 2100000,
+        "hours_viewed": 9500000,
         "runtime_hours": 4.6167,
-        "weeks_in_top_10": 1
+        "weeks_in_top_10": 2
       },
       {
         "source_rank": 6,
         "title": "Alicia's Law",
         "season": "Alicia's Law: Season 1",
-        "views": 1800000,
-        "hours_viewed": 26900000,
+        "views": 1500000,
+        "hours_viewed": 22600000,
         "runtime_hours": 14.9833,
-        "weeks_in_top_10": 6
+        "weeks_in_top_10": 7
       },
       {
         "source_rank": 7,
-        "title": "The Riot",
-        "season": "The Riot: Season 1",
-        "views": 1600000,
-        "hours_viewed": 8600000,
-        "runtime_hours": 5.4167,
-        "weeks_in_top_10": 2
+        "title": "Between Lands",
+        "season": "Between Lands: Season 2",
+        "views": 1400000,
+        "hours_viewed": 12600000,
+        "runtime_hours": 9.2,
+        "weeks_in_top_10": 1
       },
       {
         "source_rank": 8,
         "title": "Gift",
         "season": "Gift: Limited Series",
-        "views": 1400000,
-        "hours_viewed": 9400000,
-        "runtime_hours": 6.5167,
-        "weeks_in_top_10": 2
+        "views": 1300000,
+        "hours_viewed": 11000000,
+        "runtime_hours": 8.6333,
+        "weeks_in_top_10": 3
       },
       {
         "source_rank": 9,
-        "title": "The December Breeze",
-        "season": "The December Breeze: Season 1",
-        "views": 1300000,
-        "hours_viewed": 7700000,
-        "runtime_hours": 5.8667,
-        "weeks_in_top_10": 2
+        "title": "Quiztopia",
+        "season": "Quiztopia: Season 1",
+        "views": 1200000,
+        "hours_viewed": 6900000,
+        "runtime_hours": 5.7,
+        "weeks_in_top_10": 1
       },
       {
         "source_rank": 10,
-        "title": "Chiranjeevi’s Megaverse",
-        "season": "Chiranjeevi’s Megaverse: Season 1",
+        "title": "Beyond Society",
+        "season": "Beyond Society: Limited Series",
         "views": 1100000,
-        "hours_viewed": 1200000,
-        "runtime_hours": 1.05,
+        "hours_viewed": 2900000,
+        "runtime_hours": 2.65,
         "weeks_in_top_10": 1
       }
     ]
@@ -379,12 +379,152 @@
     {
       "rank": 1,
       "source_rank": 1,
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "season": null,
+      "views": 20900000,
+      "hours_viewed": 50800000,
+      "runtime_hours": 2.4333,
+      "weeks_in_top_10": 1,
+      "source_category": "Films (English)",
+      "cn_title": "克里夫·布斯的惊险再冒险",
+      "year": "2026",
+      "poster_candidates": [
+        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937172632.jpg",
+        "https://images.justwatch.com/poster/359165694/s332/keulripeu-buseuyi-deo-bbeonbbeonhan-moheom.jpg",
+        "https://m.media-amazon.com/images/M/MV5BMDgzOWExNGMtOWVhNy00ZGVlLTg1MDQtODA4NWFjOTM5MzE1XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "37296243",
+      "douban_url": "https://movie.douban.com/subject/37296243/?suggest=THE+FURTHER+MIS-ADVENTURES+OF+CLIFF+BOOTH",
+      "imdb_id": "tt36408401",
+      "tmdb_id": "1457866",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "douban_strict_title",
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 2,
+      "source_rank": 2,
+      "title": "Dr. Seuss' The Grinch",
+      "season": null,
+      "views": 20700000,
+      "hours_viewed": 29700000,
+      "runtime_hours": 1.4333,
+      "weeks_in_top_10": 21,
+      "source_category": "Films (English)",
+      "cn_title": "",
+      "year": "",
+      "poster_candidates": [],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "",
+      "tmdb_id": "",
+      "metadata_match_version": 2,
+      "metadata_confidence": "none",
+      "metadata_evidence": []
+    },
+    {
+      "rank": 3,
+      "source_rank": 3,
+      "title": "Give Me Some Sugah",
+      "season": null,
+      "views": 19900000,
+      "hours_viewed": 32900000,
+      "runtime_hours": 1.65,
+      "weeks_in_top_10": 2,
+      "source_category": "Films (English)",
+      "cn_title": "人生来点甜",
+      "year": "2026",
+      "poster_candidates": [
+        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937797609.jpg",
+        "https://images.justwatch.com/poster/357739483/s332/gibeu-mi-seom-syuga.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNDk2Y2YwYjAtMTg4MS00NzZjLTlhNTctYTYzYmE3NTE2NzM1XkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/357739483/s332/give-me-some-sugah.jpg"
+      ],
+      "douban_id": "37816724",
+      "douban_url": "https://movie.douban.com/subject/37816724/?suggest=Give+Me+Some+Sugah",
+      "imdb_id": "tt38884617",
+      "tmdb_id": "1559982",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "douban_strict_title",
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 4,
+      "source_rank": 1,
+      "title": "Proxies",
+      "season": null,
+      "views": 12600000,
+      "hours_viewed": 27100000,
+      "runtime_hours": 2.15,
+      "weeks_in_top_10": 3,
+      "source_category": "Films (Non-English)",
+      "cn_title": "",
+      "year": "1921",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/320384469/s332/.jpg",
+        "https://m.media-amazon.com/images/M/MV5BZjQ5ZWJjODEtYTY0Mi00MWU0LWE4OTAtZjZkYTVjNGU2Y2E3XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt0012595",
+      "tmdb_id": "623318",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 5,
+      "source_rank": 4,
+      "title": "Ray Gunn",
+      "season": null,
+      "views": 11000000,
+      "hours_viewed": 22400000,
+      "runtime_hours": 2.0333,
+      "weeks_in_top_10": 2,
+      "source_category": "Films (English)",
+      "cn_title": "雷·古恩：黑暗星城",
+      "year": "2026",
+      "poster_candidates": [
+        "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2938412184.jpg",
+        "https://images.justwatch.com/poster/355561971/s332/ray-gunn.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNzBiOThmMTMtNTM4Zi00MDE2LWEyNmQtZTU0M2Q0NTM1NTU4XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "35807331",
+      "douban_url": "https://movie.douban.com/subject/35807331/?suggest=Ray+Gunn",
+      "imdb_id": "tt18270542",
+      "tmdb_id": "940009",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "douban_strict_title",
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 6,
+      "source_rank": 5,
       "title": "Bad Day",
       "season": null,
-      "views": 24300000,
-      "hours_viewed": 41800000,
+      "views": 9600000,
+      "hours_viewed": 16500000,
       "runtime_hours": 1.7167,
-      "weeks_in_top_10": 2,
+      "weeks_in_top_10": 3,
       "source_category": "Films (English)",
       "cn_title": "超级倒霉日",
       "year": "2026",
@@ -407,53 +547,52 @@
       ]
     },
     {
-      "rank": 2,
-      "source_rank": 1,
-      "title": "Proxies",
-      "season": null,
-      "views": 22100000,
-      "hours_viewed": 47500000,
-      "runtime_hours": 2.15,
-      "weeks_in_top_10": 2,
-      "source_category": "Films (Non-English)",
-      "cn_title": "",
-      "year": "1921",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/320384469/s332/.jpg",
-        "https://m.media-amazon.com/images/M/MV5BZjQ5ZWJjODEtYTY0Mi00MWU0LWE4OTAtZjZkYTVjNGU2Y2E3XkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt0012595",
-      "tmdb_id": "623318",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 3,
+      "rank": 7,
       "source_rank": 2,
-      "title": "Give Me Some Sugah",
+      "title": "Mission: Cross 2",
       "season": null,
-      "views": 21200000,
-      "hours_viewed": 35000000,
-      "runtime_hours": 1.65,
+      "views": 6100000,
+      "hours_viewed": 11500000,
+      "runtime_hours": 1.9,
       "weeks_in_top_10": 1,
-      "source_category": "Films (English)",
+      "source_category": "Films (Non-English)",
       "cn_title": "",
       "year": "2026",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/357739483/s332/give-me-some-sugah.jpg",
-        "https://m.media-amazon.com/images/M/MV5BNDk2Y2YwYjAtMTg4MS00NzZjLTlhNTctYTYzYmE3NTE2NzM1XkEyXkFqcGc@._V1_.jpg"
+        "https://m.media-amazon.com/images/M/MV5BNmMyYzk5ZGUtODg2NC00NWM0LTljY2MtN2IzMDRhMDA2YmU0XkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt38884617",
-      "tmdb_id": "1559982",
+      "imdb_id": "tt38958590",
+      "tmdb_id": "",
+      "metadata_match_version": 2,
+      "metadata_confidence": "medium",
+      "metadata_evidence": [
+        "imdb_strict_title"
+      ]
+    },
+    {
+      "rank": 8,
+      "source_rank": 6,
+      "title": "How the Grinch Stole Christmas",
+      "season": null,
+      "views": 5000000,
+      "hours_viewed": 8600000,
+      "runtime_hours": 1.7333,
+      "weeks_in_top_10": 11,
+      "source_category": "Films (English)",
+      "cn_title": "",
+      "year": "2000",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/359027500/s332/grinch-2000.jpg",
+        "https://m.media-amazon.com/images/M/MV5BZDFhMjEwOWItYmYxNy00NjIxLWFiMmUtNjU5ZDFjNzYwY2I2XkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/309012049/s332/grinch-2000.jpg",
+        "https://images.justwatch.com/poster/309012049/s332/le-grinch.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt0170016",
+      "tmdb_id": "8871",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
@@ -463,35 +602,44 @@
       ]
     },
     {
-      "rank": 4,
-      "source_rank": 3,
-      "title": "Dr. Seuss' The Grinch",
+      "rank": 9,
+      "source_rank": 8,
+      "title": "Superman",
       "season": null,
-      "views": 17500000,
-      "hours_viewed": 25100000,
-      "runtime_hours": 1.4333,
-      "weeks_in_top_10": 20,
+      "views": 4900000,
+      "hours_viewed": 10500000,
+      "runtime_hours": 2.15,
+      "weeks_in_top_10": 1,
       "source_category": "Films (English)",
       "cn_title": "",
-      "year": "",
-      "poster_candidates": [],
+      "year": "2025",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/332807110/s332/superman-legacy.jpg",
+        "https://m.media-amazon.com/images/M/MV5BMGNkZWQzMTgtMWVlZC00YTdhLTg4MDktNzBkNTg5YzQwZDFlXkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/332807110/s332/superman-2025.jpg",
+        "https://m.media-amazon.com/images/M/MV5BOGMwZGJiM2EtMzEwZC00YTYzLWIxNzYtMmJmZWNlZjgxZTMwXkEyXkFqcGc@._V1_.jpg"
+      ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "",
-      "tmdb_id": "",
+      "imdb_id": "tt5950044",
+      "tmdb_id": "1061474",
       "metadata_match_version": 2,
-      "metadata_confidence": "none",
-      "metadata_evidence": []
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
     },
     {
-      "rank": 5,
-      "source_rank": 4,
+      "rank": 10,
+      "source_rank": 7,
       "title": "A Deadly Affair: The Pamela Smart Story",
       "season": null,
-      "views": 8300000,
-      "hours_viewed": 11900000,
+      "views": 4900000,
+      "hours_viewed": 7000000,
       "runtime_hours": 1.4333,
-      "weeks_in_top_10": 1,
+      "weeks_in_top_10": 2,
       "source_category": "Films (English)",
       "cn_title": "",
       "year": "2026",
@@ -510,159 +658,74 @@
         "imdb_strict_title",
         "year_consensus"
       ]
-    },
-    {
-      "rank": 6,
-      "source_rank": 5,
-      "title": "Ray Gunn",
-      "season": null,
-      "views": 4900000,
-      "hours_viewed": 10000000,
-      "runtime_hours": 2.0333,
-      "weeks_in_top_10": 1,
-      "source_category": "Films (English)",
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/355561971/s332/ray-gunn.jpg",
-        "https://m.media-amazon.com/images/M/MV5BNzBiOThmMTMtNTM4Zi00MDE2LWEyNmQtZTU0M2Q0NTM1NTU4XkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt18270542",
-      "tmdb_id": "940009",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 7,
-      "source_rank": 6,
-      "title": "Another Disaster Holiday",
-      "season": null,
-      "views": 4800000,
-      "hours_viewed": 7300000,
-      "runtime_hours": 1.5333,
-      "weeks_in_top_10": 1,
-      "source_category": "Films (English)",
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/358209253/s332/another-disaster-holiday.jpg",
-        "https://m.media-amazon.com/images/M/MV5BMjI3ZjkzNmMtMjc4NS00Njc4LTkwZjctMDczZGEyNWQzYWYxXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt45862036",
-      "tmdb_id": "1780021",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 8,
-      "source_rank": 7,
-      "title": "In a Holidaze",
-      "season": null,
-      "views": 4700000,
-      "hours_viewed": 8400000,
-      "runtime_hours": 1.7833,
-      "weeks_in_top_10": 3,
-      "source_category": "Films (English)",
-      "cn_title": "重返心动圣诞",
-      "year": "2026",
-      "poster_candidates": [
-        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937963382.jpg",
-        "https://images.justwatch.com/poster/358547204/s332/in-a-holidaze.jpg",
-        "https://m.media-amazon.com/images/M/MV5BZWMxMDVjMDctMmQ4My00YTZhLWJjODUtNzVhMDE4NmNhMGI3XkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "37125561",
-      "douban_url": "https://movie.douban.com/subject/37125561/?suggest=In+a+Holidaze",
-      "imdb_id": "tt34691287",
-      "tmdb_id": "1588626",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "douban_strict_title",
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 9,
-      "source_rank": 2,
-      "title": "Permafrost",
-      "season": null,
-      "views": 4600000,
-      "hours_viewed": 8200000,
-      "runtime_hours": 1.7667,
-      "weeks_in_top_10": 2,
-      "source_category": "Films (Non-English)",
-      "cn_title": "冻土追击",
-      "year": "2026",
-      "poster_candidates": [
-        "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2938206384.jpg",
-        "https://images.justwatch.com/poster/359180174/s332/permafrost-2026.jpg",
-        "https://m.media-amazon.com/images/M/MV5BNTY5YzM1ZWQtMGMxYS00YWY5LTliYjctYjc5MTQ0NjRmMjhkXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "38228422",
-      "douban_url": "https://movie.douban.com/subject/38228422/?suggest=Permafrost",
-      "imdb_id": "tt39396318",
-      "tmdb_id": "1625106",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "douban_strict_title",
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 10,
-      "source_rank": 3,
-      "title": "Chor Nikal Ke Bhaga 2",
-      "season": null,
-      "views": 4300000,
-      "hours_viewed": 8100000,
-      "runtime_hours": 1.8833,
-      "weeks_in_top_10": 1,
-      "source_category": "Films (Non-English)",
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BYThhM2VmNmItMDI3YS00YzU2LWEyOTEtYjUwNTFlNmQ0MDdhXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt38354266",
-      "tmdb_id": "",
-      "metadata_match_version": 2,
-      "metadata_confidence": "medium",
-      "metadata_evidence": [
-        "imdb_strict_title"
-      ]
     }
   ],
   "tv": [
     {
       "rank": 1,
       "source_rank": 1,
+      "title": "Emily in Paris",
+      "season": "Emily in Paris: Season 6",
+      "views": 12700000,
+      "hours_viewed": 77500000,
+      "runtime_hours": 6.1,
+      "weeks_in_top_10": 1,
+      "source_category": "TV (English)",
+      "cn_title": "",
+      "year": "2020",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/340313779/s332/emily-in-paris.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNWIwMWZjN2YtZDZkOC00ZWMwLTlmMDMtZWE0MTg4OTQzMGI3XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt8962124",
+      "tmdb_id": "82596",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 2,
+      "source_rank": 2,
+      "title": "Raising The Cannons",
+      "season": "Raising The Cannons: Season 1",
+      "views": 6600000,
+      "hours_viewed": 41000000,
+      "runtime_hours": 6.2167,
+      "weeks_in_top_10": 2,
+      "source_category": "TV (English)",
+      "cn_title": "",
+      "year": "2026",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/357267878/s332/raising-the-cannons.jpg",
+        "https://m.media-amazon.com/images/M/MV5BYWU0MTAxYjYtNzgxNS00OTA1LTk4ODUtNjEwOGU1YWU4ZDgwXkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt43098190",
+      "tmdb_id": "342511",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 3,
+      "source_rank": 3,
       "title": "The Murder of JonBenét Ramsey",
       "season": "The Murder of JonBenét Ramsey: Limited Series",
-      "views": 12000000,
-      "hours_viewed": 66600000,
+      "views": 4600000,
+      "hours_viewed": 25400000,
       "runtime_hours": 5.5667,
-      "weeks_in_top_10": 2,
+      "weeks_in_top_10": 3,
       "source_category": "TV (English)",
       "cn_title": "",
       "year": "2026",
@@ -683,14 +746,14 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 4,
       "source_rank": 1,
       "title": "Grifters",
       "season": "Grifters: Season 1",
-      "views": 7500000,
-      "hours_viewed": 55800000,
+      "views": 3600000,
+      "hours_viewed": 26900000,
       "runtime_hours": 7.4167,
-      "weeks_in_top_10": 2,
+      "weeks_in_top_10": 3,
       "source_category": "TV (Non-English)",
       "cn_title": "",
       "year": "2016",
@@ -708,14 +771,39 @@
       ]
     },
     {
-      "rank": 3,
-      "source_rank": 3,
+      "rank": 5,
+      "source_rank": 2,
+      "title": "Million Dollar Secret: Mexico",
+      "season": "Million Dollar Secret: Mexico: Season 1",
+      "views": 3500000,
+      "hours_viewed": 28100000,
+      "runtime_hours": 8.0167,
+      "weeks_in_top_10": 2,
+      "source_category": "TV (Non-English)",
+      "cn_title": "",
+      "year": "2026",
+      "poster_candidates": [
+        "https://m.media-amazon.com/images/M/MV5BZGU5NzQ0YzAtOWNlNS00MDE0LThjNzQtZjg1MDUyYTQwMjJjXkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt51593681",
+      "tmdb_id": "",
+      "metadata_match_version": 2,
+      "metadata_confidence": "medium",
+      "metadata_evidence": [
+        "imdb_strict_title"
+      ]
+    },
+    {
+      "rank": 6,
+      "source_rank": 4,
       "title": "From",
       "season": "From: Season 1",
-      "views": 3700000,
-      "hours_viewed": 30900000,
+      "views": 3300000,
+      "hours_viewed": 27600000,
       "runtime_hours": 8.3333,
-      "weeks_in_top_10": 6,
+      "weeks_in_top_10": 7,
       "source_category": "TV (English)",
       "cn_title": "",
       "year": "2022",
@@ -737,14 +825,92 @@
       ]
     },
     {
-      "rank": 4,
-      "source_rank": 2,
+      "rank": 7,
+      "source_rank": 3,
+      "title": "Hide and See!",
+      "season": "Hide and See!: Limited Series",
+      "views": 2900000,
+      "hours_viewed": 18400000,
+      "runtime_hours": 6.2667,
+      "weeks_in_top_10": 2,
+      "source_category": "TV (Non-English)",
+      "cn_title": "",
+      "year": "2022",
+      "poster_candidates": [
+        "https://m.media-amazon.com/images/M/MV5BZWUzNmZiMGItOWE3Yy00Njc2LTk1ODAtMmFmYjYxOWNkNTUzXkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt20222682",
+      "tmdb_id": "",
+      "metadata_match_version": 2,
+      "metadata_confidence": "medium",
+      "metadata_evidence": [
+        "imdb_strict_title"
+      ]
+    },
+    {
+      "rank": 8,
+      "source_rank": 4,
+      "title": "Tantara",
+      "season": "Tantara: Limited Series",
+      "views": 2500000,
+      "hours_viewed": 47200000,
+      "runtime_hours": 18.55,
+      "weeks_in_top_10": 3,
+      "source_category": "TV (Non-English)",
+      "cn_title": "",
+      "year": "2026",
+      "poster_candidates": [
+        "https://m.media-amazon.com/images/M/MV5BZjNmYWEzYmYtNTMxYi00OGExLTliOWQtZmVkNzVhMjliMGJkXkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt35685457",
+      "tmdb_id": "",
+      "metadata_match_version": 2,
+      "metadata_confidence": "medium",
+      "metadata_evidence": [
+        "imdb_strict_title"
+      ]
+    },
+    {
+      "rank": 9,
+      "source_rank": 5,
+      "title": "Goliath",
+      "season": "Goliath: Season 1",
+      "views": 2500000,
+      "hours_viewed": 18400000,
+      "runtime_hours": 7.4667,
+      "weeks_in_top_10": 1,
+      "source_category": "TV (English)",
+      "cn_title": "",
+      "year": "2016",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/339885536/s332/goliath.jpg",
+        "https://m.media-amazon.com/images/M/MV5BN2YwNjY2NzEtYTE4ZC00MTZkLTlkM2ItZmJiZDAxNzE1OTQxXkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt4687880",
+      "tmdb_id": "67384",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 10,
+      "source_rank": 6,
       "title": "Trinity",
       "season": "Trinity: Season 1",
-      "views": 3700000,
-      "hours_viewed": 16500000,
+      "views": 2400000,
+      "hours_viewed": 10600000,
       "runtime_hours": 4.4167,
-      "weeks_in_top_10": 3,
+      "weeks_in_top_10": 4,
       "source_category": "TV (English)",
       "cn_title": "",
       "year": "2026",
@@ -764,171 +930,8 @@
         "imdb_strict_title",
         "year_consensus"
       ]
-    },
-    {
-      "rank": 5,
-      "source_rank": 4,
-      "title": "Pride and Prejudice",
-      "season": "Pride and Prejudice: Limited Series",
-      "views": 3400000,
-      "hours_viewed": 18000000,
-      "runtime_hours": 5.35,
-      "weeks_in_top_10": 3,
-      "source_category": "TV (English)",
-      "cn_title": "",
-      "year": "1995",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/307714967/s332/Stolz-und-Vorurteil.jpg",
-        "https://m.media-amazon.com/images/M/MV5BYzNkMjRmZGMtODg1Ni00MjIxLWI4MTYtOGEwM2YyMmZiMjUzXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt0112130",
-      "tmdb_id": "1457",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 6,
-      "source_rank": 5,
-      "title": "Raising The Cannons",
-      "season": "Raising The Cannons: Season 1",
-      "views": 3300000,
-      "hours_viewed": 20500000,
-      "runtime_hours": 6.2167,
-      "weeks_in_top_10": 1,
-      "source_category": "TV (English)",
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/357267878/s332/raising-the-cannons.jpg",
-        "https://m.media-amazon.com/images/M/MV5BYWU0MTAxYjYtNzgxNS00OTA1LTk4ODUtNjEwOGU1YWU4ZDgwXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt43098190",
-      "tmdb_id": "342511",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 7,
-      "source_rank": 2,
-      "title": "Tantara",
-      "season": "Tantara: Limited Series",
-      "views": 3000000,
-      "hours_viewed": 37300000,
-      "runtime_hours": 12.45,
-      "weeks_in_top_10": 2,
-      "source_category": "TV (Non-English)",
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://m.media-amazon.com/images/M/MV5BZjNmYWEzYmYtNTMxYi00OGExLTliOWQtZmVkNzVhMjliMGJkXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt35685457",
-      "tmdb_id": "",
-      "metadata_match_version": 2,
-      "metadata_confidence": "medium",
-      "metadata_evidence": [
-        "imdb_strict_title"
-      ]
-    },
-    {
-      "rank": 8,
-      "source_rank": 6,
-      "title": "The Hunting Wives",
-      "season": "The Hunting Wives: Season 2",
-      "views": 2600000,
-      "hours_viewed": 19400000,
-      "runtime_hours": 7.5333,
-      "weeks_in_top_10": 4,
-      "source_category": "TV (English)",
-      "cn_title": "",
-      "year": "2025",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/358417943/s332/the-hunting-wives.jpg",
-        "https://m.media-amazon.com/images/M/MV5BMGNhMjZiYjgtYjVhYy00NGNjLTgyYTItNDA3NzVhYTBjYjRmXkEyXkFqcGc@._V1_.jpg",
-        "https://images.justwatch.com/poster/358081581/s332/the-hunting-wives.jpg",
-        "https://images.justwatch.com/poster/333611736/s332/the-hunting-wives.jpg",
-        "https://m.media-amazon.com/images/M/MV5BZGYyODY2ODQtM2U2ZS00MWEzLTk5YTgtMjIyZmQ1OTdjOTI5XkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt31038430",
-      "tmdb_id": "244447",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 9,
-      "source_rank": 3,
-      "title": "Hide and See!",
-      "season": "Hide and See!: Limited Series",
-      "views": 2500000,
-      "hours_viewed": 15700000,
-      "runtime_hours": 6.2667,
-      "weeks_in_top_10": 1,
-      "source_category": "TV (Non-English)",
-      "cn_title": "",
-      "year": "",
-      "poster_candidates": [],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "",
-      "tmdb_id": "",
-      "metadata_match_version": 2,
-      "metadata_confidence": "none",
-      "metadata_evidence": []
-    },
-    {
-      "rank": 10,
-      "source_rank": 7,
-      "title": "The Body",
-      "season": "The Body: Season 1",
-      "views": 2200000,
-      "hours_viewed": 16600000,
-      "runtime_hours": 7.3833,
-      "weeks_in_top_10": 6,
-      "source_category": "TV (English)",
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/358375838/s332/the-body.jpg",
-        "https://m.media-amazon.com/images/M/MV5BZWYwZTZiZGEtNjBlOS00MGEzLWI3MmUtMTRhMWM4NzAwYTQ1XkEyXkFqcGc@._V1_.jpg",
-        "https://images.justwatch.com/poster/356944726/s332/the-body.jpg",
-        "https://m.media-amazon.com/images/M/MV5BY2QzYzRkYzctNDI3Zi00MWFmLWJhOTYtMDA4MzQ3YzZmNjg3XkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt8014982",
-      "tmdb_id": "291507",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
     }
   ],
   "metadata_version": 2,
-  "metadata_enriched_at": "2026-12-29T02:24:10.398525+00:00"
+  "metadata_enriched_at": "2026-12-29T22:19:51.584784+00:00"
 }

@@ -1,12 +1,76 @@
 {
-  "week": "2026-12-20",
+  "week": "2026-12-27",
   "country_iso2": "PT",
   "country_name": "Portugal",
   "films": [
     {
       "rank": 1,
-      "title": "Proxies",
+      "title": "Give Me Some Sugah",
       "weeks_in_top_10": 2,
+      "cn_title": "人生来点甜",
+      "year": "2026",
+      "poster_candidates": [
+        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937797609.jpg",
+        "https://images.justwatch.com/poster/357739483/s332/gibeu-mi-seom-syuga.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNDk2Y2YwYjAtMTg4MS00NzZjLTlhNTctYTYzYmE3NTE2NzM1XkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/357739483/s332/give-me-some-sugah.jpg"
+      ],
+      "douban_id": "37816724",
+      "douban_url": "https://movie.douban.com/subject/37816724/?suggest=Give+Me+Some+Sugah",
+      "imdb_id": "tt38884617",
+      "tmdb_id": "1559982",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "douban_strict_title",
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "weeks_in_top_10": 1,
+      "cn_title": "克里夫·布斯的惊险再冒险",
+      "year": "2026",
+      "poster_candidates": [
+        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937172632.jpg",
+        "https://images.justwatch.com/poster/359165694/s332/keulripeu-buseuyi-deo-bbeonbbeonhan-moheom.jpg",
+        "https://m.media-amazon.com/images/M/MV5BMDgzOWExNGMtOWVhNy00ZGVlLTg1MDQtODA4NWFjOTM5MzE1XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "37296243",
+      "douban_url": "https://movie.douban.com/subject/37296243/?suggest=THE+FURTHER+MIS-ADVENTURES+OF+CLIFF+BOOTH",
+      "imdb_id": "tt36408401",
+      "tmdb_id": "1457866",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "douban_strict_title",
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Dr. Seuss' The Grinch",
+      "weeks_in_top_10": 25,
+      "cn_title": "",
+      "year": "",
+      "poster_candidates": [],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "",
+      "tmdb_id": "",
+      "metadata_match_version": 2,
+      "metadata_confidence": "none",
+      "metadata_evidence": []
+    },
+    {
+      "rank": 4,
+      "title": "Proxies",
+      "weeks_in_top_10": 3,
       "cn_title": "",
       "year": "1921",
       "poster_candidates": [
@@ -26,9 +90,32 @@
       ]
     },
     {
-      "rank": 2,
-      "title": "Bad Day",
+      "rank": 5,
+      "title": "Mission: Impossible - The Final Reckoning",
       "weeks_in_top_10": 2,
+      "cn_title": "",
+      "year": "2025",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/334653501/s332/mission-impossible-dead-reckoning-teil-zwei.jpg",
+        "https://m.media-amazon.com/images/M/MV5BZGQ5NGEyYTItMjNiMi00Y2EwLTkzOWItMjc5YjJiMjMyNTI0XkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/334653501/s332/mission-impossible-dead-reckoning-partie-2.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt9603208",
+      "tmdb_id": "575265",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Bad Day",
+      "weeks_in_top_10": 3,
       "cn_title": "超级倒霉日",
       "year": "2026",
       "poster_candidates": [
@@ -50,124 +137,20 @@
       ]
     },
     {
-      "rank": 3,
-      "title": "Give Me Some Sugah",
-      "weeks_in_top_10": 1,
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/357739483/s332/give-me-some-sugah.jpg",
-        "https://m.media-amazon.com/images/M/MV5BNDk2Y2YwYjAtMTg4MS00NzZjLTlhNTctYTYzYmE3NTE2NzM1XkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt38884617",
-      "tmdb_id": "1559982",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "Mission: Impossible - The Final Reckoning",
-      "weeks_in_top_10": 1,
-      "cn_title": "",
-      "year": "2025",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/334653501/s332/mission-impossible-dead-reckoning-teil-zwei.jpg",
-        "https://m.media-amazon.com/images/M/MV5BZGQ5NGEyYTItMjNiMi00Y2EwLTkzOWItMjc5YjJiMjMyNTI0XkEyXkFqcGc@._V1_.jpg",
-        "https://images.justwatch.com/poster/334653501/s332/mission-impossible-dead-reckoning-partie-2.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt9603208",
-      "tmdb_id": "575265",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "Dr. Seuss' The Grinch",
-      "weeks_in_top_10": 24,
-      "cn_title": "",
-      "year": "",
-      "poster_candidates": [],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "",
-      "tmdb_id": "",
-      "metadata_match_version": 2,
-      "metadata_confidence": "none",
-      "metadata_evidence": []
-    },
-    {
-      "rank": 6,
-      "title": "A Deadly Affair: The Pamela Smart Story",
-      "weeks_in_top_10": 1,
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/359480663/s332/a-deadly-affair-the-pamela-smart-story.jpg",
-        "https://m.media-amazon.com/images/M/MV5BNTlkMGQ0ZTQtYTQ5ZS00NWE4LTg2ZDQtN2EyOWUwN2U4OTlhXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt51547873",
-      "tmdb_id": "1831555",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
       "rank": 7,
-      "title": "Another Disaster Holiday",
+      "title": "Ray Gunn",
       "weeks_in_top_10": 1,
-      "cn_title": "",
+      "cn_title": "雷·古恩：黑暗星城",
       "year": "2026",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/358209253/s332/another-disaster-holiday.jpg",
-        "https://m.media-amazon.com/images/M/MV5BMjI3ZjkzNmMtMjc4NS00Njc4LTkwZjctMDczZGEyNWQzYWYxXkEyXkFqcGc@._V1_.jpg"
+        "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2938412184.jpg",
+        "https://images.justwatch.com/poster/355561971/s332/ray-gunn.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNzBiOThmMTMtNTM4Zi00MDE2LWEyNmQtZTU0M2Q0NTM1NTU4XkEyXkFqcGc@._V1_.jpg"
       ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt45862036",
-      "tmdb_id": "1780021",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Spider-Man: Brand New Day",
-      "weeks_in_top_10": 4,
-      "cn_title": "蜘蛛侠：崭新之日",
-      "year": "2026",
-      "poster_candidates": [
-        "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2934276912.jpg",
-        "https://images.justwatch.com/poster/355393083/s332/untitled-spider-man-sequel.jpg",
-        "https://m.media-amazon.com/images/M/MV5BOWNjYWM3NWItOGE0ZS00MWRjLThiZWEtYjc4ZmNmMmU5ZTVmXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "36246195",
-      "douban_url": "https://movie.douban.com/subject/36246195/?suggest=Spider-Man%3A+Brand+New+Day",
-      "imdb_id": "tt22084616",
-      "tmdb_id": "969681",
+      "douban_id": "35807331",
+      "douban_url": "https://movie.douban.com/subject/35807331/?suggest=Ray+Gunn",
+      "imdb_id": "tt18270542",
+      "tmdb_id": "940009",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
@@ -178,20 +161,42 @@
       ]
     },
     {
-      "rank": 9,
-      "title": "Paw Patrol: The Movie",
-      "weeks_in_top_10": 9,
+      "rank": 8,
+      "title": "The Killer",
+      "weeks_in_top_10": 1,
       "cn_title": "",
-      "year": "2021",
+      "year": "2023",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/327084380/s332/PAW-Patrol-The-Movie.jpg",
-        "https://m.media-amazon.com/images/M/MV5BYTJmM2Q1YTMtZjQ1Yi00NGYzLTlhZWEtOTc1NGJkMjYzMTQ4XkEyXkFqcGc@._V1_.jpg",
-        "https://images.justwatch.com/poster/327084380/s332/la-pat-patrouille-le-film.jpg"
+        "https://images.justwatch.com/poster/312303739/s332/the-killer-2023.jpg",
+        "https://m.media-amazon.com/images/M/MV5BYzU2MTlkMTctNWI3MC00ODUzLTlmYzQtMzZjYjVmMmYwZGU0XkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt11832046",
-      "tmdb_id": "675445",
+      "imdb_id": "tt1136617",
+      "tmdb_id": "800158",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Insidious: Out of the Further",
+      "weeks_in_top_10": 1,
+      "cn_title": "",
+      "year": "2026",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/346517775/s332/insidieoseu-geudeuli-neomeowassda.jpg",
+        "https://m.media-amazon.com/images/M/MV5BMTY4YjM1OGItMDlmMi00OTU1LWEzM2MtZGMyZTQ1NzhiM2VhXkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/346517775/s332/insidious-the-bleeding-world.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt32393988",
+      "tmdb_id": "1291595",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
@@ -202,23 +207,23 @@
     },
     {
       "rank": 10,
-      "title": "Permafrost",
-      "weeks_in_top_10": 1,
-      "cn_title": "冻土追击",
-      "year": "2026",
+      "title": "How the Grinch Stole Christmas",
+      "weeks_in_top_10": 8,
+      "cn_title": "",
+      "year": "2000",
       "poster_candidates": [
-        "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2938206384.jpg",
-        "https://images.justwatch.com/poster/359180174/s332/permafrost-2026.jpg",
-        "https://m.media-amazon.com/images/M/MV5BNTY5YzM1ZWQtMGMxYS00YWY5LTliYjctYjc5MTQ0NjRmMjhkXkEyXkFqcGc@._V1_.jpg"
+        "https://images.justwatch.com/poster/359027500/s332/grinch-2000.jpg",
+        "https://m.media-amazon.com/images/M/MV5BZDFhMjEwOWItYmYxNy00NjIxLWFiMmUtNjU5ZDFjNzYwY2I2XkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/309012049/s332/grinch-2000.jpg",
+        "https://images.justwatch.com/poster/309012049/s332/le-grinch.jpg"
       ],
-      "douban_id": "38228422",
-      "douban_url": "https://movie.douban.com/subject/38228422/?suggest=Permafrost",
-      "imdb_id": "tt39396318",
-      "tmdb_id": "1625106",
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt0170016",
+      "tmdb_id": "8871",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
-        "douban_strict_title",
         "justwatch_strict_title",
         "imdb_strict_title",
         "year_consensus"
@@ -228,8 +233,31 @@
   "tv": [
     {
       "rank": 1,
+      "title": "Emily in Paris",
+      "weeks_in_top_10": 1,
+      "season": "Emily in Paris: Season 6",
+      "cn_title": "",
+      "year": "2020",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/340313779/s332/emily-in-paris.jpg",
+        "https://m.media-amazon.com/images/M/MV5BNWIwMWZjN2YtZDZkOC00ZWMwLTlmMDMtZWE0MTg4OTQzMGI3XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt8962124",
+      "tmdb_id": "82596",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 2,
       "title": "Grifters",
-      "weeks_in_top_10": 2,
+      "weeks_in_top_10": 3,
       "season": "Grifters: Season 1",
       "cn_title": "",
       "year": "2016",
@@ -247,9 +275,55 @@
       ]
     },
     {
-      "rank": 2,
-      "title": "The Murder of JonBenét Ramsey",
+      "rank": 3,
+      "title": "Portugal Criminal",
+      "weeks_in_top_10": 1,
+      "season": "Portugal Criminal: Season 1",
+      "cn_title": "",
+      "year": "2026",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/347752747/s332/portugal-criminal.jpg",
+        "https://m.media-amazon.com/images/M/MV5BMjU1ZGVkYjUtYTY5Yi00NGY5LWE1MTktNDYzMTg1NzliNjZkXkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt43721051",
+      "tmdb_id": "",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "The Cage",
       "weeks_in_top_10": 2,
+      "season": "The Cage: Season 2",
+      "cn_title": "",
+      "year": "2026",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/344630473/s332/.jpg",
+        "https://m.media-amazon.com/images/M/MV5BZDc2NWNhNGUtYzE2ZC00ODJmLWFlYTctODdjODAwODFhOGE2XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt33995822",
+      "tmdb_id": "287230",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "The Murder of JonBenét Ramsey",
+      "weeks_in_top_10": 3,
       "season": "The Murder of JonBenét Ramsey: Limited Series",
       "cn_title": "",
       "year": "2026",
@@ -270,9 +344,9 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 6,
       "title": "Trinity",
-      "weeks_in_top_10": 3,
+      "weeks_in_top_10": 4,
       "season": "Trinity: Season 1",
       "cn_title": "",
       "year": "2026",
@@ -294,9 +368,32 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 7,
+      "title": "Unaccustomed Earth",
+      "weeks_in_top_10": 1,
+      "season": "Unaccustomed Earth: Season 1",
+      "cn_title": "",
+      "year": "2026",
+      "poster_candidates": [
+        "https://images.justwatch.com/poster/359572934/s332/unaccustomed-earth.jpg",
+        "https://m.media-amazon.com/images/M/MV5BOWU0Yjg1ODgtYTU1Ni00NTRkLTkxZWQtZDU2MDg4MjMyOWE1XkEyXkFqcGc@._V1_.jpg"
+      ],
+      "douban_id": "",
+      "douban_url": "",
+      "imdb_id": "tt36634761",
+      "tmdb_id": "289729",
+      "metadata_match_version": 2,
+      "metadata_confidence": "high",
+      "metadata_evidence": [
+        "justwatch_strict_title",
+        "imdb_strict_title",
+        "year_consensus"
+      ]
+    },
+    {
+      "rank": 8,
       "title": "Pride and Prejudice",
-      "weeks_in_top_10": 3,
+      "weeks_in_top_10": 4,
       "season": "Pride and Prejudice: Limited Series",
       "cn_title": "",
       "year": "1995",
@@ -317,107 +414,21 @@
       ]
     },
     {
-      "rank": 5,
-      "title": "The Body",
-      "weeks_in_top_10": 6,
-      "season": "The Body: Season 1",
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/358375838/s332/the-body.jpg",
-        "https://m.media-amazon.com/images/M/MV5BZWYwZTZiZGEtNjBlOS00MGEzLWI3MmUtMTRhMWM4NzAwYTQ1XkEyXkFqcGc@._V1_.jpg",
-        "https://images.justwatch.com/poster/356944726/s332/the-body.jpg",
-        "https://m.media-amazon.com/images/M/MV5BY2QzYzRkYzctNDI3Zi00MWFmLWJhOTYtMDA4MzQ3YzZmNjg3XkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt8014982",
-      "tmdb_id": "291507",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "The Cage",
-      "weeks_in_top_10": 1,
-      "season": "The Cage: Season 2",
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/344630473/s332/.jpg",
-        "https://m.media-amazon.com/images/M/MV5BZDc2NWNhNGUtYzE2ZC00ODJmLWFlYTctODdjODAwODFhOGE2XkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt33995822",
-      "tmdb_id": "287230",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "Sunshine Girls",
-      "weeks_in_top_10": 1,
-      "season": "Sunshine Girls: Part 1",
-      "cn_title": "",
-      "year": "2026",
-      "poster_candidates": [
-        "https://images.justwatch.com/poster/357733653/s332/sunshine-girls.jpg",
-        "https://m.media-amazon.com/images/M/MV5BNzkyM2Q3ZGEtMzE2YS00ZDJiLWFiMjgtN2QzMzEzZmRkOGRmXkEyXkFqcGc@._V1_.jpg"
-      ],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "tt44230388",
-      "tmdb_id": "331822",
-      "metadata_match_version": 2,
-      "metadata_confidence": "high",
-      "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "Hide and See!",
-      "weeks_in_top_10": 1,
-      "season": "Hide and See!: Limited Series",
-      "cn_title": "",
-      "year": "",
-      "poster_candidates": [],
-      "douban_id": "",
-      "douban_url": "",
-      "imdb_id": "",
-      "tmdb_id": "",
-      "metadata_match_version": 2,
-      "metadata_confidence": "none",
-      "metadata_evidence": []
-    },
-    {
       "rank": 9,
-      "title": "Gabby’s Dollhouse: Makers and Bakers Holiday",
-      "weeks_in_top_10": 2,
-      "season": "Gabby’s Dollhouse: Makers and Bakers Holiday: Season 1",
+      "title": "Matlock",
+      "weeks_in_top_10": 1,
+      "season": "Matlock: Season 1",
       "cn_title": "",
-      "year": "2026",
+      "year": "2024",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/355269109/s332/gabbys-dollhouse-makers-and-bakers.jpg",
-        "https://m.media-amazon.com/images/M/MV5BODNhMDBmZTItOTIxMy00MGIzLTliNzUtODUxZGRhOTlhYzdiXkEyXkFqcGc@._V1_.jpg"
+        "https://images.justwatch.com/poster/332786851/s332/matlock.jpg",
+        "https://m.media-amazon.com/images/M/MV5BZjJjYTM0ZTgtOWNlOS00MDE4LWE5NTQtNmExZDY2ZjY5N2ZkXkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/332786851/s332/matlock-2024.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt43610460",
-      "tmdb_id": "336605",
+      "imdb_id": "tt26591147",
+      "tmdb_id": "226174",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
@@ -428,29 +439,25 @@
     },
     {
       "rank": 10,
-      "title": "From",
-      "weeks_in_top_10": 4,
-      "season": "From: Season 1",
+      "title": "Between Lands",
+      "weeks_in_top_10": 1,
+      "season": "Between Lands: Season 2",
       "cn_title": "",
-      "year": "2022",
+      "year": "2023",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/355221682/s332/From.jpg",
-        "https://m.media-amazon.com/images/M/MV5BNDAwNDljNWEtNWE1Zi00YjFlLWEzM2UtY2E3ZTM1MTcxMTcyXkEyXkFqcGc@._V1_.jpg",
-        "https://images.justwatch.com/poster/355221682/s332/from.jpg"
+        "https://m.media-amazon.com/images/M/MV5BZWI4NzI0ZGItNDc3Ny00MWRiLThjOTUtMTY3YjFjZmYyMTg2XkEyXkFqcGc@._V1_.jpg"
       ],
       "douban_id": "",
       "douban_url": "",
-      "imdb_id": "tt9813792",
-      "tmdb_id": "124364",
+      "imdb_id": "tt21994560",
+      "tmdb_id": "",
       "metadata_match_version": 2,
-      "metadata_confidence": "high",
+      "metadata_confidence": "medium",
       "metadata_evidence": [
-        "justwatch_strict_title",
-        "imdb_strict_title",
-        "year_consensus"
+        "imdb_strict_title"
       ]
     }
   ],
   "metadata_version": 2,
-  "metadata_enriched_at": "2026-12-29T02:24:10.398525+00:00"
+  "metadata_enriched_at": "2026-12-29T22:19:51.584784+00:00"
 }
