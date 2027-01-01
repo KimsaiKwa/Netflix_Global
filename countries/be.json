@@ -208,21 +208,24 @@
       "rank": 10,
       "title": "How the Grinch Stole Christmas",
       "weeks_in_top_10": 11,
-      "cn_title": "",
+      "cn_title": "圣诞怪杰",
       "year": "2000",
       "poster_candidates": [
-        "https://images.justwatch.com/poster/359027500/s332/grinch-2000.jpg",
+        "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2195571925.jpg",
+        "https://images.justwatch.com/poster/359027500/s332/le-grinch.jpg",
         "https://m.media-amazon.com/images/M/MV5BZDFhMjEwOWItYmYxNy00NjIxLWFiMmUtNjU5ZDFjNzYwY2I2XkEyXkFqcGc@._V1_.jpg",
+        "https://images.justwatch.com/poster/359027500/s332/grinch-2000.jpg",
         "https://images.justwatch.com/poster/309012049/s332/grinch-2000.jpg",
         "https://images.justwatch.com/poster/309012049/s332/le-grinch.jpg"
       ],
-      "douban_id": "",
-      "douban_url": "",
+      "douban_id": "1300926",
+      "douban_url": "https://movie.douban.com/subject/1300926/?suggest=How+the+Grinch+Stole+Christmas",
       "imdb_id": "tt0170016",
       "tmdb_id": "8871",
       "metadata_match_version": 2,
       "metadata_confidence": "high",
       "metadata_evidence": [
+        "douban_strict_title",
         "justwatch_strict_title",
         "imdb_strict_title",
         "year_consensus"
@@ -444,5 +447,5 @@
     }
   ],
   "metadata_version": 2,
-  "metadata_enriched_at": "2026-12-31T00:28:39.381759+00:00"
+  "metadata_enriched_at": "2027-01-01T00:32:35.098564+00:00"
 }
